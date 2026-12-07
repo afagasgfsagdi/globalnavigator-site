@@ -1,7 +1,73 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-06T21:30:32.057279+00:00",
+  "updatedAt": "2026-12-07T02:54:12.283955+00:00",
   "items": [
+    {
+      "title": "多重因素导致金价大幅波动",
+      "description": "在连续3年震荡上行之后，国际金价今年迎来一轮深度回调，市场波动显著放大。伦敦现货黄金于今年1月29日盘中触及5598.75美元/盎司的历史高点后持续回落，截至11月25日，盘中最低下探至3426.32美元/盎司，跌幅近39%。尽管近几个交易日金价出现小幅反弹，但目前仍在3700美元/盎司附近震荡盘整，多空博弈加剧。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744039.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-07T10:49:41+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "做科创企业的长期同行者：交通银行科技金融的全周期答卷",
+      "description": "近年来，国家层面持续强化科技创新与产业创新融合的金融支撑。中办、国办出台指导意见，要求构建与科技企业全生命周期融资需求相适应的科技金融体系。中国人民银行、科技部等11部门也联合发文，对金融支持京津冀、长三角、粤港澳大湾区三大国际科技创新中心建设指明了方向。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744067.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-07T10:47:15+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "航运脱碳：一艘“绿”船的远航",
+      "description": "中国新闻周刊记者：周游",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744013.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-07T10:37:11+08:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "抖音电商“先鉴后发”，质检前移是珠宝玉石线上消费的信任支撑",
+      "description": "在直播间看中一件翡翠，消费者为什么还会犹豫？镜头能展示款式和成色，却很难单凭画面判断材质是否与商家描述一致。对普通买家来说，珠宝玉石这类非标商品的专业门槛，恰恰是线上交易最大的信任门槛。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744027.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-07T10:31:32+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "从“管钱”到“管效能”“管风险” 交通银行“蕴通司库”助企提升治理效能",
+      "description": "资金是企业的血液，流过采购、生产、销售、投资与还款的每个环节。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744015.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-07T10:00:21+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "12月7日人民币对美元中间价报6.7073 下调23个基点",
+      "description": "中新网12月7日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月7日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7073元，下调23个基点。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10743998.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-07T09:37:51+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "Nationwide support for Chinese man beaten to death on subway pours in",
+      "link": "https://newsus.cgtn.com/news/2026-12-07/Nationwide-support-for-Chinese-man-beaten-to-death-on-subway-pours-in-1SFH4BEEbsI/p.html",
+      "pubDate": "2026-12-06T23:54:42+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "supply"
+    },
     {
       "title": "泰国公布2027年水果季产销管理计划 力争出口增长5%",
       "description": "中新社曼谷12月6日电 (王茜 李映民)泰国政府新闻信息平台6日发布消息称，泰国政府已制定2027年水果季管理计划，推出6项措施和24项工作安排，以应对2027年4月至8月水果集中上市期。",
@@ -115,15 +181,6 @@
       "category": "policy"
     },
     {
-      "title": "“六张网”背后的资金密码丨工程建设加力提效 重大水网工程资金如何保障？",
-      "description": "今年是“十五五”开局之年，我国“六张网”及相关重点领域建设预计投资超过7万亿元。这些钱从哪里来？重大工程投资大、周期长，如何让资金跟得上建设需求？从今天(6日)起，《朝闻天下》推出“年终经济观察”系列报道《六张网背后的资金密码》，看各方如何拓宽资金来源、打通融资堵点，激发“六张网”建设活力。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743836.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T19:29:29+08:00",
-      "category": "policy"
-    },
-    {
       "title": "（经济观察）中国中小银行自营理财渐次谢幕",
       "description": "中新社北京12月6日电 (陶思阅)临近年末，中国中小银行自营理财产品陆续出清，压降、收缩成为统一动作。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743823.shtml",
@@ -154,15 +211,6 @@
       "continent": "asia"
     },
     {
-      "title": "从“买得到”转向“买得好”——下沉市场火起来",
-      "description": "从“买得到”转向“买得好”——下沉市场火起来③",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743816.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T18:58:25+08:00",
-      "category": "policy"
-    },
-    {
       "title": "粤北翁源2230株精品国兰“飞”向美国",
       "description": "中新网广东韶关12月6日电 (记者 王坚)据广东省韶关市政府6日消息，8个品种、共2230株国兰近日在“中国兰花之乡”粤北韶关翁源完成检疫、装箱，经空运发往美国。这是翁源兰花首单自主出口美国订单，标志着当地特色花卉正式打开北美高端花卉市场大门。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743791.shtml",
@@ -171,24 +219,6 @@
       "pubDate": "2026-12-06T18:22:37+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "什么是“漂亮饭”？一顿“漂亮饭”背后有着怎样一条产业链？",
-      "description": "一家餐厅门口大排长龙，年轻人举着手机不吃饭，先拍环境、拍摆盘、拍光影，菜还没动筷子，朋友圈和社交媒体已经更新了一轮。装修讲究、摆盘精致、氛围感拉满，这类餐厅如今有了个新名字——“漂亮饭”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743777.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T17:45:29+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "内生安全技术迈向产业应用 智能网联量产汽车在南京发布",
-      "description": "中新网南京12月6日电 (记者 徐珊珊)12月5日至6日，由紫金山实验室主办的第六届新一代通信网内生安全学术大会在南京举行。大会以“AI攻防大变局，内生安全大趋势”为主题，同期举办第九届“强网”拟态防御国际精英挑战赛和IEEE CRESS 2026国际会议。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743757.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T17:31:55+08:00",
-      "category": "policy"
     },
     {
       "title": "百所高校学子南京竞逐电池创新 青年方案对接产业需求",
@@ -1540,26 +1570,6 @@
       "sourceCountry": "CGTN",
       "pubDate": "2026-12-01T18:43:55+00:00",
       "category": "policy"
-    },
-    {
-      "title": "从落地中国到链接全球 上海浦东成为企业共赢伙伴",
-      "description": "中新网上海12月1日电 (记者 李姝徵)“在浦东这里，药物发现、生成化学、生物学研究、临床试验乃至投资，可以在同一区域内完成。”英矽智能创始人兼首席执行官亚历克斯·扎沃隆科夫(Alex Zhavoronkov)这样描述上海浦东创新生态。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740696.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-01T16:41:04+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "“深度共创”“在中国，为全球”“体系化出海” 透过关键词观察新能源汽车产业",
-      "description": "央视网消息：2026广州国际车展正在举行。往年车展，车企比的是续航里程、参数配置和价格。2026年，展台上最显眼的位置换成了电池安全、充电速度和售后保障。从单车比拼到体系协同，我国新能源汽车产业正在加速提质升级。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740713.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-01T16:35:35+08:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "商务部就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
