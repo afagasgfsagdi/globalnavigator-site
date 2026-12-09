@@ -1,7 +1,63 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-08T14:27:27.066264+00:00",
+  "updatedAt": "2026-12-09T00:59:54.259445+00:00",
   "items": [
+    {
+      "title": "全球集装箱为何“南来南往”？",
+      "description": "2025年南南集装箱贸易增速居全球主要集装箱贸易航线之首——",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745254.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-09T08:19:56+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "巴西宣布首次在华发行熊猫债 拟募资50亿元人民币",
+      "description": "中新社圣保罗12月8日电 (记者 林春茵)巴西财政部下属的国库局8日宣布，将首次在中国债券市场发行人民币计价的主权债券(熊猫债)，计划募集资金最高达50亿元人民币。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745250.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-09T08:11:09+08:00",
+      "category": "policy",
+      "continent": "south-america"
+    },
+    {
+      "title": "马克龙宣布法国将新建8座核反应堆",
+      "description": "中新社巴黎12月8日电 (记者 李洋)法国总统马克龙当地时间8日宣布，法国将新建8座核反应堆，以减少对石油能源的依赖，加速能源转型。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745240.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-09T08:10:33+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "2026年1—11月医保基金预付927亿元",
+      "description": "中新网12月9日电 据国家医保局微信公众号消息，2026年1—11月，全国339个统筹地区医保部门累计向各定点医药机构预付医保基金927亿元。国家医保局会同财政部建立医保基金预付制度以来，累计向各定点医药机构预付近2000亿元，支持医院更灵活地调配资金，确保患者得到及时有效的治疗，确保定点医药机构能够及时支付药品耗材采购款，对定点医药机构的良性运营予以坚实的保障，有力提升定点医药机构医药服务能力。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745252.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-09T08:03:27+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "把服务前移至高校科创策源最前沿 第二十届上海“金洽会”闭幕",
+      "description": "中新网上海12月8日电 (高志苗)第二十届上海金融服务实体经济洽谈会闭幕大会8日在上海交通大学上海高级金融学院举行。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10745193.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-08T23:18:36+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中新网评：“WANPY顽皮”卖个宠物粮，何须拿AI擦边",
+      "description": "中新网北京12月8日电(李雅祺)一条宠物粮广告视频，画面中心却几乎与产品无关：穿裙女性蹲下添粮，镜头对着裙底。据多家媒体近日报道，宠物食品品牌“WANPY顽皮”官方旗舰店的一则推广视频引发争议，涉事内容已下架。12月7日，该账号发布公告称，视频系平台后台AI自动生成，存在呈现方式不当、审核不严，已终止投放，并新增AIGC审核、消费者感受评估与多人交叉复核。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10745187.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-08T23:16:10+08:00",
+      "category": "policy"
+    },
     {
       "title": "中国提出到2028年制修订重点消费品国家标准400项以上",
       "description": "中新社北京12月8日电 (记者 刘亮)中国国家市场监管总局标准技术管理司副司长朱美娜8日在北京举行的新闻发布会上介绍，官方近日印发的《加快推进消费品国家标准升级工作方案(2026—2028年)》(工作方案)提出，到2028年，制修订重点消费品国家标准400项以上。",
@@ -126,6 +182,16 @@
       "continent": "asia"
     },
     {
+      "title": "My China Story: South African fruit exporter targets growth in China",
+      "link": "https://newsaf.cgtn.com/news/2026-12-09/My-China-Story-South-African-fruit-exporter-targets-growth-in-China-1SIAg6Ti5yg/p.html",
+      "pubDate": "2026-12-08T18:48:43+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "supply",
+      "continent": "africa"
+    },
+    {
       "title": "2026年新产季临沧夏威夷果出口70余吨 销往韩国俄罗斯等",
       "description": "中新网昆明12月8日电 (罗梦珊)昆明海关所属孟定海关8日消息，今年新产季(9月至11月)，临沧夏威夷果出口71.28吨、货值201.4万元，产品出口至韩国、俄罗斯等国。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-08/10745037.shtml",
@@ -173,24 +239,6 @@
       "category": "policy"
     },
     {
-      "title": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
-      "description": "中新网重庆12月8日电 (记者 刘相琳)重庆市工商联8日发布《重庆市民营经济高质量发展机会清单》(以下简称清单)，精选300个优质项目，总投资超6800亿元，向民营企业家发出“合伙邀请”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744981.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-08T17:13:14+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "婴幼儿服装国家标准升级 强化重金属等化学物质限量管控",
-      "description": "记者今天了解到，市场监管总局批准发布《机织婴幼儿服装》国家标准。该标准适用于36个月及以下婴幼儿，覆盖以纺织机织物为主要面料生产的服装，从绳带附件、化学物质、服用质量维度构建系统化技术规范，为婴幼儿健康成长保驾护航。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744975.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-08T17:03:14+08:00",
-      "category": "policy"
-    },
-    {
       "title": "报告称到2030年中国低空装备产业产值规模或达2650亿元",
       "description": "中新社广东珠海12月8日电 (记者 阮煜琳)中国航空工业集团8日在珠海发布《低空装备与技术发展展望(2026—2035)》报告。报告预计，基准情景下，到2030年中国低空装备产业产值规模约达2650亿元(人民币，下同)。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744973.shtml",
@@ -209,15 +257,6 @@
       "pubDate": "2026-12-08T17:00:48+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "瑞美好·众人行，把金融向善落在每一次公益行动中",
-      "description": "摘要：金融向善是一场没有终点的接力。三年时间不长，对于一个公益项目而言，或许只是序章，但改变正是从微小的积累开始。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744964.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-08T16:56:21+08:00",
-      "category": "policy"
     },
     {
       "title": "全球媒体聚焦｜外媒热议中国经济发展保持稳健态势",
@@ -4742,16 +4781,6 @@
       "author": "CGTN",
       "sourceCountry": "CGTN",
       "category": "policy",
-      "continent": "africa"
-    },
-    {
-      "title": "Uganda reports no active Ebola cases after Nigerian patient's transit",
-      "link": "https://newsaf.cgtn.com/news/2026-10-21/Uganda-reports-no-active-Ebola-cases-after-Nigerian-patient-s-transit-1Rqm3WLx888/p.html",
-      "pubDate": "2026-10-21T12:28:37+00:00",
-      "description": "CGTN Africa · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "supply",
       "continent": "africa"
     },
     {
