@@ -1,15 +1,291 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-10T04:09:57.123865+00:00",
+  "updatedAt": "2026-12-10T19:42:52.090325+00:00",
   "items": [
     {
-      "title": "“北上追雪”拓宽冰雪消费新空间",
-      "description": "人民论坛网评 | “北上追雪”拓宽冰雪消费新空间",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746059.shtml",
+      "title": "美国11月CPI环比下降0.1%",
+      "description": "中新社华盛顿12月10日电 美国劳工部10日发布数据称，美国11月消费者价格指数(CPI)环比下降0.1%，同比上涨3.7%。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T11:52:48+08:00",
+      "pubDate": "2026-12-10T23:56:05+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "（经济观察）中央经济工作会议12字定调对外开放新格局",
+      "description": "中新社北京12月10日电 题：中央经济工作会议12字定调对外开放新格局",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746590.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:54:07+08:00",
       "category": "policy"
+    },
+    {
+      "title": "欧盟发布“多元化欧盟”一揽子方案 中国商务部：密切关注、持续评估",
+      "description": "中新社北京12月10日电 就欧盟发布“多元化欧盟”一揽子方案，中国商务部新闻发言人10日晚间答记者问时称，中方将密切关注、持续评估欧方相关工具推进情况及对中方影响，并将坚决维护自身正当权益。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746587.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:52:57+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "中国商务部：美法案泛化国家安全，滥施“长臂管辖”",
+      "description": "中新社北京12月10日电 就美国国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本，中国商务部新闻发言人10日晚间答记者问时称，美法案泛化国家安全，滥用出口管制，滥施“长臂管辖”，中方对此强烈不满，坚决反对。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746586.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:51:49+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "（投资中国）全球水产巨头美威在天津投产三文鱼深加工生产线",
+      "description": "中新社天津12月10日电 (记者 王君妍)挪威美威集团在中国北方布局的首条三文鱼深加工生产线10日在中新天津生态城投产。项目达产后，冰鲜三文鱼产品可实现京津冀市场当日送达，预计年产值约2亿元人民币。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746564.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:47:29+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "11月中国电商物流指数稳中略升",
+      "description": "中新社北京12月10日电 (记者 阮煜琳)中国物流与采购联合会10日发布数据显示，11月份，中国电商物流指数为112.3点，环比回升0.2点，中国电商物流指数水平稳中略升，电商物流供给能力持续增强。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746563.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:46:55+08:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "今年前11个月京津冀进出口突破5万亿元 再创历史同期新高",
+      "description": "中新网天津12月10日电 (记者 王君妍)据天津海关统计，今年前11个月，京津冀地区进出口总值达5.06万亿元(人民币，下同)，同比(下同)增长17.8%，创历史同期新高，占全国进出口总值的10.2%。其中，出口1.54万亿元，增长16.3%；进口3.52万亿元，增长18.5%。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746579.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:44:22+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "广州出台跨境电商领域地方性法规",
+      "description": "中新网广州12月10日电(王华 秦小雅)广州市人民代表大会常务委员会10日发布《广州市跨境电子商务促进条例》(简称：《条例》)。这是获批建设跨境电商综合试验区十年来，广州出台的首部跨境电商领域地方性促进法规。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746577.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:42:16+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "山东济南持续“扩容”机器人应用场景 以场景开放促产业集聚",
+      "description": "中新网济南12月10日电 (记者 孙婷婷)“场景赋能 智融泉城”机器人产业高质量发展暨应用场景(第二批)发布会10日在山东济南举办。当日，济南发布包含智能制造、智慧农业、智慧建筑、智慧物流等8个领域的89个机器人产业应用场景。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746571.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:36:44+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "一张贴纸“造”出微缩世界 浙江龙港“造景贴纸”走俏市场",
+      "description": "中新网温州12月10日电(胡丰盛 文志浩)不用胶水、不用剪刀，一张贴纸就能“造”出一座微缩世界。2026年以来，“造景贴纸”等手工文创产品在年轻消费群体中持续走红。在“中国印刷城”浙江温州龙港，一批印刷企业从代加工转向自主品牌，造景贴纸订单一度排到半年之后，一条新的文创产业链正在加速成形。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746561.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:12:41+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "拓外资合作新机遇 广东外商投资企业（汕头）合作交流会举行",
+      "description": "中新网汕头12月10日电(记者 李怡青)广东外商投资企业(汕头)合作交流会10日至11日在汕头举行。广东外商投资企业协会会员单位、在汕外资企业、金融机构和香港贸易发展局、澳门特别行政区招商投资促进局及广东多地市外资协会代表和相关商协会代表等150多人参会。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746560.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T23:11:41+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "（经济观察）中国明年财政政策重“效” 货币政策延续“适度宽松”",
+      "description": "中新社北京12月10日电 (陶思阅)中央经济工作会议12月9日至10日在北京举行。会议指出，做好明年经济工作，要实施更加积极有效的财政政策、适度宽松的货币政策。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746558.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T22:50:56+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "从建制度到见实效 海南自贸港加工增值政策稳步迭代升级",
+      "description": "中新网儋州12月10日电 (记者 王子谦)加工增值免关税政策是海南自贸港“一线放开、二线管住”进出口管理制度的重要内容，自实施后经历多次升级扩围。中共海南省委全面深化改革委员会办公室一处副处长李亮10日表示，海南全岛封关后这项政策将持续优化，红利将更均衡传导至产业末梢。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746544.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T22:47:29+08:00",
+      "category": "tariff"
+    },
+    {
+      "title": "“天府游戏·IP共生”2026网络游戏出版与IP赋能产业沙龙在成都举行",
+      "description": "中新网成都12月10日电 (程兆)从金沙遗址“太阳神鸟”化身网络游戏角色，到成都城市地标融入数字游戏场景，传统文化资源如何实现更多产业化转化？12月10日，“天府游戏·IP共生”2026网络游戏出版与IP赋能产业沙龙在成都举行，50余家企业围绕文化IP开发、版权交易及跨界合作展开交流对接。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746538.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T22:35:45+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中央经济工作会议增强信心、改善预期",
+      "description": "2027年中国经济怎么干？老百姓工作生活将有哪些改变？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746511.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T22:00:37+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "浙江以标准品牌质量集成夯实县域产业根基",
+      "description": "中新网杭州12月10日电(奚金燕)质量是稳住增长底盘、培育长期竞争力的核心变量。12月9日至10日，浙江省标准强县品牌强县质量强县现场推进会在绍兴新昌召开。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746499.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:55:43+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "从“老铸造”到“新智造” 河北鸡泽以数智驱动产业升级",
+      "description": "中新网邯郸12月10日电 题：从“老铸造”到“新智造” 河北鸡泽以数智驱动产业升级",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746496.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:52:18+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "新疆铁路签约2027年协议运量2.14亿吨",
+      "description": "中新社乌鲁木齐12月10日电 (记者 苟继鹏)中国铁路乌鲁木齐局集团有限公司10日在新疆乌鲁木齐市举办2027年战略客户合作暨物流项目签约会，与29家企业签订年度战略合作协议，协议运量达2.14亿吨。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746465.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:41:36+08:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "海南“企业之家”：进一个门，办成一揽子事",
+      "description": "中新网儋州12月10日电 (记者 张茜翼)企业遇到政策难找、流程不清、诉求跟进难，该找谁？10日在儋州举行的“畅营自贸港惠企在一线”安商惠企之先进制造业专场新闻发布会上，海南省营商环境发展促进中心主任叶凯中给出答案：去“企业之家”，进一个门、办成一揽子事。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746492.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:35:54+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "2027年经济工作要把握好6个重大问题",
+      "description": "中央经济工作会议12月9日至10日在北京举行。会议认为，做好明年经济工作，要把握好几个重大问题。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746488.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:27:11+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "一图读懂中央经济工作会议",
+      "description": "中国新闻网·财经发布的国际市场与贸易资讯。打开原文查看详情。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746484.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:25:43+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问",
+      "description": "中新网12月10日电 据商务部网站10日消息，商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746485.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:15:12+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "IEC时隔5年再批准成立新技术委员会 秘书处设在中国",
+      "description": "中新社北京12月10日电 中国国家市场监管总局10日公布，国际电工委员会(IEC)近日正式批准中国提出的农业生产系统电气化技术委员会，并将秘书处设在中国。这既是IEC时隔5年再次批准成立新技术委员会，也是中国能源电力标准国际化工作的又一标志性成果。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746466.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:12:46+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "百余位境外采购商赴辽宁寻商机",
+      "description": "中新社沈阳12月10日电 (记者 韩宏)“第十七届辽宁省跨国采购洽谈活动”10日在沈阳举行，来自俄罗斯、韩国等30个国家和地区的百余位境外采购商、商协会和跨境电商企业代表与辽宁企业开展面对面洽谈。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746460.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:09:38+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "商务部：中方愿与各方就产业补贴问题加强沟通",
+      "description": "中新社北京12月10日电 (记者 尹倩芸)中华人民共和国国际贸易谈判代表(正部长级)兼商务部副部长李成钢10日在国新办新闻发布会上说，中方愿与各方就产业补贴问题加强沟通，也愿意和所有成员一样，接受彼此的贸易政策监督。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746461.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T21:09:30+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "“江村故事的世界回响”中英学术交流活动在伦敦举行",
+      "description": "中新网伦敦12月10日电 (记者 欧阳开宇)“江村故事的世界回响”中英学术交流活动日前在伦敦政治经济学院老礼堂举行。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746405.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T20:02:20+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "马斯克再就梁杰财案发声，一周内四次公开回应",
+      "description": "中新网12月10日电 近日中国公民梁杰财在美国纽约地铁遇袭身亡一案持续引发关注。美国企业家马斯克9日在社交媒体上转发一段美国有线电视新闻网(CNN)讨论梁杰财案及美国社会治安问题的节目视频，并评论道：“说得好”(Well said)。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746380.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T19:17:06+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "外媒关注中国经济稳健前行、动能向新",
+      "description": "全球媒体聚焦 | 外媒关注中国经济稳健前行、动能向新",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746301.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T17:13:49+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "哈萨克斯坦前11个月GDP增4.7% 制造业增速创16年新高",
+      "description": "中新社阿斯塔纳12月10日电 (记者 单璐)哈萨克斯坦总理府网站10日援引该国国家统计局初步数据称，今年1月至11月，哈萨克斯坦国内生产总值(GDP)同比增长4.7%。其中，制造业同比增长9.9%，增速创16年来新高。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746278.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-10T17:07:25+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "Trump, tariffs and trade reform: Brussels and Beijing's common ground",
+      "link": "https://newseu.cgtn.com/news/2026-12-11/Trump-tariffs-and-trade-reform-Brussels-and-Beijing-s-common-ground-1SLIV6ouEve/p.html",
+      "pubDate": "2026-12-10T16:56:48+00:00",
+      "description": "CGTN Europe · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "tariff",
+      "continent": "europe"
     },
     {
       "title": "开局之年 动能向新 一图看懂中国经济如何“向新而行”",
@@ -52,15 +328,6 @@
       "continent": "north-america"
     },
     {
-      "title": "算力计价走向C端，AI如何兼顾商业造血与普惠公平？",
-      "description": "文/黎秋玲",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746023.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T11:02:23+08:00",
-      "category": "policy"
-    },
-    {
       "title": "南非总统：“中国是一个庞大的市场”",
       "description": "中新社约翰内斯堡12月9日电(记者 孙翔)“我们的许多出口商已经抓住了这一机遇。如今，我们向中国出口的产品种类更多了，中国是一个庞大的市场。”",
       "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745905.shtml",
@@ -79,42 +346,6 @@
       "pubDate": "2026-12-10T10:50:30+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "金融支持激发县域消费活力——下沉市场火起来④",
-      "description": "商务部、国家金融监督管理总局等9部门联合印发的《关于进一步激发下沉市场活力 活跃县域消费的意见》(以下简称《意见》)提出，引导金融机构优化下沉市场消费领域金融服务，加强对符合条件的消费商业设施项目的金融支持。下沉金融服务是激活县域消费的“隐形”基础设施，无论是稳定商户经营，还是刺激居民消费，都离不开金融支持。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746017.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T10:48:08+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "国产自主品牌汽车为何受年轻人认可？性价比高是首因",
-      "description": "性价比高、智能化配置丰富、懂消费者需求",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745958.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T10:42:00+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "北京增设全国首个脑机接口职称评审专业",
-      "description": "中新网北京12月10日电 (记者 吕少威)记者10日从北京市人力资源和社会保障局获悉，该局和北京市药品监督管理局联合印发《关于增设脑机接口职称评审专业的通告》，正式增设脑机接口职称评审专业，畅通脑机接口专业技术人才职业发展通道。这是全国首个覆盖脑机接口全产业链的职称评审专业，标志着北京在脑机接口人才评价制度建设上率先破题，为未来产业人才队伍建设提供制度保障。脑机接口职称专业将每年组织一次评审，并于明年开展首次评审。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746003.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T10:35:48+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "迈向第三个“金色十年”，金砖国家何以聚力重塑全球治理？",
-      "description": "中新网厦门12月10日电 (冯玲玲)2026年金砖国家治国理政研讨会暨人文交流论坛于12月8日至9日在福建厦门举行。当前，全球经济与地缘政治发生深刻变革，金砖合作亦迈向第三个“金色十年”，金砖国家应如何持续扩大开放协作，进一步提升全球影响力与话语权，成为与会嘉宾共同关注的议题。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745941.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T09:57:26+08:00",
-      "category": "policy"
     },
     {
       "title": "欧盟中国商会对欧盟委员会“多元化欧盟”一揽子方案表示失望和关切",
@@ -147,13 +378,14 @@
       "continent": "asia"
     },
     {
-      "title": "AI“破壁”，9平方米摊位装下世界生意",
-      "description": "人工智能融入外贸全流程#8203;、重塑小商品生产交易，义乌再次迎来爆单潮",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745909.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T08:55:02+08:00",
-      "category": "policy"
+      "title": "Fifteen documents reveal Japanese company's role in supplying Unit 731",
+      "link": "https://news.cgtn.com/news/2026-12-10/Fifteen-documents-reveal-Japanese-company-s-role-in-supplying-Unit-731-1SLe8jZuO76/p.html",
+      "pubDate": "2026-12-10T08:47:12+00:00",
+      "description": "CGTN Asia Pacific · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "policy",
+      "continent": "asia"
     },
     {
       "title": "俄称南部城市遭乌军“大规模”袭击 已致8人死亡",
@@ -1270,26 +1502,6 @@
       "continent": "asia"
     },
     {
-      "title": "短保现制零食走俏 中国“新鲜经济”升温",
-      "description": "中新社天津12月6日电 题：短保现制零食走俏 中国“新鲜经济”升温",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743820.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T19:17:34+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "路上快、订单多、田间新！多角度感知中国活力",
-      "description": "近期，交通出行速度提升、外贸跑出订单“加速度”、科技赋能新农景，多角度感知中国活力。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743830.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T19:16:02+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "粤北翁源2230株精品国兰“飞”向美国",
       "description": "中新网广东韶关12月6日电 (记者 王坚)据广东省韶关市政府6日消息，8个品种、共2230株国兰近日在“中国兰花之乡”粤北韶关翁源完成检疫、装箱，经空运发往美国。这是翁源兰花首单自主出口美国订单，标志着当地特色花卉正式打开北美高端花卉市场大门。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743791.shtml",
@@ -1298,36 +1510,6 @@
       "pubDate": "2026-12-06T18:22:37+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "百所高校学子南京竞逐电池创新 青年方案对接产业需求",
-      "description": "中新网南京12月6日电 (记者 徐珊珊)12月5日，第九届中国大学生新能源电池创新竞赛暨第二届青年创新论坛在LG新能源南京工厂举行。活动以“绿动未来·能创无限”为主题，汇聚行业协会专家、企业代表及高校师生，共同探讨新能源电池技术前沿与产业人才培养。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743755.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T17:31:49+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "（经济观察）中国利用外资“含新量”持续提升",
-      "description": "中新社北京12月6日电 (记者 尹倩芸)外资在华布局正呈现清晰的结构性变化。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743731.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T16:31:39+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "Japanese defense minister's wife hits 2 with car in parking lot",
-      "description": "Christel Takigawa, wife of Japanese Defense Minister Shinjiro Koizumi, struck their son and a security guard with a car in a supermarket parking lot in Tokyo on Sunday, injuring both, Kyodo News reported.",
-      "link": "https://news.cgtn.com/news/2026-12-06/Japanese-defense-minister-s-wife-hits-2-with-car-in-parking-lot-1SEX7L1fsR2/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-06T13:56:09+00:00",
-      "category": "supply",
-      "continent": "asia"
     },
     {
       "title": "巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇",
@@ -1370,16 +1552,6 @@
       "continent": "africa"
     },
     {
-      "title": "从技术突破到场景落地：AIE电子展见证中国智造“加速跑”",
-      "description": "中新网珠海12月6日电 (记者 邓媛雯)智能机器人不仅可以进行工业产线作业，而且还可以成长为智能陪伴伙伴，智能配送车也即将驶上横琴街头……12月5日，为期三天的2026全球智能制造与电子产品博览会(简称“AIE电子展”)在珠海落幕，一幅从“技术突破”走向“场景落地”的智造图景徐徐展开。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743581.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-06T09:26:34+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "Shenzhen APEC turns Asia-Pacific's shared vision into common interests",
       "description": "On November 18 and 19, the Economic Leaders of the Asia-Pacific Economic Cooperation (APEC) gathered in Shenzhen and adopted the Shenzhen Outlook under the theme \"Building an Asia-Pacific Community to Prosper Together.\"",
       "link": "https://news.cgtn.com/news/2026-12-06/Shenzhen-APEC-turns-Asia-Pacific-s-shared-vision-into-common-interests-1SExioIcaek/p.html",
@@ -1387,16 +1559,6 @@
       "sourceCountry": "CGTN",
       "pubDate": "2026-12-06T08:28:20+00:00",
       "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "China counters tariffs with supply-chain resilience and opening-up",
-      "description": "The so-called \"excess capacity\" is little more than an attempt to politicize normal industrial competition.",
-      "link": "https://news.cgtn.com/news/2026-12-06/China-counters-tariffs-with-supply-chain-resilience-and-opening-up-1SEswbs1fnq/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-06T07:56:49+00:00",
-      "category": "tariff",
       "continent": "asia"
     },
     {
@@ -3462,16 +3624,6 @@
       "continent": "europe"
     },
     {
-      "title": "欧盟称今年前三季度经济增长好于预期",
-      "description": "中新网布鲁塞尔11月17日电 (记者 德永健)欧盟17日发布欧洲经济秋季展望报告，表示受商品出口强劲反弹等因素驱动，今年前三季度欧盟经济增长好于预期。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-17/10733772.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-17T21:46:03+08:00",
-      "category": "policy",
-      "continent": "europe"
-    },
-    {
       "title": "APEC takeaways: Xi meetings, trade deals, and AI",
       "link": "https://newsus.cgtn.com/news/2026-11-18/-APEC-takeaways-Xi-meetings-trade-deals-and-AI-1S9ZVNWueek/p.html",
       "pubDate": "2026-11-17T21:36:04+00:00",
@@ -3499,16 +3651,6 @@
       "pubDate": "2026-11-17T17:08:18+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "俄总统特别代表抵深后发布首张照片：APEC会议致力于合作与繁荣",
-      "description": "中新网11月17日电 据“今日俄罗斯”(RT)报道，11月17日，俄罗斯总统特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫在社交平台X上发布了自己此次中国之行的首张照片，宣布抵达深圳，参加亚太经合组织(APEC)相关活动。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-17/10733525.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-17T16:36:44+08:00",
-      "category": "policy",
-      "continent": "europe"
     },
     {
       "title": "China, Canada agree to two-year extension of exemptions",
@@ -3539,16 +3681,6 @@
       "pubDate": "2026-11-17T11:24:07+00:00",
       "category": "policy",
       "continent": "africa"
-    },
-    {
-      "title": "2026年欧元金融周“中国日”活动在法兰克福举行",
-      "description": "中新社法兰克福11月16日电 (记者 马秀秀)2026年欧元金融周“中国日”活动16日在德国法兰克福举行。来自中欧双方政治、经济、金融等各界代表与会，围绕进一步加强中德、中欧经济金融合作等议题展开探讨。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-17/10733173.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-17T07:38:33+08:00",
-      "category": "policy",
-      "continent": "europe"
     },
     {
       "title": "From the lab to the last mile: How Chinese medical AI is going global",
@@ -3600,16 +3732,6 @@
       "continent": "africa"
     },
     {
-      "title": "Crimean Bridge attacked as Russia reports massive drone strikes",
-      "description": "The Crimean Bridge came under attack with traffic restrictions expected to remain in place until around midday on Monday, Russian media reported.",
-      "link": "https://news.cgtn.com/news/2026-11-16/news-1S7hKwQqaPe/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-11-16T06:21:19+00:00",
-      "category": "supply",
-      "continent": "europe"
-    },
-    {
       "title": "COP31: Former Chilean minister: Open markets key to green transition",
       "description": "COP31: Former Chilean minister: Open markets key to green transition",
       "link": "https://news.cgtn.com/news/2026-11-16/COP31-Former-Chilean-minister-Open-markets-key-to-green-transition-1S76uW3L0yc/p.html",
@@ -3658,16 +3780,6 @@
       "pubDate": "2026-11-15T09:24:15+08:00",
       "category": "policy",
       "continent": "africa"
-    },
-    {
-      "title": "China-Germany animation 'Panda and Gummy Bear' launches in Berlin",
-      "description": "An international launch ceremony for the China-Germany animated coproduction series Panda and Gummy Bear was held in Berlin, Germany, on November 13, bringing together Chinese and German partners behind the series.",
-      "link": "https://news.cgtn.com/news/2026-11-15/China-Germany-animation-Panda-and-Gummy-Bear-launches-in-Berlin-1S5KLNlaahq/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-11-15T08:49:14+00:00",
-      "category": "policy",
-      "continent": "europe"
     },
     {
       "title": "China and ASEAN in Manila: Building on strong trade ties",
@@ -3959,26 +4071,6 @@
       "continent": "south-america"
     },
     {
-      "title": "财政部在加拿大成功发行人民币绿色主权债券",
-      "description": "中新网11月11日电 据财政部微信公众号11日消息，近日，中华人民共和国财政部代表中央政府在加拿大成功发行了40亿元人民币绿色主权债券。其中，3年期20亿元，发行利率为1.4%；5年期20亿元，发行利率为1.5%。本次人民币绿色主权债券受到市场热烈欢迎，国际投资者认购踊跃，总认购金额540.4亿元，是发行金额的13.5倍。本次发行是财政部首次在加拿大发行人民币绿色主权债券，是落实第二次中加经济财金战略对话的重要举措，对于深化中加绿色和经济金融领域交流合作具有重要意义。",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-11/10730311.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-11T17:56:37+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
-      "title": "印度官员称印美继续磋商双边贸易协议",
-      "description": "中新网11月11日电 据路透社报道，一名印度官员当地时间10日表示，印度正与美国继续磋商，敲定双边贸易协议的第一阶段内容，美国官员本月早些时候曾访问印度，就相关事宜举行讨论。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-11/10730069.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-11T13:51:08+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
       "title": "委内瑞拉修法向私人开放电力领域",
       "description": "中新社北京11月11日电 加拉加斯消息：委内瑞拉全国代表大会11月10日一致通过对《国家电力系统与服务组织法》的部分修改，允许私人企业参与发电等活动。",
       "link": "https://www.chinanews.com.cn/gj/2026/11-11/10730022.shtml",
@@ -3987,16 +4079,6 @@
       "pubDate": "2026-11-11T13:15:00+08:00",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "一艘运载4万吨俄柴油的油轮驶向纽约，却在“临门一脚”时停航？",
-      "description": "中新网11月11日电 据路透社援引当地时间11月10日公布的航运数据，一艘装载约4万吨俄罗斯柴油、原计划驶往美国纽约的油轮已在美国东海岸外海停航。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-11/10729931.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-11T10:50:10+08:00",
-      "category": "supply",
-      "continent": "north-america"
     },
     {
       "title": "New China-Peru free trade agreement takes effect",
