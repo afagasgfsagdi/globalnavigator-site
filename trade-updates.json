@@ -1,69 +1,197 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-13T23:48:45.675125+00:00",
+  "updatedAt": "2026-12-14T14:07:02.724751+00:00",
   "items": [
     {
-      "title": "冰雪热带火“冷装备” 国产滑雪手套订单已排至2027年",
-      "description": "随着新雪季到来，冰雪运动热度持续走高。滑雪手套是雪场上必不可少的防护装备。山东嘉祥是国内主要手套生产基地之一，年产各类手套约8000万双，其中滑雪手套占国内市场份额六成以上，出口量接近全国八成，目前当地正迎来生产旺季。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748054.shtml",
+      "title": "菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒",
+      "description": "中新网马尼拉12月14日电 菲律宾海关局14日表示，执法部门近日在马尼拉国际集装箱港查获约1.12吨被当地人称作“沙雾”的冰毒，估值约76亿比索(约合1.2亿美元)，创该局历史上毒品查获数量新高。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748657.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-14T06:46:29+08:00",
+      "pubDate": "2026-12-14T21:59:43+08:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "杭州工业智能创新生态基地成立",
+      "description": "中新网杭州12月14日电 (钱晨菲 谭西涵)14日，智谱阿尔法AI开源生态社区开放暨杭州工业智能创新生态基地揭牌活动在杭州市上城区凤起·上城智荟人工智能产业园举行，旨在通过开源生态与产业基地双轮驱动，加速人工智能技术成果向真实场景转化。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748652.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T21:51:30+08:00",
       "category": "policy"
     },
     {
-      "title": "专家解读中央经济工作会议，这些提法值得关注",
-      "description": "中央经济工作会议12月9日至10日在北京举行。就会议的一些重要提法，我们采访了多位专家。一起了解。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10748001.shtml",
+      "title": "中国证监会：进一步健全用好稳市机制",
+      "description": "中新社北京12月14日电 据中国证监会14日消息，中国证监会主席吴清近日主持召开党委(扩大)会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。会议提出，坚持稳字当头，进一步健全用好稳市机制。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748640.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T21:07:09+08:00",
+      "pubDate": "2026-12-14T21:31:37+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "中国商务部回应美对量子、半导体领域相关物项实施出口管制",
+      "description": "中新社北京12月14日电 就美国对量子、半导体领域相关物项实施出口管制，中国商务部新闻发言人14日晚间答记者问时称，美方泛化国家安全概念，滥用出口管制措施，敦促美方纠正错误做法。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748641.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T21:29:57+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "绿色产业发展与合作国际研讨会在天津举行 三项成果发布",
+      "description": "中新网天津12月14日电 (记者 周亚强)绿色产业发展与合作国际研讨会13日在位于天津市静海区的中国—上海合作组织绿色产业发展合作区开幕。来自政府部门、国际组织、高校、科研院所及行业企业的代表围绕绿色产业合作、循环经济、绿色金融等议题开展研讨。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748580.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T21:22:39+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+      "description": "问：美东时间12月11日，美商务部在《联邦纪事》发布新规，对量子、半导体领域4类物项新增实施出口管制。请问商务部对此有何评论？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T21:04:58+08:00",
+      "category": "tariff"
+    },
+    {
+      "title": "中投公司年报：对外投资过去十年累计年化净收益率为8.6%",
+      "description": "中新社北京12月14日电 (陶思阅)中国投资有限责任公司(简称中投公司)14日发布的年报显示，截至2025年12月31日，公司总资产为1.81万亿美元，净资产为1.56万亿美元，对外投资过去十年累计年化净收益率为8.6%，超出十年业绩目标223个基点。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748575.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T21:00:17+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "上观时评｜激发内需新潜力·展望2027①",
+      "description": "【编者按】2026年，中国经济稳健前行，实现“十五五”良好开局。展望2027年，外部环境不确定性依旧，自身转型发展处在关键时期，需要克服不少困难。推动经济持续向新向优向好发展，很大程度要看对那些结构性问题和关键矛盾的处理，能否做到“把握新情况，争取主动权”。中央经济工作会议已定调部署，解放日报·上观新闻今日起推出“展望2027”系列经济评论——对2027年的中国经济，我们有充足的理由抱以更大期待。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748619.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T20:59:37+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "因网而聚的百亿元级家具产业",
+      "description": "走进江苏徐州睢宁县沙集镇电商大道，马路两侧物流基地、直播中心、生产工厂遍地开花，床、桌、柜、椅等各类打包好的家具陆续被搬运上车，发往全国各地，甚至远销海外。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748616.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T20:57:39+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "四川探索健全新就业群体劳动权益保障机制",
+      "description": "中新网成都12月14日电 (单鹏)新就业群体是数字经济和平台企业催生出的新的劳动就业形态，在用工关系、管理模式、从业方式、报酬计价以及从业者流动等方面具有“非标准化”的特征。劳动权益保障如何适应“非标准化”用工特征？这亟需改革性的政策制度供给。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748591.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T20:49:05+08:00",
       "category": "policy"
     },
     {
-      "title": "新增“有效”，明年财政政策取向释放新信号",
-      "description": "聚焦中央经济工作会议｜新增“有效”，明年财政政策取向释放新信号",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747986.shtml",
+      "title": "外资机构看好2027年中国经济发展新动能",
+      "description": "中新社上海12月14日电 (记者 姜煜)专业服务机构毕马威14日发布《2027年宏观经济十大趋势展望》报告称，2027年中国经济新旧动能转换将进一步加速。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748574.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T20:46:08+08:00",
+      "pubDate": "2026-12-14T20:44:47+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "今年以来北京人形机器人出货量全国第一",
+      "description": "中新网北京12月14日电 (记者 吕少威)2026年以来，北京人形机器人产业跑出了高质量发展的“加速度”，北京新培育了11家产业链上下游独角兽企业。人形机器人出货量全国第一，出货量和产值都翻了一番。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748571.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T20:33:36+08:00",
       "category": "policy"
     },
     {
-      "title": "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能",
-      "description": "本周",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747984.shtml",
+      "title": "贷款“明白纸”、工业“标准地” 山西晋中为民营企业降本减负",
+      "description": "中新网晋中12月14日电 (记者 杨杰英)一张“贷款明白纸”，让企业贷款的综合成本一目了然；一块工业“标准地”，让民营企业拿地的前期投入降下来。围绕融资成本、税费负担、项目用地和民间投资等民营企业关切，山西晋中正推出一批具体举措。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748552.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T20:44:46+08:00",
+      "pubDate": "2026-12-14T20:06:23+08:00",
       "category": "policy"
     },
     {
-      "title": "聚才强“链”产研协同 浙江金华促机器人产业加速跑",
-      "description": "中新网金华12月13日电(蓝伊旎 唐旭昱 方玉玲)近日，在浙江金华经济技术开发区(以下简称“金华开发区”)，浙江工业大学金华创新联合研究院的智能制造实验室内正在开展新一轮四足机器人产品测试，关节扭矩、电机温度、步态偏差等运行参数在屏幕上实时更新。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747974.shtml",
+      "title": "海南鲜冻文昌鸡首次“飞”入新加坡",
+      "description": "中新网海南文昌12月14日电(韩彩虹 冯静雯)12月14日，海南首单出口新加坡的鲜冻文昌鸡从海口美兰国际机场空运发往新加坡。此次出口是海南获得新加坡相关准入后鲜冻文昌鸡面向当地市场的首批订单，进一步拓宽文昌鸡出海通道。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748549.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T20:41:22+08:00",
+      "pubDate": "2026-12-14T19:56:54+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "11月末中国社会融资规模存量超470万亿元",
+      "description": "中新社北京12月14日电 (陶思阅)中国央行12月14日发布的11月金融数据显示，初步统计，11月末社会融资规模存量为470.67万亿元(人民币，下同)，同比增长7%。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748535.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T19:43:13+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "广东湛江前11个月进出口规模超去年全年",
+      "description": "中新网湛江12月14日电 (梁盛 刘汉雄 范志坚)据广东湛江海关14日公布的统计数据，今年前11个月，湛江市外贸运行稳中有进，对外开放韧性与活力持续彰显，进出口总值达693.1亿元，同比(下同)增长25%，已超过去年全年。其中，出口232.5亿元，增长28%，增速分别跑赢全国9.9个百分点、全省12.4个百分点；进口460.6亿元，增长23.5%。11月单月同比增长94.4%，创下年内新高。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748514.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T19:33:05+08:00",
       "category": "policy"
     },
     {
-      "title": "宁夏银川：以周末经济拓宽消费空间",
-      "description": "中新网银川12月13日电 题：宁夏银川：以周末经济拓宽消费空间",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747957.shtml",
+      "title": "11月末中国M2余额超360万亿元 同比增7.1%",
+      "description": "中新社北京12月14日电 (陶思阅)中国央行14日公布的最新金融数据显示，11月末，广义货币(M2)余额361.04万亿元(人民币，下同)，同比增长7.1%。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748508.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T20:19:51+08:00",
+      "pubDate": "2026-12-14T19:31:19+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "云南成立林下经济产业创新联盟 国际研讨会同时在西双版纳召开",
+      "description": "中新网西双版纳12月14日电 (柏顺文)14日，云南省林下经济高质量发展暨橡胶林下可可产业发展国际研讨会在西双版纳傣族自治州举行，云南省林下经济产业创新联盟正式成立。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748528.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-14T19:28:52+08:00",
       "category": "policy"
     },
     {
-      "title": "“在亦庄、为全球” 北京经开区发布“十五五”营商环境建设规划",
-      "description": "中新网北京12月13日电 (记者 杜燕)“十五五”期间，北京经济技术开发区锚定建设新质生产力典范区、京津冀协同发展战略节点、国际一流高端产业综合新城核心目标，以提升企业群众获得感、满意度为出发点，深化机制改革和政策创新，强化全周期企业服务质效，加快建设与新质生产力相适配的营商环境。到2030年，区内企业活力迸发、创新人才集聚、产业生态繁荣、城市魅力彰显，营商环境在全市的示范引领作用显著增强。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747965.shtml",
+      "title": "视频｜美国经济学家：中国取得的成就前所未有",
+      "description": "近日，美国经济学家、马萨诸塞大学阿默斯特分校荣休教授理查德·沃尔夫在接受美国知名社交媒体博主、地缘政治分析师赛勒斯·詹森采访时表示，中国取得的成就前所未有。对于全球南方国家而言，中国的发展道路具有借鉴意义。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748481.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T20:11:58+08:00",
-      "category": "policy"
+      "pubDate": "2026-12-14T18:30:07+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "Serbia plant blast death toll rises to 14 as search continues",
+      "description": "Serbian firefighters discovered another body while searching the site of an explosion at a military plant in Baric late Saturday, bringing the death toll to 14, local media reported.",
+      "link": "https://news.cgtn.com/news/2026-12-14/Serbia-plant-blast-death-toll-rises-to-14-as-search-continues-1SRfhhkl4E8/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T23:30:21+00:00",
+      "category": "supply"
     },
     {
       "title": "（经济观察）美企加码投资中国 深耕意愿增强",
@@ -96,15 +224,6 @@
       "continent": "europe"
     },
     {
-      "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
-      "description": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747805.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T17:58:57+08:00",
-      "category": "policy"
-    },
-    {
       "title": "壹视界·微视频 | “十五五”开局，中国经济稳在哪、新在哪？",
       "description": "2026年，是中国共产党成立105周年、长征胜利90周年，也是“十五五”开局之年。历史与未来在此交汇。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747853.shtml",
@@ -113,15 +232,6 @@
       "pubDate": "2026-12-13T17:58:33+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "专家学者在合肥共话量子科技和产业“云应用”",
-      "description": "中新网合肥12月13日电 (朱孔阳)量子计算机接入云平台后，如何用它解决实际问题？2026量子科技和产业大会软件与云平台专题论坛13日在合肥举行，专家学者共话量子科技和产业“云应用”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747889.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T17:48:54+08:00",
-      "category": "policy"
     },
     {
       "title": "2026中国设计智造大奖颁奖盛典在杭州举行",
@@ -134,15 +244,6 @@
       "continent": "asia"
     },
     {
-      "title": "“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
-      "description": "中新网绍兴12月13日电 题：“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747886.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T17:40:46+08:00",
-      "category": "policy"
-    },
-    {
       "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
       "description": "近日，在美国佛罗里达州迈阿密大都会区经营国际货运代理生意的刘伟手机不时响起。尽管年末并非货运旺季，但还是有不少客户联系他，希望把货物从中国运至美国。他一边核对船期，一边协调装箱、报关与转运细节。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml",
@@ -151,24 +252,6 @@
       "pubDate": "2026-12-13T16:31:38+08:00",
       "category": "supply",
       "continent": "north-america"
-    },
-    {
-      "title": "（乡村行·看振兴）福建泰宁建成种子加工共享平台 制种产业补链升级",
-      "description": "中新网福建泰宁12月13日电 (熊明欢)近日，在福建省泰宁县朱口镇神后垅，县级种子加工共享平台车间机器轰鸣，收购、加工包装、仓储等功能区全线运转。这座共享平台，正为当地水稻制种产业补齐加工仓储短板，推动种业全链条升级。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747844.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T15:59:08+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "数字贸易国际合作城市法律服务平台在天津签约",
-      "description": "中新网天津12月13日电 (记者 周亚强)数字贸易国际合作城市法律服务平台市场运营签约仪式12日在天津举行，标志着该平台由体系建设迈入服务普及阶段。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747828.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T15:43:58+08:00",
-      "category": "policy"
     },
     {
       "title": "不止代步 中国新能源汽车拓展多元生活场景",
@@ -181,21 +264,12 @@
       "continent": "asia"
     },
     {
-      "title": "田野上新，乡村正兴——2026良好开局的农业新答卷",
-      "description": "2026年全国粮食产量14446.9亿斤，连续三年稳定在1.4万亿斤以上，农业科技进步贡献率超64%，农业科技创新整体水平跻身世界第一方阵。数据背后，是农业生产方式、经营模式与乡村产业形态的深刻变革。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747824.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T15:26:47+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "当好“超级买家” 明年我国将适当扩大进口",
-      "description": "聚焦中央经济工作会议｜当好“超级买家” 明年我国将适当扩大进口",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747817.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-13T15:21:58+08:00",
+      "title": "What's sabotage behind the Serbian explosion?",
+      "description": "Three days of national mourning have been declared after a massive explosion at a Serbian arms factory left several people dead and many others injured.Authorities are investigating the cause of the blast, including possible sabotage.",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/What-s-sabotage-behind-the-Serbian-explosion--1SPFvhBp0OY/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T14:57:04+00:00",
       "category": "policy"
     },
     {
@@ -205,6 +279,16 @@
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-13T14:14:49+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "Israeli FM vows to tackle 'Jewish terrorism' in West Bank",
+      "description": "Israel's new Foreign Minister Yair Lapid described the suffering of Palestinians in Gaza as a \"human tragedy\" on Sunday, signaling a shift in Israel's approach to the Palestinians after years of far-right rule.",
+      "link": "https://news.cgtn.com/news/2026-12-13/Israeli-FM-vows-to-tackle-Jewish-terrorism-in-West-Bank-1SQyO3ACwGA/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T13:40:31+00:00",
       "category": "policy",
       "continent": "asia"
     },
@@ -239,12 +323,61 @@
       "continent": "asia"
     },
     {
-      "title": "Newly released records reveal how a Japanese company supplied Unit 731",
-      "link": "https://news.cgtn.com/news/2026-12-13/Newly-released-records-reveal-how-a-Japanese-company-supplied-Unit-731-1SPRat1NHXy/p.html",
-      "pubDate": "2026-12-13T06:09:05+00:00",
-      "description": "CGTN Asia Pacific · International market and trade coverage.",
+      "title": "G20 2026: In search of new drivers of global economic growth",
+      "description": "As sources of global growth become increasingly diversified, practical cooperation among G20 members could help reduce economic uncertainty, unlock the potential of innovation and create conditions for more stable, sustainable and inclusive global growth.",
+      "link": "https://news.cgtn.com/news/2026-12-13/G20-2026-In-search-of-new-drivers-of-global-economic-growth-1SQ1GHaVLxe/p.html",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T10:10:06+00:00",
+      "category": "policy"
+    },
+    {
+      "title": "What's ahead for China's economy in 2027?",
+      "description": "Held toward the end of each year, China's Central Economic Work Conference sets the direction of the country's economic policy for the year ahead. The 2026 conference concluded in Beijing on December 10. While specific growth targets and more detailed policy measures are expected at next year's two sessions, the annual meetings of China's national legislature and top political advisory body, the Central Economic Work Conference offers important insights into the country's economic priorities.",
+      "link": "https://news.cgtn.com/news/2026-12-13/What-s-ahead-for-China-s-economy-in-2027--1SQ9LV2rPby/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T08:56:48+00:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "New tools for all trades: Inside China's new quality productive forces",
+      "description": "New tools for all trades: Inside China's new quality productive forces",
+      "link": "https://news.cgtn.com/news/2026-12-13/New-tools-for-all-trades-Inside-China-s-new-quality-productive-forces-1SQb4EymIqk/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T08:24:01+00:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "China advances high-standard opening-up, shares opportunities globally",
+      "description": "As China advances high-standard opening-up, its expanding market, growing imports and broader access for foreign investors are creating new opportunities for global businesses and trading partners.",
+      "link": "https://news.cgtn.com/news/2026-12-13/China-advances-high-standard-opening-up-shares-opportunities-globally-1SQ9DNChrsk/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T08:09:33+00:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "How a Test Track is Producing New Momentum for China's Economy",
+      "description": "A quiet test track in the hills of China may offer valuable insight into a variety of sectors, from green travel, cross‑border trade and industrial innovation. In Suzhou, a team of young engineers is redefining the future of e‑bikes: automatic gear shifting that is powered by a gyroscope, core components they developed completely on their own, and a product cycle of just 2 years.",
+      "link": "https://news.cgtn.com/news/2026-12-13/How-a-Test-Track-is-Producing-New-Momentum-for-China-s-Economy-1SOWNo8DjyM/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T08:03:43+00:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "Newly released records reveal how a Japanese company supplied Unit 731",
+      "description": "Newly released records reveal how a Japanese company supplied Unit 731",
+      "link": "https://news.cgtn.com/news/2026-12-13/Newly-released-records-reveal-how-a-Japanese-company-supplied-Unit-731-1SPRat1NHXy/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-13T06:09:05+00:00",
       "category": "policy",
       "continent": "asia"
     },
@@ -459,15 +592,6 @@
       "continent": "asia"
     },
     {
-      "title": "Quick charge, long chain: What G20 energy cooperation really means",
-      "description": "Your EV charging gun represents the final link in a supply chain that starts at a mine on another continent.",
-      "link": "https://news.cgtn.com/news/2026-12-12/Quick-charge-long-chain-What-G20-energy-cooperation-really-means-1SODC78sJY4/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-12T12:25:32+00:00",
-      "category": "supply"
-    },
-    {
       "title": "闪评｜日本安保经费拟翻倍 军事扩张野心挤压民生",
       "description": "总台记者12月10日获悉，日本政府拟在年内修订的“安保三文件”中明确提出，到2031财年，将安保相关经费提升至相当于2026财年国内生产总值(GDP)的3%，实际规模接近当前水平的两倍。日本2027财年起五年的安保相关经费总额或超过80万亿日元。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747344.shtml",
@@ -539,11 +663,11 @@
     },
     {
       "title": "UN Security Council extends Sudan sanctions by two months",
-      "description": "The UN Security Council has extended its sanctions on Sudan by two months, until February 12, 2027, maintaining targeted sanctions and an arms embargo as members remain divided over proposals to strengthen the measures.",
       "link": "https://newsaf.cgtn.com/news/2026-12-12/UN-Security-Council-extends-Sudan-sanctions-by-two-months-1SOCYPVbsly/p.html",
+      "pubDate": "2026-12-12T10:15:51+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "pubDate": "2026-12-12T10:15:51+00:00",
       "category": "policy",
       "continent": "africa"
     },
@@ -576,15 +700,6 @@
       "pubDate": "2026-12-12T09:48:14+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "At least 11 killed, 1,642 injured in blasts at Serbian defense plant",
-      "description": "The death toll from a series of early Saturday blasts at Serbia's Prva Iskra-Namenska explosives plant in Baric, just outside the capital Belgrade, has risen to 11, including a firefighter, local media reported.",
-      "link": "https://news.cgtn.com/news/2026-12-12/news-1SOy220hUf6/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-12T07:56:13+00:00",
-      "category": "supply"
     },
     {
       "title": "Xi's vision for global economic governance: development at the core",
@@ -635,33 +750,6 @@
       "pubDate": "2026-12-12T06:33:10+08:00",
       "category": "policy",
       "continent": "europe"
-    },
-    {
-      "title": "AI Goes to Work",
-      "description": "The real change begins when AI leaves the lab. In Yiwu's livestream studios, in its startup offices and on its brightly lit factory floors, AI helps merchants take orders, helps designers turn ideas into images and lets small teams do the work of much larger ones. We meet the people putting AI to work.",
-      "link": "https://news.cgtn.com/news/2026-12-12/AI-Goes-to-Work-1SNdZHhltRK/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-12T06:05:16+00:00",
-      "category": "policy"
-    },
-    {
-      "title": "Connected by Trade",
-      "description": "Trade brings people together, one deal at a time. In Yiwu, a father hands the family shop over to his son. Along the supply chain, small firms work with big manufacturers, and trucks haul goods bound for markets around the world. Behind every container are people willing to take a chance.",
-      "link": "https://news.cgtn.com/news/2026-12-12/Connected-by-Trade-1SNej5SEOSA/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-12T06:03:27+00:00",
-      "category": "supply"
-    },
-    {
-      "title": "Shanghai promotes high-quality consumption through service economy",
-      "description": "Shanghai promotes high-quality consumption through service economy",
-      "link": "https://news.cgtn.com/news/2026-12-12/Shanghai-promotes-high-quality-consumption-through-service-economy-1SOavqhbRF6/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-12T05:02:22+00:00",
-      "category": "policy"
     },
     {
       "title": "G20 Miami summit: A narrowing agenda, unanswered demands",
@@ -983,6 +1071,15 @@
       "continent": "asia"
     },
     {
+      "title": "Graphics: Key shifts at the 2026 Central Economic Work Conference",
+      "description": "Graphics: Key shifts at the 2026 Central Economic Work Conference",
+      "link": "https://news.cgtn.com/news/2026-12-11/Graphics-Key-shifts-at-the-2026-Central-Economic-Work-Conference-1SN73l94ebe/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-11T11:23:23+00:00",
+      "category": "policy"
+    },
+    {
       "title": "As some build walls, China’s 25 WTO years back its open trade pledge",
       "description": "The WTO has driven global trade growth since 1995, but rising protectionism is challenging the multilateral trading system. Since joining in 2001, China has lowered tariffs, expanded market access and become a major force in global trade, contributing around 30% of global economic growth. As some economies turn toward trade barriers, China continues to advocate openness and multilateral cooperation. Its 25-year journey demonstrates how integration into the global economy can promote shared prosperity.",
       "link": "https://news.cgtn.com/news/2026-12-11/As-some-build-walls-China-s-25-WTO-years-back-its-open-trade-pledge-1SMMhLuFS0M/p.html",
@@ -1194,11 +1291,11 @@
     },
     {
       "title": "Zapatistas support families of missing persons",
-      "description": "Zapatistas support families of missing persons",
       "link": "https://newsus.cgtn.com/news/2026-12-11/Zapatistas-support-families-of-missing-persons-1SMbWvKmd32/p.html",
+      "pubDate": "2026-12-11T00:40:26+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "pubDate": "2026-12-11T00:40:26+00:00",
       "category": "supply"
     },
     {
@@ -1392,36 +1489,6 @@
       "continent": "asia"
     },
     {
-      "title": "勇毅前行开新局——2026年中国经济回望丨关山万重 一路向前",
-      "description": "2026年是“十五五”开局之年。外部环境风高浪急，不确定性上升，国内经济发展也面临诸多挑战。以习近平同志为核心的党中央统筹把握中华民族伟大复兴战略全局和世界百年未有之大变局，统筹发展和安全，以历史主动精神克难关、战风险、迎挑战，集中力量办好自己的事，推动中国经济持续向新向优向好发展。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745989.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T11:29:57+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "AI for Chinese Merchants: A Helping Hand, Not a Replacement",
-      "description": "At the Yiwu Global Digital Trade Center, digital human Wanrong introduces the market in 27 languages. Today, more and more young merchants are using AI for short videos and livestreaming, with one merchant's AI avatar even hosting livestreams and interacting with customers for her. In Hangzhou, a team of about 20 uses AI to create cover images, respond to comments and process orders automatically, aiming for the output of 2,000 people.",
-      "link": "https://news.cgtn.com/news/2026-12-10/AI-for-Chinese-Merchants-A-Helping-Hand-Not-a-Replacement-1SL7mnmbJBK/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T11:18:30+00:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "守好药食同源产业“第一公里”：无限极牵头制定的3个团体标准在京发布",
-      "description": "12月4日，由北京中医药大学与无限极(中国)有限公司联合主办的2026药食同源及保健食品用中药材源头质量管理论坛暨系列团体标准发布会在北京举行。会上，三项药食同源及保健食品用中药材团体标准正式发布，填补了该领域源头质量管理标准的空白。国家相关机构代表、科研院所和高校专家、中药材企业代表及媒体代表等50余人参会。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746032.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T11:17:42+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "中国驻美国使馆参加2026年“冬日国际”大使馆展会活动",
       "description": "中新网华盛顿12月9日电 12月8日，中国驻美国大使馆应邀参加华盛顿特区罗纳德·里根大厦和国际贸易中心举行的第13届“冬日国际”(Winternational)大使馆展会。70余国驻美使馆及相关机构现场设展，集中展示各国特色文化、传统工艺和旅游资源，吸引超万名当地民众参观互动。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745938.shtml",
@@ -1450,26 +1517,6 @@
       "pubDate": "2026-12-10T10:50:30+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "China's Central Economic Work Conference maps out 2027 priorities",
-      "description": "China has laid out its economic priorities for 2027 in pursuit of innovation-driven, high-quality and sound development at the annual Central Economic Work Conference, held in Beijing from Wednesday to Thursday.",
-      "link": "https://news.cgtn.com/news/2026-12-10/China-holds-Central-Economic-Work-Conference-1SLo4eITTWg/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T10:48:14+00:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "In Focus: China's economy ahead | What makes China's policy mix work?",
-      "description": "Economic and social development is a systemic undertaking. In China, policies are issued across a wide range of departments and sectors. The hard part is making them pull in the same direction — and turning that combined force into confidence in the economy. How to achieve this goal?",
-      "link": "https://news.cgtn.com/news/2026-12-10/In-Focus-What-makes-China-s-policy-mix-work--1SLjwjvBvws/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T10:20:48+00:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "South African media executive sees new opportunities in China",
@@ -1502,55 +1549,6 @@
       "continent": "europe"
     },
     {
-      "title": "12月10日人民币对美元中间价报6.7053 上调28个基点",
-      "description": "中新网12月10日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月10日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7053元，上调28个基点。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745921.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T09:27:18+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "从实验室到生产线 新华网《中国创新力量》聚焦康弘药业基因治疗创新突破",
-      "description": "近日，新华网大型系列节目《中国创新力量》播出康弘药业专题——《从实验室到生产线：中国基因治疗创新走向全球竞争前沿》。国家级主流媒体走进康弘药业基因药物生产基地，向全国观众展现康弘在基因治疗领域从研发到产业化的先进成果。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745925.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T09:27:06+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "People as a driving force: Direct exchanges key to China-US stability",
-      "description": "The US-China People's Dialogue 2026, held from Monday to Thursday, has brought together delegates from different sectors, including education, technology, business, culture, sports and tourism.",
-      "link": "https://news.cgtn.com/news/2026-12-10/People-as-a-driving-force-Direct-exchanges-key-to-China-US-stability-1SLhqjTKZH2/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T09:25:11+00:00",
-      "category": "supply",
-      "continent": "asia"
-    },
-    {
-      "title": "The Fed hikes again: Is a new tightening cycle underway?",
-      "description": "The Federal Reserve is tightening again. But this time, the path ahead may be far less straightforward. For economies heavily reliant on external financing, the impact could extend beyond debt repayment, weighing on investment and economic growth. For global investors and borrowers, the challenge will be navigating increasingly divergent monetary policy paths alongside potentially higher borrowing costs.",
-      "link": "https://news.cgtn.com/news/2026-12-10/The-Fed-hikes-again-Is-a-new-tightening-cycle-underway--1SLe5KBrFHW/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T09:20:57+00:00",
-      "category": "policy"
-    },
-    {
-      "title": "Graphics: China's trade surges 25 years after WTO entry",
-      "description": "Graphics: China's trade surges 25 years after WTO entry",
-      "link": "https://news.cgtn.com/news/2026-12-10/Graphics-China-s-trade-surges-25-years-after-WTO-entry-1SLhl9GwG8E/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T09:00:38+00:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "Fifteen documents reveal Japanese company's role in supplying Unit 731",
       "link": "https://news.cgtn.com/news/2026-12-10/Fifteen-documents-reveal-Japanese-company-s-role-in-supplying-Unit-731-1SLe8jZuO76/p.html",
       "pubDate": "2026-12-10T08:47:12+00:00",
@@ -1558,16 +1556,6 @@
       "author": "CGTN",
       "sourceCountry": "CGTN",
       "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "Japan's nuclear policy shift sparks concern over security overhaul",
-      "description": "The Japanese government has explicitly included a provision allowing nuclear-armed vessels to make temporary port calls in Japan or pass through its territorial waters under emergency circumstances in a draft revision of its National Security Strategy, Kyodo News reported.",
-      "link": "https://news.cgtn.com/news/2026-12-10/Japan-s-nuclear-policy-shift-sparks-concern-over-security-overhaul-1SL839os0nK/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T08:40:10+00:00",
-      "category": "supply",
       "continent": "asia"
     },
     {
@@ -1591,45 +1579,6 @@
       "continent": "north-america"
     },
     {
-      "title": "'China reshaped global trade after WTO accession'",
-      "description": "'China reshaped global trade after WTO accession'",
-      "link": "https://news.cgtn.com/news/2026-12-10/-China-reshaped-global-trade-after-WTO-accession--1SL9GNsCGOc/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T07:49:40+00:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "Uncontained trade protectionism threatens WTO's relevance",
-      "description": "Uncontained trade protectionism threatens WTO's relevance",
-      "link": "https://news.cgtn.com/news/2026-12-10/Uncontained-trade-protectionism-threatens-WTO-s-relevance-1SLa1Y63jZC/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T07:49:19+00:00",
-      "category": "policy"
-    },
-    {
-      "title": "菲法院下令逮捕多名政客 被指有政治动机",
-      "description": "据菲律宾方面消息，菲反贪法院第四分庭9日下令逮捕参议员洛伦·勒加达和她的儿子、众议员莱安德罗·勒维斯特及前能源部长阿方索·库西，原因是他们涉嫌在政府合同中违规。该逮捕命令被指有政治动机，可能涉及菲副总统莎拉·杜特尔特弹劾案。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745885.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-10T07:30:46+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "China's trade surges, tariffs plunge 25 years after WTO entry",
-      "description": "China is now a major trading partner for more than 160 countries and regions and the largest export destination for nearly 80, making it an important source of stability and growth for the world economy.",
-      "link": "https://news.cgtn.com/news/2026-12-10/China-holds-press-conference-marking-25th-anniversary-of-WTO-accession-1SKFaalVM9a/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-10T07:01:21+00:00",
-      "category": "tariff",
-      "continent": "asia"
-    },
-    {
       "title": "美联储主席：通胀水平依然过高 给美民众带来沉重负担",
       "description": "当地时间12月9日，美联储主席凯文·沃什在货币政策会议后的新闻发布会上表示，尽管美国经济依然强劲且具有韧性，劳动力市场保持稳定，但通胀水平持续高于目标，价格上涨已波及52%的商品和服务，通胀呈现出更为普遍的特征。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml",
@@ -1638,6 +1587,15 @@
       "pubDate": "2026-12-10T06:17:22+08:00",
       "category": "policy",
       "continent": "north-america"
+    },
+    {
+      "title": "Polish entrepreneurs seek export opportunities in Shanghai",
+      "description": "Polish entrepreneurs seek export opportunities in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-10/Polish-entrepreneurs-seek-export-opportunities-in-Shanghai-1SJKKBCaSSA/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-10T01:15:41+00:00",
+      "category": "supply"
     },
     {
       "title": "Talk Africa: Can Africa rewrite global rules of credit?",
@@ -1651,12 +1609,13 @@
     },
     {
       "title": "Despite tariffs, Chinese EVs still making their way onto US roads",
+      "description": "Despite tariffs, Chinese EVs still making their way onto US roads",
       "link": "https://newsus.cgtn.com/news/2026-12-10/Despite-tariffs-Chinese-EVs-still-making-their-way-onto-US-roads-1SKb2gADVhS/p.html",
-      "pubDate": "2026-12-09T16:45:17+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "category": "tariff"
+      "pubDate": "2026-12-09T16:45:17+00:00",
+      "category": "tariff",
+      "continent": "asia"
     },
     {
       "title": "Polish dairy hoping to increase exports to China",
@@ -1670,13 +1629,23 @@
     },
     {
       "title": "Rwanda bets on mechanisation to boost mining",
+      "description": "Rwanda is stepping up efforts to modernise its mining industry, with about 60% of mining operations now fully mechanised. As global demand for critical minerals grows, the country aims to boost production, improve worker safety and capture more value from its mineral resources.",
       "link": "https://newsaf.cgtn.com/news/2026-12-10/Rwanda-bets-on-mechanisation-to-boost-mining-1SJTdNeJkgU/p.html",
-      "pubDate": "2026-12-09T16:04:53+00:00",
-      "description": "CGTN Africa · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-09T16:04:53+00:00",
       "category": "policy",
       "continent": "africa"
+    },
+    {
+      "title": "Imports outpace exports: China's domestic demand on the rise",
+      "description": "China's imports continued to outpace exports, underscoring the steady release of its mega-market potential.",
+      "link": "https://news.cgtn.com/news/2026-12-09/Imports-outpace-exports-China-s-domestic-demand-on-the-rise-1SJPq5iHRWU/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-09T12:50:49+00:00",
+      "category": "supply",
+      "continent": "asia"
     },
     {
       "title": "BizDataDive: Asian New Yorkers fuel city's economic engine",
@@ -1729,6 +1698,15 @@
       "continent": "south-america"
     },
     {
+      "title": "BizPodcast: Can factories really go green? A look at Suzhou",
+      "description": "Suzhou is a manufacturing powerhouse pursuing a greener future.",
+      "link": "https://news.cgtn.com/news/2026-12-09/BizPodcast-Can-factories-really-go-green-A-look-at-Suzhou-1SJyjhTKzjW/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-09T10:05:15+00:00",
+      "category": "policy"
+    },
+    {
       "title": "China concerned over US intelligence stealing commercial secrets",
       "description": "Chinese Foreign Ministry spokesperson Mao Ning made the remarks when asked to comment on reports by US media outlets that the US Central Intelligence Agency (CIA) was assisting American AI companies in maintaining their lead over China in artificial intelligence.",
       "link": "https://news.cgtn.com/news/2026-12-09/China-concerned-over-US-intelligence-stealing-commercial-secrets-1SJCTB6iUa4/p.html",
@@ -1767,6 +1745,26 @@
       "pubDate": "2026-12-09T08:10:33+08:00",
       "category": "policy",
       "continent": "europe"
+    },
+    {
+      "title": "In Focus: Where will China's domestic demand come from?",
+      "description": "As consumption patterns evolve, emerging demand is creating fresh opportunities for China's domestic market and providing new momentum for economic growth.",
+      "link": "https://news.cgtn.com/news/2026-12-09/In-Focus-Where-will-China-s-domestic-demand-come-from--1SJi2uQDKqQ/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-09T08:10:30+00:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "China's November CPI rises 0.6%, PPI growth slows",
+      "description": "China's consumer price index (CPI), a key gauge of inflation, rose 0.6% year on year in November, the National Bureau of Statistics said on Wednesday.",
+      "link": "https://news.cgtn.com/news/2026-12-09/China-s-November-CPI-rises-0-6-PPI-growth-slows-1SJf9X68nK0/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-09T06:48:46+00:00",
+      "category": "policy",
+      "continent": "asia"
     },
     {
       "title": "马斯克表态：将向梁杰财捐款",
@@ -1849,46 +1847,6 @@
       "continent": "europe"
     },
     {
-      "title": "China's next growth wave is taking shape",
-      "description": "From surging production of new energy vehicles and industrial robots in 2021 to broader gains across high-tech manufacturing, digital products and equipment manufacturing in 2026, China's growth model is evolving.",
-      "link": "https://news.cgtn.com/news/2026-12-08/China-s-next-growth-wave-is-taking-shape--1SI3eq06kus/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-08T10:13:05+00:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "In Focus: China's economy ahead | The economics of China's opening-up",
-      "description": "As global supply chains are redrawn, China's economic relationship with the world is changing — not only in what it trades, but also in how and where value is created.",
-      "link": "https://news.cgtn.com/news/2026-12-08/Beyond-trade-The-economics-of-China-s-opening-up-1SHXGkRe9uU/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-08T10:06:14+00:00",
-      "category": "supply",
-      "continent": "asia"
-    },
-    {
-      "title": "China's consumer spending is undergoing a structural shift",
-      "description": "China's consumer market is shifting from goods-led spending toward services, experiences and higher-quality consumption. As service consumption gains momentum, supported by rising incomes, targeted policies and greater openness, it is becoming a new source of resilience and growth, while unlocking the vast potential of China's domestic demand.",
-      "link": "https://news.cgtn.com/news/2026-12-08/China-s-consumer-spending-is-undergoing-a-structural-shift-1SHQEr1PY0U/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-08T09:08:10+00:00",
-      "category": "supply",
-      "continent": "asia"
-    },
-    {
-      "title": "China's foreign trade grows 20.8% in first 11 months",
-      "description": "China's foreign trade rose 20.8% year on year to 49.8 trillion yuan ($7.46 trillion) in the first 11 months of 2026, according to the General Administration of Customs. Imports grew 24.6% to 20.93 trillion yuan, outpacing exports, which rose 18.1% to 28.87 trillion yuan.",
-      "link": "https://news.cgtn.com/news/2026-12-08/China-s-foreign-trade-grows-20-8-in-first-11-months-1SHDM5swuZy/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-08T07:15:27+00:00",
-      "category": "supply",
-      "continent": "asia"
-    },
-    {
       "title": "Moroccan politician calls for sovereignty, equal benefits at G20 Miami",
       "description": "Developing countries should be able to pursue growth based on mutual respect, solidarity and equal benefits, with their sovereignty fully respected and free from external interference, said Said Bakkali, a member of the Political Bureau of Morocco's Party of Progress and Socialism.",
       "link": "https://news.cgtn.com/news/2026-12-08/Moroccan-politician-calls-for-sovereignty-equal-benefits-at-G20-Miami-1SHzkEI9KY8/p.html",
@@ -1939,12 +1897,61 @@
       "continent": "europe"
     },
     {
-      "title": "2.6% global growth forecast: How does China stabilize its economy?",
-      "description": "As global growth slows and some overseas voices question China's role, this article argues that China's performance should be judged in a comparative global context. UNCTAD and IMF projections point to global growth of 2.6%-3.1% in 2026, while China expanded by 4.6% in the first three quarters, well above major advanced economies. Underpinned by a complete industrial system, a super-large domestic market, diversified foreign trade and sustained innovation, China is not only resilient but also contributes 59% of global growth — a key stabilizer for Asia and the world.",
-      "link": "https://news.cgtn.com/news/2026-12-07/2-6-global-growth-forecast-How-does-China-stabilize-its-economy--1SGmskkzk08/p.html",
+      "title": "China's inbound visitors fuel growth",
+      "description": "China Travel is booming! Foreign arrivals to China rose around 19% year on year in the first three quarters of 2026, with visa-free entries accounting for over 77% of the total.",
+      "link": "https://news.cgtn.com/news/2026-12-07/China-s-inbound-visitors-fuel-growth-1SGm0YrfU9W/p.html",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "pubDate": "2026-12-07T11:28:16+00:00",
+      "pubDate": "2026-12-07T11:51:35+00:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "Xi chairs symposium to solicit advice on economic work",
+      "description": "The Central Committee of the Communist Party of China (CPC) held a symposium with non-CPC personages on December 4 in Beijing to solicit their opinions and suggestions on this year's economic situation and economic work of 2027.",
+      "link": "https://news.cgtn.com/news/2026-12-07/Xi-chairs-symposium-to-solicit-advice-on-economic-work-1SGcdtD4exq/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-07T11:47:19+00:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "China's growing service sector reflects an evolving economy",
+      "description": "China's service sector value added reached 62.83 trillion yuan ($6.76 trillion) in the first three quarters of 2026, up from 45.08 trillion yuan in the same period of 2021.",
+      "link": "https://news.cgtn.com/news/2026-12-07/China-s-growing-service-sector-reflects-an-evolving-economy-1SGnwCPxuZq/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-07T11:04:12+00:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "From building houses to developing computing infrastructure",
+      "description": "China's fixed-asset investment fell 7.2% year on year in the first three quarters of 2026, as the old growth model driven by real estate loses steam. This paper argues that investment is shifting from building houses to developing computing infrastructure, epitomized by the \"six networks\" covering water, power, computing, communications, urban underground pipelines and logistics. Faster special-purpose bond issuance has begun to support the shift, yet weak private investment and the maturity mismatch between private capital and infrastructure payback periods exceeding 20 years remain unresolved. Expanding REITs and broadening private participation are key to near-term stability and long-term competitiveness.",
+      "link": "https://news.cgtn.com/news/2026-12-07/From-building-houses-to-developing-computing-infrastructure-1SGdpJIM0Zq/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-07T10:55:50+00:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "5-millionth vehicle rolled off line at Tesla Gigafactory Shanghai",
+      "description": "5-millionth vehicle rolled off line at Tesla Gigafactory Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-07/5-millionth-vehicle-rolled-off-line-at-Tesla-Gigafactory-Shanghai-1SG8XviT6Ra/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-07T08:43:09+00:00",
+      "category": "policy"
+    },
+    {
+      "title": "Xi chairs CPC leadership meeting on 2027 economic work, Party conduct",
+      "description": "Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee, on Monday chaired a Party leadership meeting to analyze and study the economic work for 2027 and make arrangements to improve Party conduct and combat corruption.",
+      "link": "https://news.cgtn.com/news/2026-12-07/Xi-chairs-CPC-leadership-meeting-on-2027-economic-work-Party-conduct-1SG9tvvxTUc/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-07T07:54:30+00:00",
       "category": "policy",
       "continent": "asia"
     },
@@ -2028,16 +2035,6 @@
       "continent": "africa"
     },
     {
-      "title": "China counters tariffs with supply-chain resilience and opening-up",
-      "description": "The so-called \"excess capacity\" is little more than an attempt to politicize normal industrial competition.",
-      "link": "https://news.cgtn.com/news/2026-12-06/China-counters-tariffs-with-supply-chain-resilience-and-opening-up-1SEswbs1fnq/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-06T07:56:49+00:00",
-      "category": "tariff",
-      "continent": "asia"
-    },
-    {
       "title": "英国扶持量子科技企业 助推新一轮再工业化",
       "description": "中新社伦敦12月5日电 (记者 欧阳开宇)英国政府5日宣布新一轮量子科技产业扶持计划，投入1.4亿英镑专项资金，扶持本土11家前沿量子企业，加速科研成果产业化，助力英国开启新一轮再工业化进程。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
@@ -2056,6 +2053,16 @@
       "pubDate": "2026-12-06T06:46:50+08:00",
       "category": "policy",
       "continent": "north-america"
+    },
+    {
+      "title": "Zero tariffs power Asia's largest cold-brew freeze-dried coffee hub",
+      "description": "Zero tariffs power Asia's largest cold-brew freeze-dried coffee hub",
+      "link": "https://news.cgtn.com/news/2026-12-06/Zero-tariffs-power-Asia-s-largest-cold-brew-freeze-dried-coffee-hub-1SD3sEBIky4/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-06T02:26:38+00:00",
+      "category": "tariff",
+      "continent": "asia"
     },
     {
       "title": "Elon Musk supports “Chinese lives matter” post on X",
@@ -2209,11 +2216,11 @@
     },
     {
       "title": "Libya courts investors to unlock oil and gas wealth",
-      "description": "The National Oil Corporation estimates that over 60 billion barrels of oil equivalent and more than 1,000 trillion cubic feet of natural gas remain undiscovered. It plans to launch new bidding rounds in 2027, followed by exploration tenders in 2028.",
       "link": "https://newsaf.cgtn.com/news/2026-12-04/Libya-courts-investors-to-unlock-oil-and-gas-wealth-1SBBt1Gukg0/p.html",
+      "pubDate": "2026-12-04T14:02:14+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "pubDate": "2026-12-04T14:02:14+00:00",
       "category": "policy",
       "continent": "africa"
     },
@@ -2228,44 +2235,33 @@
       "continent": "europe"
     },
     {
-      "title": "Reporter’s Diary: Sowing Seeds of Change in Zambia",
-      "description": "This story explores China-Zambia agricultural cooperation, showcasing how technology transfer and farmer training are helping Zambian smallholders improve crop yields, strengthen food security and adapt to climate change.",
-      "link": "https://newsaf.cgtn.com/news/2026-12-04/Reporter-s-Diary-Sowing-Seeds-of-Change-in-Zambia-1SBhoX82l2w/p.html",
+      "title": "BizTalk | Charting a new course for blue growth",
+      "description": "BizTalk | Charting a new course for blue growth",
+      "link": "https://news.cgtn.com/news/2026-12-04/BizTalk-Charting-a-new-course-for-blue-growth-1SBcQ7eDUeQ/p.html",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-04T13:03:21+00:00",
+      "category": "policy"
+    },
+    {
+      "title": "Reporter’s Diary: Sowing Seeds of Change in Zambia",
+      "link": "https://newsaf.cgtn.com/news/2026-12-04/Reporter-s-Diary-Sowing-Seeds-of-Change-in-Zambia-1SBhoX82l2w/p.html",
       "pubDate": "2026-12-04T12:04:59+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
       "category": "supply",
       "continent": "africa"
     },
     {
       "title": "Cameroon's economy projected to grow by 3.6% in 2027",
-      "description": "Cameroon's economy is forecast to grow by 3.6% in 2027, up from 3.5% in 2026.",
       "link": "https://newsaf.cgtn.com/news/2026-12-04/Cameroon-s-economy-projected-to-grow-by-3-6-in-2027-1SBh3U6Wego/p.html",
+      "pubDate": "2026-12-04T11:54:34+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "pubDate": "2026-12-04T11:54:34+00:00",
       "category": "policy",
       "continent": "africa"
-    },
-    {
-      "title": "Macao SAR and Hengqin partner on robotics development",
-      "description": "Authorities in China's Macao Special Administrative Region and the Guangdong-Macao In-Depth Cooperation Zone in Hengqin, Guangdong Province, have signed two cooperation agreements to advance the development and real-world application of embodied AI and robotics.",
-      "link": "https://news.cgtn.com/news/2026-12-04/Macao-SAR-and-Hengqin-partner-on-robotics-development-1SBhVGvbBiU/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-04T10:55:56+00:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "S&P Global vice chairman: China key to future global energy supply",
-      "description": "China is taking a leading role in the global energy landscape, with its scale, economic competitiveness and technological advances putting it in a key position to shape future energy supply, said Dr. Daniel Yergin, vice chairman of S&P Global and Pulitzer Prize-winning author, shared this view in an interview with CGTN reporter Yu Bokun during the 2026 International Energy Development Forum.",
-      "link": "https://news.cgtn.com/news/2026-12-04/-S-P-Global-vice-chairman-China-key-to-future-global-energy-supply-1SBsvtamW4g/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-04T10:51:05+00:00",
-      "category": "supply",
-      "continent": "asia"
     },
     {
       "title": "最新研究称，2026年夏季极端天气或致欧洲经济损失逾千亿欧元",
@@ -2306,25 +2302,6 @@
       "pubDate": "2026-12-04T10:24:23+08:00",
       "category": "tariff",
       "continent": "north-america"
-    },
-    {
-      "title": "US solar tariffs: What could change, and when?",
-      "description": "The US brought new Section 232 trade measures on polysilicon and its derivatives into effect on Friday, including additional tariffs of up to 15% and minimum import prices for key solar products. How could these measures affect costs, trade flows and global PV supply chains?",
-      "link": "https://news.cgtn.com/news/2026-12-04/US-solar-tariffs-What-could-change-and-when--1SBnJlIYbAs/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-04T10:02:41+00:00",
-      "category": "tariff"
-    },
-    {
-      "title": "OECD lifts 2026 China growth forecast to 4.6%",
-      "description": "The Organization for Economic Co-operation and Development on Friday raised its 2026 growth forecast for China to 4.6%, up 0.1 percentage point from its September estimate.",
-      "link": "https://news.cgtn.com/news/2026-12-04/news-1SBpHY5S8Mw/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-04T10:00:52+00:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "Energy expert: China helps ease pressure on global oil prices",
@@ -3938,26 +3915,6 @@
       "pubDate": "2026-11-16T04:39:51+00:00",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "Mexican president arrives in Shenzhen for 33rd APEC Economic Leaders' Meeting",
-      "description": "Mexican president arrives in Shenzhen for 33rd APEC Economic Leaders' Meeting",
-      "link": "https://news.cgtn.com/news/2026-11-16/Mexican-president-arrives-in-Shenzhen-for-33rd-APEC-Economic-Leaders-Meeting-1S76o1hwDzW/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-11-16T03:43:23+00:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
-      "title": "美国突发飞机相撞事故",
-      "description": "中新网11月15日电 综合美媒报道，14日晚间，一架货运飞机与一架喷气式客运飞机在迈阿密国际机场相撞。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-15/10732416.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-15T17:56:25+08:00",
-      "category": "supply",
-      "continent": "north-america"
     },
     {
       "title": "South Africa's Ramaphosa visits Silicon Valley for AI engagement",
