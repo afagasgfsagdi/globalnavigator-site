@@ -1,7 +1,36 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-20T14:53:49.484559+00:00",
+  "updatedAt": "2026-12-20T22:52:32.314514+00:00",
   "items": [
+    {
+      "title": "第18届中国经济年会举办 看2027中国经济如何蓄势跃升",
+      "description": "第18届中国经济年会(2026-2027)昨天(20日)在京举办。中央经济工作会议精神如何落地见效？新的一年，中国经济将走出怎样的轨迹？与会专家又对增长给出怎样的判断与分析？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752146.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-21T06:38:20+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "为节约能源 伊朗全国政府机构将暂停办公一天",
+      "description": "中新网12月21日电 据伊朗伊斯兰共和国通讯社报道，当地时间20日，伊朗政府发言人穆哈杰拉尼表示，为节约能源，伊朗全国政府机构将于22日暂停办公一天。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-21T06:27:01+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "金价回落催生“添金”热 羊年生肖金饰销量走高",
+      "description": "岁末临近，羊年生肖消费提前升温，市场涌动年味。上海迎来“添金”热潮，羊年主题金饰销量走高，传统生肖经济正不断拓展新空间。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752142.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-21T06:17:51+08:00",
+      "category": "policy"
+    },
     {
       "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
       "description": "中新社合肥12月20日电 (记者 赵强)全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮。",
@@ -202,15 +231,6 @@
       "continent": "asia"
     },
     {
-      "title": "“它经济”串起河南城乡产业链",
-      "description": "中新社郑州12月20日电 (记者 韩章云)正在河南郑州举行的2026乡村振兴与产业发展大会上，城市宠物消费已串起城乡“它经济”产业链成为会间讨论的热门话题。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751950.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-20T15:14:14+08:00",
-      "category": "policy"
-    },
-    {
       "title": "袁岳：年轻消费群体是新消费产业革命的重要推动力量",
       "description": "中新网北京12月20日电 (记者 王梦瑶)中国新闻社19日在北京举办“国是论坛：2026年会”，此次年会以“向新 向优 向好——民营经济奋进‘十五五’”为主题。中国民营经济研究会副会长、零点有数董事长袁岳在会上表示，年轻消费群体是新消费产业革命很重要的一股推动力量，当代年轻人的审美、消费偏好正在重塑整个市场。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751948.shtml",
@@ -219,15 +239,6 @@
       "pubDate": "2026-12-20T14:35:38+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "徐冠巨谈传化40年：发展好企业，服务好社会",
-      "description": "中新网杭州12月20日电 (钱晨菲)在杭州萧山区浦阳镇谢家村，常有村民咨询朱春番茄种植相关问题。朱春是“传化·慈善大棚”的一名种植户。用她的话说，种了半辈子地，近年来有了个新称呼——“业余番茄专家”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751946.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-20T14:34:47+08:00",
-      "category": "policy"
     },
     {
       "title": "Tunisian president orders urgent action as olive oil price slumps",
@@ -1489,16 +1500,6 @@
       "description": "CGTN Asia Pacific · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "解读中央经济工作会议：新动能“新”在哪",
-      "description": "原标题：中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-16T22:05:50+08:00",
       "category": "policy",
       "continent": "asia"
     },
