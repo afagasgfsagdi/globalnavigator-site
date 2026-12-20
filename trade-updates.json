@@ -1,7 +1,157 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-20T08:46:07.133882+00:00",
+  "updatedAt": "2026-12-20T14:53:49.484559+00:00",
   "items": [
+    {
+      "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
+      "description": "中新社合肥12月20日电 (记者 赵强)全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T21:37:54+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
+      "description": "大会开幕式现场。大会主办方供图 中新网绍兴12月20日电(记者 王逸飞)20日，聚焦集成电路产业创新发展的第二届长三角产业创新发展大会在绍兴开幕。中国科学院院士、浙江大学温州研究院院长叶志镇作主旨演讲时表示，依托上游校企集聚、下游制造密集、校企同域协同迭代等优势，当前长三角半导体产业集群已经形成“一超多强”格局。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T21:17:57+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
+      "description": "中新社北京12月20日电 (记者 陈溯)中央财办分管日常工作的副主任、中央农办主任韩文秀表示，扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T21:00:30+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
+      "description": "中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T20:58:44+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "（经济观察）向新而行 中国民营经济打开增长新空间",
+      "description": "中新社北京12月20日电 (刘文文 段修健)在“十五五”开局起步的关键阶段，中国民营经济正加速向“新”而行。多位权威人士和专家学者认为，面对产业升级与消费迭代大潮，中国民营企业加速跳出传统舒适区，在科技与产业融合中不断释放创新活力，打开高质量增长的新空间。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T20:18:17+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "江西九江加快布局人形机器人和低空制造产业",
+      "description": "中新网南昌12月20日电 (朱莹)“九江正将人形机器人和低空制造作为重点培育的未来产业，通过产业引导基金、推进产业平台建设等方式支持企业发展。”作为第五届赣商大会专题活动之一，九江市人形机器人暨低空制造产业招商对接会20日在南昌举行，九江市委副书记、市长邓永翔在会上表示。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752083.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T19:59:44+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "新疆铁路年内货运发送量超2.5亿吨",
+      "description": "中新社乌鲁木齐12月20日电 (胡嘉琛 吴奇)记者20日从新疆铁路部门获悉，今年截至12月19日，新疆铁路货运发送量超2.5亿吨，较去年提前12天达成，同比增长3.3%。其中“疆煤外运”1.03亿吨，同比增长10.9%。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752078.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T19:44:49+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "第二届长三角产业创新发展大会启幕 协同共创“芯”未来",
+      "description": "中新网绍兴12月20日电(项菁)国之重器，“芯”火正燃。12月20日，第二届长三角产业创新发展大会在浙江绍兴启幕。大会以“芯动长三角·聚势向未来”为主题，来自产业界、科技界、金融界及政府部门的代表齐聚一堂，围绕集成电路创新发展、区域协同、产融对接展开深入研讨，旨在为集成电路产业高质量发展搭建交流合作平台，推动产业链上下游协同，共拓长三角“芯”未来。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752058.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T19:23:16+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中国经济体制改革研究会会长郭兰峰：国企应成为科技创新的组织者",
+      "description": "中新社北京12月20日电 (陶思阅)“当前以人工智能(AI)为重要引擎的科技革命和产业变革加速演进，应及时调整优化国有资本布局，同时要使国企成为科技创新的组织者。”中国经济体制改革研究会会长郭兰峰20日在北京说。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T18:52:42+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "韩文秀：我国GDP规模和人均水平将迈上新台阶 实现新突破",
+      "description": "由中国社会科学院主办、中国国际经济交流中心承办的第18届中国经济年会(2026-2027)今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，“十五五”开局之年，我国发展面临的外部冲击挑战接踵而至，国内改革发展稳定任务艰巨而繁重，我国经济稳健前行，动能向新、结构向优态势更趋明显，彰显出强大的韧性和活力。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752052.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T18:44:23+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
+      "description": "中新社长沙12月20日电 (冯军)折叠屏手机、高端面板、AI服务器……这些海内外消费者平日接触的产品里常常包含来自湖南的材料。近年来，被称为“有色金属之乡”的湖南不断将地下矿产深加工成全球高端制造离不开的新材料。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T18:29:44+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "700项重要国家标准发布！涉高新、安全、民生",
+      "description": "中新网12月20日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布700项重要国家标准及国家标准化指导性技术文件。其中，强制性国家标准21项，推荐性国家标准614项，国家标准化指导性技术文件65项。涉及高新技术、产业发展、安全生产、百姓生活等领域。该批标准发布后将在推动产业高质量发展、提升人民群众生活品质、保障生命财产安全等方面发挥重要作用。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T18:07:19+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "“柬埔寨制造”出海谋求新身价",
+      "description": "中新社金边12月20日电 (张安琪 杨强)“我们想把更多产品推向世界，单靠大米做不到这一点，所以才有了米饼、三角脆等健康零食。”柬埔寨IBIS大米公司首席运营官布赖恩·莫里森在第19届柬埔寨贸易博览会上对记者说。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T17:27:58+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "30余场跨年演唱会同步开唱 看演出成为今年跨年消费大热点",
+      "description": "央广网北京12月20日消息(记者王颖 丁华艳)据中央广播电视总台经济之声《天下财经》报道，再过十来天就是2027年元旦，跨年夜全国将有30多场演唱会同步开唱。平台数据显示，30岁以下旅客拿下超过七成酒店订单，19岁至22岁的群体占了37%，同比还涨了两成多。元旦酒店预订增幅排在前两位的城市，都是办了演出的暖冬城市，汕头增长2.5倍，昆明增长2.4倍，热门演唱会场馆周边酒店预订量同比激增超过13倍。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752010.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T17:02:15+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中国首列锂电池通用集装箱专列开行",
+      "description": "中新社福建宁德12月20日电 (付森 周敏)一列装载20个锂电池通用集装箱的专列20日从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线，经海运发往德国。这是中国首列锂电池通用集装箱专列。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752008.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T16:54:00+08:00",
+      "category": "supply",
+      "continent": "europe"
+    },
+    {
+      "title": "（经济观察）上海高端商圈悄然生变 中国品牌崭露头角",
+      "description": "中新社上海12月20日电 (记者 李姝徵)在素有“东方香榭丽舍大道”之称的上海淮海中路上，一处颇为显眼的临街铺面换了主人。曾经悬挂法国珠宝品牌卡地亚招牌的上海K11一楼转角处，如今迎来香港珠宝品牌周大福在中国内地的首间全球旗舰店。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751998.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-20T16:41:53+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
     {
       "title": "安徽广德：在长三角错位分工中找准产业工序坐标",
       "description": "中新网安徽广德12月20日电 (刘鸿鹤)广德是安徽唯一同时接壤江苏、浙江的县级市，也是长三角“一地六县”合作区的重要节点。这座小城坚持承接与引育双向发力，在错位分工中站稳独特产业位置。",
@@ -80,22 +230,14 @@
       "category": "policy"
     },
     {
-      "title": "长三角地区外贸连续21个月保持增长",
-      "description": "海关数据显示，今年前11个月，长三角地区外贸进出口同比增长达22.9%，且已经连续21个月保持增长，为全国外贸稳增长发挥重要支撑作用。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751945.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-20T14:06:42+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "今年前11个月泉州对中亚五国进出口值同比增长27.3%",
-      "description": "【中亚专线】今年前11个月泉州对中亚五国进出口值同比增长27.3%",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751928.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-20T13:26:39+08:00",
-      "category": "policy"
+      "title": "Tunisian president orders urgent action as olive oil price slumps",
+      "link": "https://newsaf.cgtn.com/news/2026-12-20/Tunisian-president-orders-urgent-action-as-olive-oil-price-slumps-1T25X6C2wSs/p.html",
+      "pubDate": "2026-12-20T13:49:02+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "policy",
+      "continent": "africa"
     },
     {
       "title": "钟惠波：新质生产力驱动因素正由资本转向数据与创新",
@@ -148,15 +290,6 @@
       "continent": "asia"
     },
     {
-      "title": "7400多万亩高标准农田建设任务加快推进",
-      "description": "建设高标准农田是巩固和提高粮食生产能力、保障国家粮食安全的关键举措。眼下正值冬季施工窗口期，我国高标准农田建设正加快推进。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751875.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-20T11:07:18+08:00",
-      "category": "policy"
-    },
-    {
       "title": "既是“超级卖家”也是“超级买家” 我国中间品出口比重达到约50%",
       "description": "第18届中国经济年会(2026—2027)今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，我国中间品出口比重达到约50%，在全球产业链供应链中的枢纽地位进一步上升。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751874.shtml",
@@ -197,15 +330,6 @@
       "continent": "asia"
     },
     {
-      "title": "奕境注册资本增至55亿元 战略加码落地",
-      "description": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-20T09:11:21+08:00",
-      "category": "policy"
-    },
-    {
       "title": "Houthis threaten to target all Saudi Red Sea ports in retaliation",
       "description": "Yemen's Houthi group threatened on Saturday to target all Saudi ports along the Red Sea coast, including Jeddah Port, in retaliation for the reported Saudi attack on Yemen's Ras Isa Port.",
       "link": "https://news.cgtn.com/news/2026-12-20/Houthis-threaten-to-target-all-Saudi-Red-Sea-ports-in-retaliation-1T1flj9NRQI/p.html",
@@ -226,24 +350,6 @@
       "continent": "asia"
     },
     {
-      "title": "中外专家共议具身智能落地“最后一公里”",
-      "description": "中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T22:21:06+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
-      "description": "央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T21:47:38+08:00",
-      "category": "policy"
-    },
-    {
       "title": "专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新",
       "description": "中新网北京12月19日电 (钟余)耕地是粮食生产的根基。中华全国供销合作总社农业生产资料与棉麻局副局长、中国农业生产资料流通协会秘书长程晓霖日前在会上表示，近年来，我国耕地质量保护取得明显成效，但也要清醒看到，耕地资源“紧平衡”格局没有根本改变。要破局，需要科技支撑和协同创新。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
@@ -252,15 +358,6 @@
       "pubDate": "2026-12-19T21:28:11+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "广西柳州打工业旅游“特色牌”赋能文旅融合发展",
-      "description": "中新网柳州12月19日电(林馨)12月18日至19日，广西柳州市第九届文化旅游产业发展大会举行。本届大会以“工业智造让旅游体验更美好”为主题，开展文化旅游项目观摩、集中会议及文化旅游招商推介会等系列活动，展示柳州“工业+文旅”融合发展的新成果、新场景、新玩法，打造“潮玩柳州”城市品牌。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T21:23:28+08:00",
-      "category": "policy"
     },
     {
       "title": "一纸法案焊死了美国汽车产业创新的门",
@@ -1402,46 +1499,6 @@
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-16T22:05:50+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "“十五五”开局之年，看中国经济向新向优向好答卷",
-      "description": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750049.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-16T21:49:11+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "一条曲线背后 冰雪经济的“中国方案”",
-      "description": "冰雪微笑曲线 | 一条曲线背后 冰雪经济的“中国方案”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750037.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-16T21:45:33+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "11月中国企业信用水平总体平稳",
-      "description": "中新社北京12月16日电 中国国家市场监管总局16日公布，今年11月中国企业信用指数为161.72，全国企业信用水平总体保持高位运行态势，企业信用水平总体平稳。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750008.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-16T21:38:07+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "寒潮来袭 长庆油田全力保障冬季民生用气",
-      "description": "中新网西安12月16日电 (记者 阿琳娜)记者16日从长庆油田获悉，近日新一轮强寒潮影响中国北方大部，多地大幅降温并出现雨雪冰冻天气，采暖用气需求集中释放。作为中国最大天然气生产基地，长庆油田主动承压而上，精准统筹稳产增产、储气调峰等各项工作，较供暖之初日增供天然气超1700万立方米以上，全力保障京津冀、陕甘宁等地区50多座大中城市民生用气。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750013.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-16T21:36:32+08:00",
       "category": "policy",
       "continent": "asia"
     },
@@ -3874,16 +3931,6 @@
       "continent": "europe"
     },
     {
-      "title": "第十二届巴伐利亚中国日在因戈尔施塔特市举办",
-      "description": "中新网柏林11月26日电 第十二届巴伐利亚中国日近日在德国因戈尔施塔特市举办，中国驻慕尼黑总领事邱学军、因市市长科恩出席并致辞，商务部投资促进事务局局长刘民强视频致辞，来自中德两国工商学界代表100余人参加。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10738417.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-26T21:26:33+08:00",
-      "category": "policy",
-      "continent": "europe"
-    },
-    {
       "title": "商务部：坚决反对美国对中国等经济体加征301关税",
       "description": "中新社北京11月26日电 (记者 尹倩芸)中国商务部新闻发言人何亚东26日在例行新闻发布会上称，美方301调查是典型的单边主义行为，严重破坏国际经济秩序，严重违反世贸组织规则，中方对此坚决反对。",
       "link": "https://www.chinanews.com.cn/cj/2026/11-26/10738278.shtml",
@@ -4734,16 +4781,6 @@
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-11-10T17:16:54+08:00",
-      "category": "policy",
-      "continent": "africa"
-    },
-    {
-      "title": "阿尔及利亚称将向尼日尔北部派遣部队",
-      "description": "中新社北京11月10日电 阿尔及尔消息：阿尔及利亚人民军总参谋长赛义德·沙奈格里哈9日表示，阿尔及利亚决定向尼日尔北部派遣一支部队，以保障双方共同的能源设施和项目安全。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-10/10729504.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-10T16:43:37+08:00",
       "category": "policy",
       "continent": "africa"
     },
