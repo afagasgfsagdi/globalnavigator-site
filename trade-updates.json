@@ -1,7 +1,133 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-22T21:28:49.327901+00:00",
+  "updatedAt": "2026-12-23T01:46:29.466350+00:00",
   "items": [
+    {
+      "title": "从宜宾到世界：五粮液携手全球经销商共筑国际化新版图",
+      "description": "2026年2月，工业和信息化部等三部门联合印发《酿酒产业提质升级指导意见(2026—2030年)》，明确支持白酒、黄酒等中式酒品与中式美食“酒餐融合协同出海”。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753294.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T09:44:43+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "12月23日人民币对美元中间价报6.7081 下调21个基点",
+      "description": "中新网12月23日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月23日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7081元，下调21个基点。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753286.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T09:30:38+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
+      "description": "中新网12月23日电 据商务部网站消息，商务部消费促进司负责人谈2026年1-11月我国消费市场情况。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753291.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T09:30:36+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "马斯克再赞中国：“我对中国怀有极大的敬意”",
+      "description": "中国日报网12月22日电 从清洁能源到人形机器人，从“超级粉丝”到“极大敬意”，马斯克的中国表态越来越密集。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753275.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T09:28:34+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "比利时卢森堡中国商会：在比中资企业经营改善但投资趋慎",
+      "description": "中新网布鲁塞尔12月23日电 (记者 德永健)设在布鲁塞尔的比利时卢森堡中国商会22日表示，在比中资企业经营改善但投资趋于谨慎，同时持续为当地发展创造价值。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753280.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T09:26:18+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "“坚持开放合作，通过对话协商增进共识”——访意大利金砖国家研究会主席维托·彼得罗切利",
+      "description": "“中国是全球创新和经济合作的重要参与者，在维护多边主义、扩大贸易开放等方面发挥着重要作用。”意大利金砖国家研究会主席维托·彼得罗切利日前在接受本报记者采访时表示，面对全球增长乏力、地缘政治风险上升和发展不平衡等多重挑战，二十国集团成员加强团结协作，深化创新合作，对推动世界经济增长至关重要。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753269.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T09:24:28+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "中新网评：5元就能买假“海外直邮”，谁在给假轨迹放行？",
+      "description": "中新网北京12月23日电(李雅祺)网购海淘时，很多人会点开物流轨迹确认来路。这条货品来源最直接的证据，如今却被商家用来把境内现货包装成“海外直邮”，让消费者的知情权与退货权一同落空。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753248.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T08:22:20+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "绿电怎么配绿算、新能源怎么稳电网？这个应用场景有新解",
+      "description": "国家发展改革委等部门近期公布首批136项标志性重大应用场景项目，冀北亿千瓦级新能源服务京津冀能源绿色转型和产业协同发展场景入选，布局22个重点项目。在河北张家口，这个场景正在回答三个问题：绿电怎么配绿算？新能源怎么稳电网？大投资怎么带动产业？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753237.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T07:43:17+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
+      "description": "中新网12月23日电 综合外媒报道，美国企业家马斯克旗下美国太空探索技术公司(SpaceX)“星舰”飞船22日返回位于得克萨斯州的发射基地，最终被发射塔机械臂捕获回收，完成了第16次试飞任务。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T07:35:19+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "探寻中国好物的“出海密码”",
+      "description": "如今，海外民众打开海外主流购物平台不难发现，义乌、广州、佛山等地，早已成为国际市场重要货源地。一盒茶叶、一瓶枇杷膏、一身中式旗袍，越来越多外国网友晒出中国好物，分享开箱的惊喜。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753227.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T06:20:20+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "纷纷上调中国经济增速预期 国际机构缘何看好中国经济？",
+      "description": "世界银行、经合组织等纷纷上调中国经济增速预期——",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753226.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T06:15:10+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "美国12月消费者信心指数环比降至92.2",
+      "description": "中新社华盛顿12月22日电 (记者 沙晗汀)世界大型企业联合会当地时间22日公布数据显示，美国12月消费者信心指数降至92.2，较11月数据大幅下降10.2。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753223.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T05:52:24+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元",
+      "description": "中新社莫斯科12月22日电 俄罗斯总统普京22日在圣彼得堡举行的欧亚经济联盟最高权力机构欧亚经济委员会最高理事会会议上表示，今年联盟成员国间贸易总额预计将突破1000亿美元大关。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753221.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T05:50:34+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
     {
       "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
       "description": "央视网消息：记者12月22日从国家邮政局了解到，截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。",
@@ -105,15 +231,6 @@
       "continent": "asia"
     },
     {
-      "title": "革命老区广东蕉岭的“甜蜜事业”：小蜜蜂酿成大产业",
-      "description": "中新网梅州12月22日电 (记者 程景伟)广东梅州蕉岭县是原中央苏区县、世界长寿乡。近年来，当地以中央专项彩票公益金支持革命老区乡村振兴项目为关键支点，精耕细作“小蜜蜂”，奋力培育“大产业”，探索出一条革命老区依托特色产业赋能高质量发展的新路。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753120.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-22T22:01:49+08:00",
-      "category": "policy"
-    },
-    {
       "title": "长庆油田连续五年天然气产量突破500亿立方米",
       "description": "中新网西安12月22日电 (记者 阿琳娜)记者22日从长庆油田获悉，截至12月18日，中国最大天然气生产基地——长庆油田2026年天然气产量达到500.3亿立方米，实现连续五年500亿立方米以上高效稳产。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753159.shtml",
@@ -122,15 +239,6 @@
       "pubDate": "2026-12-22T22:00:33+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "重庆两江新区发布投融资机会清单 资金需求325亿元",
-      "description": "中新网重庆12月22日电 (记者 刘贤)22日在重庆举行的2026江北嘴新金融大会上，重庆两江新区区委常委、区政府常务副区长肖文军在会上发布“两江新区重点产业推介及投融资机会清单”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753117.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-22T22:00:33+08:00",
-      "category": "policy"
     },
     {
       "title": "海外客商提前备货 浙江慈溪寒冬赶制消暑家电",
@@ -161,42 +269,6 @@
       "pubDate": "2026-12-22T21:51:54+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "河北“十五五”期间将谋划实施总投资超8000亿元的各类能源项目",
-      "description": "中新网石家庄12月22日电 (王夏菲)河北省政府新闻办22日举行新闻发布会通报，“十五五”期间，河北将突出项目建设这个抓手，谋划实施总投资超8000亿元的各类能源项目。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753101.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-22T21:43:52+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "封关一年 海南自贸港企业“信用越好，便利越多”",
-      "description": "中新网海口12月22日电 (樊梅迪 吴梦宇)海口海关22日披露，海南自贸港封关一年来，海南AEO企业已稳步增长至133家。越来越多的企业持续提升信用水平，通过AEO高级认证，实现“信用越好，便利越多”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753099.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-22T21:40:07+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "鲁渝农业科技联盟在重庆成立",
-      "description": "中新网重庆12月22日电 (梁钦卿)鲁渝农业科技联盟成立大会22日在重庆举行，鲁渝两地9所涉农高校院所、14个协作区县及农业企业等单位的170余人参加。会上，鲁渝农业科技联盟揭牌成立并发布重庆农业科技需求清单、农业科技成果清单和项目清单。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753096.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-22T21:31:21+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "信用培育精准发力 成都海关助力新茶饮出海",
-      "description": "中新网成都12月22日电 (记者 张浪)22日，四川茶姬企业管理有限公司收到成都海关送达的AEO(经认证的经营者)高级认证证书，成为四川省首家获得AEO高级认证的茶饮企业。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753093.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-22T21:21:18+08:00",
-      "category": "policy"
     },
     {
       "title": "中国信通院：预计2029年形成首版6G国际标准",
@@ -1286,36 +1358,6 @@
       "continent": "asia"
     },
     {
-      "title": "中国出口哈萨克斯坦首批两列地铁车辆在辽宁大连下线",
-      "description": "中新社辽宁大连12月18日电 (记者 杨毅)由中车大连机车车辆有限公司(以下简称“中车大连公司”)研制的哈萨克斯坦阿拉木图地铁首批两列车辆18日在辽宁大连下线。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751282.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-18T20:14:02+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "中国国家能源局：有力应对美以伊冲突带来的全球能源危机",
-      "description": "中新社北京12月18日电 (记者 王梦瑶)2027年全国能源工作会议18日在北京召开。中国国家能源局局长王宏志在会上指出，2026年，能源战线有力应对美以伊冲突带来的全球能源危机。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751283.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-18T20:14:00+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "中国首个港口集装箱智慧场站在山东青岛投产",
-      "description": "中新社青岛12月18日电 (张孝鹏)山东省港口集团有限公司(简称“山东港口”)18日发布消息称，山东港口智慧场站当日在中国(山东)自贸试验区青岛片区正式投产运营，这是中国首个港口集装箱智慧场站。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751285.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-18T20:13:56+08:00",
-      "category": "supply",
-      "continent": "asia"
-    },
-    {
       "title": "巴西中资企业协会年会暨换届大会举行",
       "description": "中新网圣保罗12月18日电 (记者 林春茵)巴西中资企业协会年会暨换届大会日前在巴西圣保罗举行。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751275.shtml",
@@ -1324,16 +1366,6 @@
       "pubDate": "2026-12-18T20:10:45+08:00",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "2026年中国已累计清理废止地方标准2.2万项",
-      "description": "中新社北京12月18日电 (记者 刘亮)中国国家市场监管总局新闻宣传司司长王秋苹18日在北京介绍，截至目前，2026年全国已累计清理废止地方标准2.2万项。地方标准存量从峰值近8万项压减至4.5万项，减量近五成。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751219.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-18T19:15:14+08:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "20-day homes and cheap EVs: China's opportunity for Australia",
@@ -3862,26 +3894,6 @@
       "continent": "europe"
     },
     {
-      "title": "多国商界人士和投资者汇聚金边探索柬埔寨合作发展机遇",
-      "description": "中新社金边11月27日电 (记者 杨强)2026年柬埔寨国际商务与投资论坛当地时间27日在金边举行，柬埔寨首相洪玛奈出席开幕式。来自中国、马来西亚、新加坡、日本、韩国以及欧盟等国家和地区逾千名商界人士及投资者，围绕“柬埔寨的发展，全球的机遇”等相关主题展开对话。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739095.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-28T06:41:46+08:00",
-      "category": "policy",
-      "continent": "europe"
-    },
-    {
-      "title": "Oldest dinosaur fossil in Iberian Peninsula discovered in Portugal",
-      "description": "Oldest dinosaur fossil in Iberian Peninsula discovered in Portugal",
-      "link": "https://news.cgtn.com/news/2026-11-28/Oldest-dinosaur-fossil-in-Iberian-Peninsula-discovered-in-Portugal-1SqQAbnKgcU/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-11-28T05:03:45+00:00",
-      "category": "supply",
-      "continent": "europe"
-    },
-    {
       "title": "Chinese donations brighten learning opportunities for Kenyan students",
       "link": "https://newsaf.cgtn.com/news/2026-11-28/Chinese-donations-brighten-learning-opportunities-for-Kenyan-students-1Sq9hGH9foc/p.html",
       "pubDate": "2026-11-27T17:29:51+00:00",
@@ -4128,26 +4140,6 @@
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-11-24T20:26:38+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
-      "title": "11天大反转：特朗普专访谈黄仁勋回归，事件走向还有哪些内幕？",
-      "description": "中新网11月24日电(管娜)短短11天，黄仁勋实现了“东山再起”。当地时间11月23日，英伟达宣布恢复黄仁勋总裁、首席执行官及董事会成员职务。消息公布后，美国消费者新闻与商业频道(CNBC)连线美国总统特朗普，就此事进行采访。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10737136.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-24T18:54:27+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
-      "title": "广东河源蔬菜类农产品首次销往国际市场",
-      "description": "中新网河源11月24日电 (张璐 邓俏俏)11月24日，经广州海关所属河源海关(以下简称“河源海关”)检验检疫合格，一批冬瓜、南瓜、甘薯从广东一家农业公司(以下简称“公司”)包装厂装车启运，发往加拿大。这是河源蔬菜类农产品首次走出国门，也是河源特色农产品出口品类上的又一次突破。",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-24/10737110.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-24T18:28:46+08:00",
       "category": "policy",
       "continent": "north-america"
     },
