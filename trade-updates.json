@@ -1,7 +1,16 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-23T15:48:36.491396+00:00",
+  "updatedAt": "2026-12-23T21:20:25.768963+00:00",
   "items": [
+    {
+      "title": "最新调查显示：柬埔寨全国人口约1780万",
+      "description": "中新社金边12月23日电 (张堰林 杨强)柬埔寨当地时间23日发布的《2025—2026年柬埔寨社会经济调查报告》显示，该国人口目前约为1780万。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T01:04:26+08:00",
+      "category": "policy"
+    },
     {
       "title": "一“码”一“单”见证金融高水平开放步伐加快",
       "description": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
@@ -4914,26 +4923,6 @@
       "pubDate": "2026-11-07T16:22:52+08:00",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "Slovenian supplement maker eyes China through Shanghai import expo",
-      "link": "https://newseu.cgtn.com/news/2026-11-07/Slovenian-supplement-maker-eyes-China-through-Shanghai-import-expo-1RSI5oqIaYg/p.html",
-      "pubDate": "2026-11-07T14:49:53+00:00",
-      "description": "CGTN Europe · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "supply",
-      "continent": "europe"
-    },
-    {
-      "title": "Austria's data center boom meets growing protests over energy use",
-      "link": "https://newseu.cgtn.com/news/2026-11-07/Austria-s-data-center-boom-meets-growing-protests-over-energy-use-1RSDe0CRPbi/p.html",
-      "pubDate": "2026-11-07T11:44:06+00:00",
-      "description": "CGTN Europe · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "policy",
-      "continent": "europe"
     },
     {
       "title": "Argentina offers tax breaks to attract AI data center investments",
