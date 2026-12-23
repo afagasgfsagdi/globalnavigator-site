@@ -1,15 +1,275 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-23T07:55:06.916684+00:00",
+  "updatedAt": "2026-12-23T15:48:36.491396+00:00",
   "items": [
     {
-      "title": "我国首个预包装食品数字标签国家标准发布",
-      "description": "记者今天了解到，市场监管总局近日批准发布《预包装食品数字标签二维码通用技术要求》国家标准，这是我国预包装食品数字标签领域首项国家标准，为统一数字标签技术规范，推动食品标签数字化转型打下坚实基础。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753507.shtml",
+      "title": "一“码”一“单”见证金融高水平开放步伐加快",
+      "description": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T15:25:07+08:00",
+      "pubDate": "2026-12-23T23:32:58+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
+      "description": "央视网消息：记者从商务部了解到，1—11月，我国电子商务稳定创新发展，线上线下消费融合互促，推动各产业数智化转型升级，助力经济动能向新、结构向优。其中，旅游网上零售额增长24%。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T23:20:57+08:00",
       "category": "policy"
+    },
+    {
+      "title": "赏花、选橘、喝茶 双节临近花市“热”气腾腾",
+      "description": "元旦假期临近，节日消费品持续走俏。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753831.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T23:14:37+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
+      "description": "消费不只是“一买一卖”，提振消费不能简单看供给和需求两侧，要有全链条思维",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T23:04:26+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "“义乌”不扫，何以扫天下？",
+      "description": "最近，有一个市场热闹得停不下来。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:50:07+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "沪皖智力联动助力科创和产业创新深度融合",
+      "description": "中新网合肥12月23日电 (刘鸿鹤)来自上海市及安徽省内的党外专家一行30余人，22日走进合肥科创企业生产车间和研发一线，开展“美好安徽智汇行”调研活动。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:18:47+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "崖州湾国家实验室广州粮油作物创新平台揭牌",
+      "description": "中新网广州12月23日电 (记者 许青青)崖州湾国家实验室、岭南现代农业科学与技术广东省实验室(以下简称“岭南实验室”)、华南农业大学三方23日在华南农业大学签署“崖州湾国家实验室广州粮油作物创新平台”共建协议，并共同为平台揭牌。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753780.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:17:37+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "2025年欧盟进口玩具近八成来自中国",
+      "description": "中新网布鲁塞尔12月23日电 (记者 德永健)在圣诞节到来之际，欧盟23日公布的统计数据显示，2025年欧盟玩具进口总额76亿欧元，近八成进口玩具来自中国。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753783.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:16:19+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+      "description": "中新网三亚12月23日电 (张月和)三亚市黄金产业发展研讨会23日举行。其间，三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝(海南)有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753807.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:14:21+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "深圳盐田港年吞吐量首破1700万标箱",
+      "description": "中新网广州12月23日电(记者 蔡敏婕)盐田国际集装箱码头23日发布消息称，深圳盐田港区今年集装箱吞吐量突破1700万标箱，成为深圳首个达到该箱量的单体码头。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753763.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:12:49+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "重庆市首批数据产业园集中授牌",
+      "description": "中新网重庆12月23日电 (记者 钟旖)23日在重庆举行的2026年“数据要素×”大赛重庆分赛颁奖仪式暨重庆市数据产业生态大会上，重庆市首批数据产业园集中授牌，涉及两江新区、渝中区、南岸区、北碚区、巴南区、永川区、西部科学城重庆高新区等7个区县。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753762.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:07:32+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "青海：“十五五”时期加力实施新一轮找矿突破战略行动",
+      "description": "中新网西宁12月23日电(李隽)23日，记者从青海省自然资源厅获悉，“十五五”时期，该省将紧扣国家能源资源安全战略，立足青海矿产资源禀赋优势，加力实施新一轮找矿突破战略行动。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753712.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:04:24+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕",
+      "description": "中新网哈尔滨12月23日电(记者 王妮娜)12月23日，2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕。来自中央企业、国有金融机构、全国性行业协会、黑龙江省有关部门及市(地)有关部门，以及龙粤两省领军科技企业、重点企业等单位的400多位嘉宾参会。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753711.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:02:30+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "国家发改委向民企推介46个投资项目 涉水利铁路等行业",
+      "description": "中新社北京12月23日电 (记者 王恩博)记者23日自中国国家发改委获悉，国家发改委民营经济发展局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目，预计总投资1931亿元人民币，计划引入民间资本268亿元人民币。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:00:42+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "海南自贸港封关催生法律服务新机遇 对外交流合作持续深化",
+      "description": "中新网海口12月23日电 (记者 王晓斌)12月23日，海南省新闻办举行公共法律服务赋能自贸港建设专场新闻发布会。海南省律师协会会长符琼芬在发布会上介绍，海南自贸港全岛封关对法治保障提出了更高要求，也为法律服务业带来前所未有的发展机遇和广阔的业务空间。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753709.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:00:24+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "云南省副中心城市曲靖民营经济升温 撑起“半壁江山”",
+      "description": "中新网曲靖12月23日电 (罗婕)23日，新时代“七彩云南”·曲靖实践全媒体调研行在云南省曲靖市启动，记者从新闻通气会上获悉，该市优化营商环境，促进民营经济不断升温。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753810.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T22:00:04+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成",
+      "description": "中新网阿斯塔纳12月23日电 (记者 单璐)据哈通社23日消息，哈萨克斯坦今年原计划猎捕约57万只赛加羚羊，受肉类加工企业产能不足影响，实际猎捕约17.4万只，仅为计划数量的三成。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753805.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T21:59:18+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "低空经济热潮涌动 业界呼吁“热产业”更需“冷思考”",
+      "description": "中新网成都12月23日电(单鹏)2026低空产业科创发展(东部新区)大会23日在成都东部新区开幕。会场内，300余家低空经济企业代表交流洽谈，典型应用场景机会清单集中发布，体现出低空经济持续攀升的热度。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753779.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T21:59:04+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "好水育好蚝 广东阳西程村蚝美食周开启产销对接新通道",
+      "description": "中新网阳江12月23日电(记者 蔡敏婕)“我认为程村蚝非常美味，我建议大家都过来尝一尝。”苏丹共和国驻广州总领事馆随员穆尔塔达·穆斯塔法·法耶德·埃尔达比(Murtada Mustafa Fayed El Dabi)22日在广东阳江阳西表示，他认为阳西这座城市拥有多样化的资源，比如绿色能源，尤其是风能，意味着苏丹有更多机会与阳西开展良好合作。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753694.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T21:54:22+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "七地市场监管部门建立边销茶监管执法协作机制",
+      "description": "中新网益阳12月23日电(周闯 向一鹏)12月23日，湖南、内蒙古、西藏、甘肃、青海、新疆六省(自治区)和新疆生产建设兵团边销茶监管执法协作机制签署仪式暨第一次联席会议在湖南益阳召开，七地市场监管部门建立边销茶监管执法协作机制。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753688.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T21:34:14+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "新疆油田新能源年度发电量突破5亿千瓦时",
+      "description": "中新网乌鲁木齐12月23日电 (孙亭文 王伟伟 吕政宇)记者23日从新疆油田获悉，新疆油田新能源今年累计发电量突破5亿千瓦时。这是新疆油田坚定不移走绿色低碳高质量发展道路，主动服务国家“双碳”目标，加快油气与新能源融合发展的具体实践。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753687.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T21:34:00+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "长春加力发展光电信息产业（“十五五”开好局起好步）",
+      "description": "冬日，吉林长春。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753771.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T21:28:08+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "开局之年，经济大省这样挑大梁（产经视野）",
+      "description": "经济大省是稳住全国经济大盘的压舱石，支撑高质量发展的“顶梁柱”。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753755.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T21:27:40+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "《大道之行：我们的“十五五”》第八集｜一座古都，如何“活”力全开？",
+      "description": "开栏语：探寻“十五五”开局鲜活实践，解码“十五五”规划宏伟蓝图。由江苏省委宣传部指导，江苏省委网信办支持，江苏省广播电视总台出品的大型通俗理论节目《大道之行：我们的 “十五五”》12月7日起上线荔枝新闻、ai 荔枝等网络平台。节目紧扣习近平经济思想的核心要义和实践要求，以“十五五”规划的主要部署为框架，对“十五五”规划重大部署、重点任务进行解读。节目强化年轻态、在场感，通过蹲点式记录和场景化对话，着重呈现“我们”与“十五五”规划之间密不可分的关系。一方面以个体为锚点，描摹个体投身“十五五”蓝图建设的奋斗身影；另一方面以政策为脉络，展现国家发展的方向始终锚定人民的获得感、幸福感、安全感。节目围绕“十五五”规划的重点篇章，共制作10集，每集45分钟。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753707.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T20:57:26+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "债券通“南向通”正式辐射澳门 拓宽澳门债券市场投资者基础",
+      "description": "中新社澳门12月23日电 (记者 郑嘉伟)记者23日从澳门金融管理局获悉，债券通“南向通”正式辐射澳门债券市场，进一步拓宽澳门债券市场投资者基础、提升二级市场活跃度。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753740.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T20:56:20+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "日本新“安保三文件”，为扩军备战猛踩油门",
+      "description": "日本政府18日召开内阁会议，正式通过新修订的《国家安全保障战略》等“安保三文件”。综观新版三文件，其内容已远超所谓“应对严峻安全环境”的政策调整，而是在安全观念、经济基础和军事战略三个层面同时转向，释放出值得高度警惕的危险信号。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T16:48:34+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "韩国计划将央行等174家机构迁离首都",
+      "description": "中新社首尔12月23日电 (记者 金旭)韩国政府当地时间23日公布第二轮公共机构向地方迁移的计划。韩国中央银行韩国银行、大韩贸易投资振兴公社在内的174家机构将搬离首尔，迁往韩国地方城市。相关迁移工作预计于2027年下半年启动。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T16:43:46+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "韩国公布公共机构迁移计划：174家机构将迁离首尔",
+      "description": "中新网12月23日电 据韩联社报道，当地时间23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753584.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T16:26:13+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "全球媒体聚焦丨欧媒总编：中欧合作远胜保护主义",
+      "description": "近日，欧洲媒体《欧盟记者》刊发该集团总编辑科林·史蒂文斯的评论文章，题为《2026年中国经济：韧性、创新与高质量发展新时代》。文章立足2026年中国经济发展最新数据，指出中国在高端制造、科技创新、绿色转型和对外贸易等领域表现亮眼，并强调这些发展成就为中国和欧洲深化互利合作开辟了广阔空间。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753550.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-23T16:17:54+08:00",
+      "category": "policy",
+      "continent": "europe"
     },
     {
       "title": "霸王茶姬发布2025年度ESG报告：从产业到文化多重价值并举",
@@ -22,51 +282,6 @@
       "continent": "asia"
     },
     {
-      "title": "哈萨克斯坦拟加强境外电商平台监管 破解跨境网购维权难题",
-      "description": "中新网阿斯塔纳12月23日电 (记者 单璐)据哈通社23日消息，为保障消费者跨境网购权益，哈萨克斯坦拟要求在该国开展业务的境外电商平台在当地指定代表，负责处理商品质量问题和消费者投诉。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753478.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T15:09:30+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "今年前11个月上海南港码头新能源汽车出口同比大增97.6%",
-      "description": "中新网上海12月23日电 (记者 姜煜)据上海海关所属洋山海关23日发布的统计数据，今年1月至11月，上海南港码头汽车出口81.6万辆，同比增长58.4%；其中新能源汽车出口64.3万辆，同比大增97.6%。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753477.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T15:07:04+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "广西乡野“科技轻骑兵”：田间传技激活特色农业产业链",
-      "description": "中新网广西钦州12月23日电 题：广西乡野“科技轻骑兵”：田间传技激活特色农业产业链",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753479.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T15:05:50+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "秦岭专列破冰冬文旅：铁轨激活秦巴冰雪经济新动能",
-      "description": "中新网西安12月23日电(记者 张远)银雪覆秦岭，专列引客来。2026年入冬以来，一趟趟“秦岭冰雪游”旅游专列穿梭于西安与秦巴深山之间，打破秦巴山区冬季文旅的沉寂局面，把深山里的冰雪“冷资源”转化为富民增收的“热经济”，为西部山区探索出一条“铁路搭台、文旅唱戏、乡村受益”的融合发展路径。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753484.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T15:05:12+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "广西贺州打造“交通+”新格局 路衍经济矩阵初步成型",
-      "description": "中新网贺州12月23日电(杨陈 侯华 贝佳杭)建一张路网、连一线风景、兴一片产业、富一方百姓、促一域经济……近年来，广西贺州以旅游公路为纽带，推动交通基础设施从“通道”向“风景线”“经济线”加速转型，形成一业带动、多业支撑、跨界融合、联动发展的路衍经济发展格局。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753474.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T15:04:24+08:00",
-      "category": "policy"
-    },
-    {
       "title": "截至10月 我国已有1245款生成式人工智能服务完成备案",
       "description": "今天，中国互联网络信息中心发布第58次《中国互联网络发展状况统计报告》。今年以来，我国人工智能产业延续高速增长态势，重点行业的人工智能整体渗透率突破80%。截至2026年10月，我国累计有1245款生成式人工智能服务完成备案，955款生成式人工智能应用或功能完成登记。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753492.shtml",
@@ -75,24 +290,6 @@
       "pubDate": "2026-12-23T14:58:39+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "从“走出去”到“融进去” 岚图携手合作伙伴扎根本地 开拓全球高端市场新空间",
-      "description": "12月22日，2026年度岚图汽车合作伙伴大会在武汉举行，千名嘉宾齐聚江城，共谋合作机遇。大会围绕“共进、共创、共赢”主题，集中展示在研发、质量、交付、成本、生态、品牌等领域的共创成果，提振合作信心，共绘出海蓝图。大会期间，岚图首次正式对外发布《岚图汽车供应链文化理念》，与会代表共同签署倡议墙并参与点亮仪式。岚图积极发挥链主作用，共同促进产业链高质量发展。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753468.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T14:56:41+08:00",
-      "category": "supply"
-    },
-    {
-      "title": "四川提出到2030年林下经济产值达1500亿元",
-      "description": "中新网成都12月23日电 (程兆)四川省近日出台《关于推进林下经济高质量发展的意见》(下称《意见》)，提出到2030年，全省林下经济经营面积达4000万亩、产值达1500亿元，林农人均林下经济年收入达8700元。12月23日，四川省人民政府新闻办公室在成都举行新闻发布会，介绍有关情况。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753482.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T14:55:35+08:00",
-      "category": "policy"
     },
     {
       "title": "中国安全生产治本攻坚三年行动发现重大事故隐患302万项",
@@ -115,33 +312,6 @@
       "continent": "south-america"
     },
     {
-      "title": "上海票根联动平台“随申GO”正式上线 打造城市级智能化消费新基建",
-      "description": "中新网上海12月23日电 (记者 李佳佳)上海文商旅体展融合票根联动官方服务平台“随申GO”22日在2027“在上海定制你的新年”文商旅体展融合启动仪式上正式上线。该平台以票根为流量入口，连接文博、赛事、演艺、大型节展等场景与城市商圈。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753447.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T14:30:33+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "2026年消费品以旧换新政策惠及超3亿人次",
-      "description": "记者从商务部了解到，今年以来，消费品以旧换新政策质效大幅提升，惠及超3亿人次，持续发挥扩消费、促转型、惠民生等多重效能。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753457.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T14:20:19+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "发票数据显示：前11个月全国省际贸易持续向好",
-      "description": "中新网12月23日电 据国家税务总局网站消息，当前，全国统一大市场建设已经进入纵深推进的关键阶段。国家税务总局发票数据显示，前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753450.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T14:15:48+08:00",
-      "category": "policy"
-    },
-    {
       "title": "调查显示人工智能在中国内地企业的贸易部署中已广泛普及",
       "description": "中新网上海12月23日电 (记者 姜煜)汇丰集团23日在上海发布的一项面向全球企业的调查报告显示，人工智能(AI)在中国内地企业的贸易部署中已广泛普及。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753431.shtml",
@@ -152,22 +322,14 @@
       "continent": "asia"
     },
     {
-      "title": "从线上接单到班列出海 沈阳探索“中欧班列＋跨境电商”融合发展实践路径",
-      "description": "中新网沈阳12月23日电(记者 赵桂华)记者23日由沈阳市获悉，从企业备案、线上销售，到海外仓布局、班列运输，沈阳市于洪区正以“平台赋能、主体集聚、通道联动、服务提质”的系统举措，推动跨境电商与中欧班列深度融合，为外贸企业拓展国际市场提供更便捷、更稳定的履约通道。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753409.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T13:23:47+08:00",
-      "category": "supply"
-    },
-    {
-      "title": "商务部新闻发言人就两起行政处罚案答记者问",
-      "description": "中新网12月23日电 据商务部网站消息，23日，商务部新闻发言人就两起行政处罚案答记者问。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753408.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T13:07:52+08:00",
-      "category": "policy"
+      "title": "US orders thousands of Somali refugees to leave or face deportation",
+      "link": "https://newsaf.cgtn.com/news/2026-12-23/US-orders-thousands-of-Somali-refugees-to-leave-or-face-deportation-1T6LdHiy304/p.html",
+      "pubDate": "2026-12-23T13:16:57+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "supply",
+      "continent": "africa"
     },
     {
       "title": "以全面绿色转型培育绿色贸易发展新动能——解读《中国绿色贸易发展实践》",
@@ -178,15 +340,6 @@
       "pubDate": "2026-12-23T11:40:55+08:00",
       "category": "supply",
       "continent": "asia"
-    },
-    {
-      "title": "安徽探索“保银供收”模式 农民凭一张保单“无忧种粮”",
-      "description": "中新网合肥12月23日电 (记者 张强)农民只需购买一张农业保险保单，融资、农资、销路等难题便有了解法。2025年以来，安徽省探索“保银供收”合作模式，以农业保险为纽带，把信贷、农资、产销服务等涉农要素串联起来。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753362.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T11:05:42+08:00",
-      "category": "policy"
     },
     {
       "title": "12月23日人民币对美元中间价报6.7081 下调21个基点",
@@ -1344,26 +1497,6 @@
       "continent": "africa"
     },
     {
-      "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
-      "description": "中新网拉萨12月19日电 (卢鑫)18日，西藏自治区文化和旅游厅与中国农业银行西藏自治区分行在拉萨联合举行“非遗振兴贷”发布仪式。发布会现场还举行了现场授信仪式，现场首次授信53笔，金额达1.2亿元(人民币，下同)。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T08:54:51+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "封关一年，中外学者建言海南自贸港提速开放",
-      "description": "中新网海口12月19日电 (记者 王子谦)12月18日，海南自贸港全岛封关运作满一年。一年来，海南从“搭建制度框架”迈入“优化制度、落地见效”新阶段。立足新起点，多位学者建言海南如何提速制度型开放，加快吸引全球优质要素集聚，更好为中国高水平开放探路。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T08:49:31+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "美参议院通过约1.4万亿美元农业法案",
       "description": "中新社华盛顿12月18日电 (记者 沙晗汀)美国国会参议院当地时间18日通过一项总计约1.4万亿美元农业法案。该法案此前已在众议院获得通过。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
@@ -1394,16 +1527,6 @@
       "continent": "asia"
     },
     {
-      "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
-      "description": "12月17日，极氪新一代四座超豪华旗舰——焕新极氪009光辉正式上市，共推出极氪009光辉、极氪009光辉典藏版、极氪009光辉敦煌限定版，售价分别为79.9万元、89.9万元、139.9万元。极氪携手敦煌官方深度共创的极氪009光辉敦煌限定版，是极氪品牌首款突破百万元级的车型，全球限量99台，其中，中国内地市场限量发售66台。购车权益方面，极氪用户及极氪009光辉用户下定焕新极氪009光辉，可享受至高价值12万元购车尾款减免，还可以享受多项专属礼遇。新车将于2027年1月陆续开启交付。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-18T22:05:05+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
       "description": "中新网12月18日电(冯小妍)美国企业家马斯克近日在社交平台X上转发了一则有关美国人工智能公司Anthropic的帖子。这则帖子讲述了一个颇具黑色幽默的故事：Anthropic一组内部AI智能体在协作过程中，竟然形成了一套繁琐的工作规程，出现了类似人类官僚主义体系的工作模式。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml",
@@ -1412,16 +1535,6 @@
       "pubDate": "2026-12-18T21:58:56+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "港企加码上海首发经济 沪港双城联动探索消费新场景",
-      "description": "中新网上海12月18日电 (记者 李姝徵)从香港广东道到上海淮海中路，周大福将全球旗舰店布局延伸至沪上。记者18日从周大福获悉，周大福中国内地首间全球旗舰店已于今年12月在沪投入运营，一批融入上海特色建筑、白玉兰等元素的珠宝新品同步亮相，为沪港商贸交流与上海首发经济增添新内容。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751361.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-18T21:14:47+08:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "巴西中资企业协会年会暨换届大会举行",
@@ -3870,16 +3983,6 @@
       "continent": "asia"
     },
     {
-      "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
-      "description": "当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-28T23:58:22+08:00",
-      "category": "policy",
-      "continent": "europe"
-    },
-    {
       "title": "美国媒体人：中国电动汽车何以领跑全球？",
       "description": "从智能化配置、续航能力到自动化生产，中国新能源汽车产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动汽车工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
       "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
@@ -3936,16 +4039,6 @@
       "description": "CGTN Europe · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "category": "policy",
-      "continent": "europe"
-    },
-    {
-      "title": "英国试图打开“脱欧”后的贸易枷锁",
-      "description": "英国开始给牛肉上锁了。",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739200.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-28T12:52:56+08:00",
       "category": "policy",
       "continent": "europe"
     },
@@ -4724,16 +4817,6 @@
       "continent": "south-america"
     },
     {
-      "title": "TikTok, ICC launch digital commerce labs to boost SMEs e-commerce",
-      "description": "TikTok and the International Chamber of Commerce (ICC) on Tuesday launched digital commerce labs in Accra, the Ghanaian capital, to equip small businesses with digital skills and tools.",
-      "link": "https://newsaf.cgtn.com/news/2026-11-12/TikTok-ICC-launch-digital-commerce-labs-to-boost-SMEs-e-commerce-1S0F9CxkHTi/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-11-12T08:36:30+00:00",
-      "category": "policy",
-      "continent": "africa"
-    },
-    {
       "title": "How can Latin America overcome its logistics challenges?",
       "link": "https://news.cgtn.com/news/2026-11-12/How-can-Latin-America-overcome-its-logistics-challenges--1S0rycqytmE/p.html",
       "pubDate": "2026-11-12T03:55:54+00:00",
@@ -5000,16 +5083,6 @@
       "sourceCountry": "China",
       "pubDate": "2026-11-01T00:00:00+08:00",
       "category": "supply"
-    },
-    {
-      "title": "China: Japan's obstinate push for bloc confrontation finds no support",
-      "link": "https://news.cgtn.com/news/2026-10-29/China-Japan-s-obstinate-push-for-bloc-confrontation-finds-no-support-1RDzt0BIuIM/p.html",
-      "pubDate": "2026-10-29T11:20:05+00:00",
-      "description": "CGTN Asia Pacific · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "supply",
-      "continent": "asia"
     },
     {
       "title": "商务部公告2026年第53号 公布2027年货物出口配额总量",
