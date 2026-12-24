@@ -1,6 +1,6 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-24T16:30:53.064794+00:00",
+  "updatedAt": "2026-12-24T21:35:29.989120+00:00",
   "items": [
     {
       "title": "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道",
@@ -204,6 +204,16 @@
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-24T21:30:08+08:00",
       "category": "policy"
+    },
+    {
+      "title": "Sahel Confederation eyes economic integration",
+      "link": "https://newsaf.cgtn.com/news/2026-12-25/Sahel-Confederation-eyes-economic-integration-1T8sM6or8is/p.html",
+      "pubDate": "2026-12-24T20:35:08+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "policy",
+      "continent": "africa"
     },
     {
       "title": "中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
@@ -4730,32 +4740,12 @@
       "continent": "south-america"
     },
     {
-      "title": "Mexico’s shrimp farmers struggle with costs rise and cheap imports",
-      "link": "https://newsus.cgtn.com/news/2026-11-14/Mexico-s-shrimp-farmers-struggle-with-costs-rise-and-cheap-imports-1S3Nxb1MMhO/p.html",
-      "pubDate": "2026-11-14T04:43:01+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "supply",
-      "continent": "north-america"
-    },
-    {
       "title": "追“光”聚能跨洲“通电” 中非共绘新能源合作新篇章",
       "description": "中新网金华11月13日电(蓝伊旎)11月13日，2026中国(浙江)—非洲新能源产业合作洽谈会在浙江金华义乌举行，吸引约200位非洲及其他地区的使领馆官员、商协会代表、企业采购商，以及金华新能源企业代表参会，共同探索新能源产业合作新机遇。",
       "link": "https://www.chinanews.com.cn/cj/2026/11-13/10731816.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-11-13T21:37:52+08:00",
-      "category": "policy",
-      "continent": "africa"
-    },
-    {
-      "title": "AU seeks greater financial independence amid funding pressures",
-      "link": "https://newsaf.cgtn.com/news/2026-11-13/AU-seeks-greater-financial-independence-amid-funding-pressures-1S2S9y8xJq8/p.html",
-      "pubDate": "2026-11-13T15:10:04+00:00",
-      "description": "CGTN Africa · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
       "category": "policy",
       "continent": "africa"
     },
