@@ -1,7 +1,103 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-23T21:20:25.768963+00:00",
+  "updatedAt": "2026-12-24T01:56:34.234733+00:00",
   "items": [
+    {
+      "title": "美收紧芯片出口管制得不偿失",
+      "description": "美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。该法案整合了此前提出的多项芯片出口管制提案，涵盖先进芯片出口审批、芯片流向核验、半导体制造设备出口管制等方面，被业界普遍认为是近年来美国针对人工智能(AI)芯片出口管制最全面的一次收紧。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T09:49:12+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "员工入职先买“推广套餐”，“短剧投资”梦醒钱空",
+      "description": "员工入职先买“推广套餐”，与业绩挂钩的曝光量可以随意修改",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753932.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T09:39:18+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "12月24日人民币对美元中间价报6.7040 上调41个基点",
+      "description": "中新网12月24日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月24日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7040元，上调41个基点。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T09:36:14+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+      "description": "中新网12月24日电 据商务部网站消息，12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。商务部世贸司负责人介绍了有关情况。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753913.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T09:23:59+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》",
+      "description": "中新网12月24日电 据商务部网站消息，12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753892.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T09:03:28+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "补贴退潮后，词元生意怎么做",
+      "description": "今年上半年，几家电信运营商推出Token(词元)套餐；“双11”期间Token上线购物平台，并在直播间以超低价格热销。人们乐见AI消费潮起，但疑问也随之而来：卖Token是门好生意吗？补贴退潮后，消费者还会持续买单吗？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753883.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T08:27:39+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "美国第三季度经济增速终值保持在4.3%",
+      "description": "中新社华盛顿12月23日电 (记者 沙晗汀)美国商务部当地时间23日公布的最终修正数据显示，今年第三季度美国实际国内生产总值(GDP)环比按年率计算增长4.3%，与此前公布的修正数据持平。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753872.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T08:17:51+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+      "description": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T06:46:35+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "新能源汽车出海，这些城市是“隐性搭子”",
+      "description": "相关数据显示：今年前11月，我国汽车出口1030.3万辆。同期，新能源汽车出口517.4万辆，同比增长1.2倍，占汽车出口总量的50.2%。从整车出口到零部件域外组装，从“产品出海”到“服务出海”，中国新能源汽车破浪出海的背后，生产、出口、服务各环节紧密衔接，全链路协同发力，共同助力中国新能源汽车驶向全球市场。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T06:32:22+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "“AI+消费”多点开花，打开市场增长新空间",
+      "description": "智能好物激发商品消费热情，技术赋能推动服务迭代升级",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T06:25:28+08:00",
+      "category": "policy"
+    },
     {
       "title": "最新调查显示：柬埔寨全国人口约1780万",
       "description": "中新社金边12月23日电 (张堰林 杨强)柬埔寨当地时间23日发布的《2025—2026年柬埔寨社会经济调查报告》显示，该国人口目前约为1780万。",
@@ -10,6 +106,34 @@
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-24T01:04:26+08:00",
       "category": "policy"
+    },
+    {
+      "title": "Cuba on guard amid reports of US planning potential military operation",
+      "link": "https://newsus.cgtn.com/news/2026-12-24/Cuba-on-guard-amid-reports-of-US-planning-potential-military-operation-1T7YbOQFBks/p.html",
+      "pubDate": "2026-12-24T01:04:19+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "supply"
+    },
+    {
+      "title": "Energy security a key topic at G20",
+      "link": "https://newsus.cgtn.com/news/2026-12-24/Energy-security-a-key-topic-at-G20-1T7YgEhuDv2/p.html",
+      "pubDate": "2026-12-24T01:02:04+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "policy"
+    },
+    {
+      "title": "Peru opens ports to Bolivia to ship to China",
+      "link": "https://newsus.cgtn.com/news/2026-12-24/Peru-opens-ports-to-Bolivia-to-ship-to-China-1T7YfrNcZck/p.html",
+      "pubDate": "2026-12-24T01:01:56+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "supply",
+      "continent": "south-america"
     },
     {
       "title": "一“码”一“单”见证金融高水平开放步伐加快",
@@ -46,6 +170,15 @@
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-23T23:04:26+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "Cubans struggle to keep Christmas traditions amid economic crises",
+      "link": "https://newsus.cgtn.com/news/2026-12-24/Cubans-struggle-to-keep-Christmas-traditions-amid-economic-crises-1T7Qe2rf42Y/p.html",
+      "pubDate": "2026-12-23T22:56:25+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
       "category": "policy"
     },
     {
@@ -142,102 +275,12 @@
       "continent": "asia"
     },
     {
-      "title": "海南自贸港封关催生法律服务新机遇 对外交流合作持续深化",
-      "description": "中新网海口12月23日电 (记者 王晓斌)12月23日，海南省新闻办举行公共法律服务赋能自贸港建设专场新闻发布会。海南省律师协会会长符琼芬在发布会上介绍，海南自贸港全岛封关对法治保障提出了更高要求，也为法律服务业带来前所未有的发展机遇和广阔的业务空间。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753709.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:00:24+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "云南省副中心城市曲靖民营经济升温 撑起“半壁江山”",
-      "description": "中新网曲靖12月23日电 (罗婕)23日，新时代“七彩云南”·曲靖实践全媒体调研行在云南省曲靖市启动，记者从新闻通气会上获悉，该市优化营商环境，促进民营经济不断升温。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753810.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:00:04+08:00",
-      "category": "policy"
-    },
-    {
       "title": "肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成",
       "description": "中新网阿斯塔纳12月23日电 (记者 单璐)据哈通社23日消息，哈萨克斯坦今年原计划猎捕约57万只赛加羚羊，受肉类加工企业产能不足影响，实际猎捕约17.4万只，仅为计划数量的三成。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753805.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-23T21:59:18+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "低空经济热潮涌动 业界呼吁“热产业”更需“冷思考”",
-      "description": "中新网成都12月23日电(单鹏)2026低空产业科创发展(东部新区)大会23日在成都东部新区开幕。会场内，300余家低空经济企业代表交流洽谈，典型应用场景机会清单集中发布，体现出低空经济持续攀升的热度。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753779.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T21:59:04+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "好水育好蚝 广东阳西程村蚝美食周开启产销对接新通道",
-      "description": "中新网阳江12月23日电(记者 蔡敏婕)“我认为程村蚝非常美味，我建议大家都过来尝一尝。”苏丹共和国驻广州总领事馆随员穆尔塔达·穆斯塔法·法耶德·埃尔达比(Murtada Mustafa Fayed El Dabi)22日在广东阳江阳西表示，他认为阳西这座城市拥有多样化的资源，比如绿色能源，尤其是风能，意味着苏丹有更多机会与阳西开展良好合作。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753694.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T21:54:22+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "七地市场监管部门建立边销茶监管执法协作机制",
-      "description": "中新网益阳12月23日电(周闯 向一鹏)12月23日，湖南、内蒙古、西藏、甘肃、青海、新疆六省(自治区)和新疆生产建设兵团边销茶监管执法协作机制签署仪式暨第一次联席会议在湖南益阳召开，七地市场监管部门建立边销茶监管执法协作机制。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753688.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T21:34:14+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "新疆油田新能源年度发电量突破5亿千瓦时",
-      "description": "中新网乌鲁木齐12月23日电 (孙亭文 王伟伟 吕政宇)记者23日从新疆油田获悉，新疆油田新能源今年累计发电量突破5亿千瓦时。这是新疆油田坚定不移走绿色低碳高质量发展道路，主动服务国家“双碳”目标，加快油气与新能源融合发展的具体实践。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753687.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T21:34:00+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "长春加力发展光电信息产业（“十五五”开好局起好步）",
-      "description": "冬日，吉林长春。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753771.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T21:28:08+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "开局之年，经济大省这样挑大梁（产经视野）",
-      "description": "经济大省是稳住全国经济大盘的压舱石，支撑高质量发展的“顶梁柱”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753755.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T21:27:40+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "《大道之行：我们的“十五五”》第八集｜一座古都，如何“活”力全开？",
-      "description": "开栏语：探寻“十五五”开局鲜活实践，解码“十五五”规划宏伟蓝图。由江苏省委宣传部指导，江苏省委网信办支持，江苏省广播电视总台出品的大型通俗理论节目《大道之行：我们的 “十五五”》12月7日起上线荔枝新闻、ai 荔枝等网络平台。节目紧扣习近平经济思想的核心要义和实践要求，以“十五五”规划的主要部署为框架，对“十五五”规划重大部署、重点任务进行解读。节目强化年轻态、在场感，通过蹲点式记录和场景化对话，着重呈现“我们”与“十五五”规划之间密不可分的关系。一方面以个体为锚点，描摹个体投身“十五五”蓝图建设的奋斗身影；另一方面以政策为脉络，展现国家发展的方向始终锚定人民的获得感、幸福感、安全感。节目围绕“十五五”规划的重点篇章，共制作10集，每集45分钟。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753707.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T20:57:26+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "债券通“南向通”正式辐射澳门 拓宽澳门债券市场投资者基础",
-      "description": "中新社澳门12月23日电 (记者 郑嘉伟)记者23日从澳门金融管理局获悉，债券通“南向通”正式辐射澳门债券市场，进一步拓宽澳门债券市场投资者基础、提升二级市场活跃度。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753740.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T20:56:20+08:00",
       "category": "policy"
     },
     {
@@ -1472,26 +1515,6 @@
       "author": "CGTN",
       "sourceCountry": "CGTN",
       "pubDate": "2026-12-19T10:27:10+00:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "研发先讲用户，体验重于参数：跨界共鸣背后看中国制造的“美的”新解法",
-      "description": "“刚开始只当是一次礼节性客串，来到美的、看完发布会，我特别惊讶。”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751485.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T10:07:52+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "Intl. experts: China's G20 vision brings certainty to a changing world",
-      "description": "International observers have praised China's vision and proposals at the 21st G20 Summit, noting that Xi's remarks not only articulated China's position but also charted a course for international cooperation, bringing greater certainty and positive energy to the world.",
-      "link": "https://news.cgtn.com/news/2026-12-19/Intl-experts-China-s-G20-vision-brings-certainty-to-a-changing-world-1T06l5f8WUU/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-19T10:06:22+00:00",
       "category": "policy",
       "continent": "asia"
     },
@@ -4212,16 +4235,6 @@
       "continent": "north-america"
     },
     {
-      "title": "外媒：特朗普长子小唐纳德·特朗普遭调查",
-      "description": "中新网11月25日电 据路透社当地时间11月24日报道，美国众议院民主党人正在调查美国总统特朗普长子小唐纳德·特朗普的商业交易，已向预测市场平台Polymarket、电子烟制造商尤尔(Juul Labs)以及另外两家与1789资本公司有关联的企业索要相关记录。报道称，小特朗普是1789资本公司的合伙人。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737781.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-25T20:32:01+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
       "title": "Kenya sets foundation for commercialization of oil sector",
       "link": "https://newsaf.cgtn.com/news/2026-11-26/Kenya-sets-foundation-for-commercialization-of-oil-sector-1SmPxcLsOCQ/p.html",
       "pubDate": "2026-11-25T18:32:39+00:00",
@@ -4272,26 +4285,6 @@
       "continent": "south-america"
     },
     {
-      "title": "美国11月消费者信心指数升至近两年来最高值",
-      "description": "中新社华盛顿11月24日电 (记者 沙晗汀)世界大型企业联合会当地时间24日公布数据显示，美国11月消费者信心指数升至103.3，是自2025年1月以来的最高值，高于市场预期。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737297.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-25T08:30:16+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
-      "title": "China, US hold agricultural working group meeting under Board of Trade",
-      "description": "China and the United States held the first meeting of the agricultural working group under the China-US Board of Trade in Beijing from Monday to Tuesday, according to the Ministry of Commerce.",
-      "link": "https://news.cgtn.com/news/2026-11-25/China-US-hold-agricultural-working-group-meeting-under-Board-of-Trade-1SmeNVRM0q4/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-11-25T07:32:34+00:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
       "title": "湖南省首单跨市州“区港联动”业务落地常德保税物流中心",
       "description": "中新网常德11月24日电 (吉喆 谭茗睿)11月24日下午，一批重26吨、货值82万元的南非碧根果，自岳阳城陵矶港进口，通过“区港联动”监管通道直接运抵常德保税物流中心(B型)。这是长沙关区首票成功落地的“区港联动”业务，标志着岳阳港与常德保税物流中心实现监管互通、物流直连。",
       "link": "https://www.chinanews.com.cn/cj/2026/11-24/10737185.shtml",
@@ -4300,16 +4293,6 @@
       "pubDate": "2026-11-24T20:28:26+08:00",
       "category": "supply",
       "continent": "africa"
-    },
-    {
-      "title": "特朗普：黄仁勋已向妻子道歉，“她是一位非常优秀的女性”",
-      "description": "中新网11月24日电 据美国消费者新闻与商业频道(CNBC)当地时间23日播出的采访片段，美国总统特朗普透露，黄仁勋已向妻子洛丽道歉。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10737183.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-24T20:26:38+08:00",
-      "category": "policy",
-      "continent": "north-america"
     },
     {
       "title": "The cargo ship with 5,000 Chinese EVs that could put Greek port on map",
@@ -4874,15 +4857,6 @@
       "pubDate": "2026-11-10T08:21:19+08:00",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "China’s annual expo devoted to imports now underway in Shanghai",
-      "link": "https://newsus.cgtn.com/news/2026-11-10/China-s-annual-expo-devoted-to-imports-now-underway-in-Shanghai-1RWycj9pKN2/p.html",
-      "pubDate": "2026-11-09T19:11:23+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "supply"
     },
     {
       "title": "从钱凯到上海 秘鲁创业者的进博逐梦路",
