@@ -1,7 +1,234 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-24T01:56:34.234733+00:00",
+  "updatedAt": "2026-12-24T08:52:58.267426+00:00",
   "items": [
+    {
+      "title": "油价迎年内最后一次调整 加满一箱油预计省10.5元",
+      "description": "中新网北京12月24日电(记者 张尼)据国家发改委消息，根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油(标准品)价格每吨分别下调275元、270元。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754138.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T16:24:37+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
+      "description": "中新网12月24日电 据中国国际贸易促进委员会官网消息，中国贸促会新闻发言人24日就美国国会审议通过《2026年出口管制现代化法案》发表谈话。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754149.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T16:19:37+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "商务部：明年将进一步优化消费品以旧换新政策实施机制",
+      "description": "中新网12月24日电 商务部24日举行例行新闻发布会。会上，有记者提问：中央经济工作会议对“培育和激发内需潜力”作出系统部署。请问，明年扩内需的重点方向有哪些？在优化消费品以旧换新政策方面，商务部有哪些考虑和部署？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754131.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T16:12:51+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "我国将开展数据赋能服务业扩能提质行动",
+      "description": "央视网消息(新闻联播)：记者12月23日从国家发展改革委了解到，我国将开展数据赋能服务业扩能提质行动。在生产性服务业方面，强化科技服务数智化能力，布局建设一批数据领域概念验证和中试平台；加快智能立体仓库、智能装卸设备、无人配送车等推广应用；推动绿色循环回收数字化，鼓励提供智能回收箱、预约上门回收等服务。在生活性服务业方面，我国还将构建数智便民服务圈；鼓励具备条件的地方探索建设智慧养老院；打造智能辅助诊疗系统，推广智能健康助手应用，创新居家诊疗、个性化药械研制等服务模式。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754135.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T16:02:48+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "货运量超500万吨 平陆运河交出通航百日答卷",
+      "description": "今年9月，西部陆海新通道骨干工程——平陆运河建成通航，为广西进一步向海图强、开放发展注入了新动能。今天(24日)是平陆运河通航的第100天，这条通江达海的运河，给广西和西南地区带来了哪些改变？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754134.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T16:01:20+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "接待游客年均增25% 银川提速建设国际旅游目的地",
+      "description": "中新网银川12月24日电 (记者 李佩珊)12月24日，宁夏银川市第十七届人民代表大会第一次会议开幕，银川市人民政府代市长马秀兰作政府工作报告，晒出全市文旅发展成绩单：过去五年，当地接待游客人次、旅游花费年均分别增长25%、34%；2026年接待游客预计首次突破6000万人次，西夏陵列入《世界遗产名录》并成功创建国家5A级景区，文旅市场活力持续释放。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754099.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:59:44+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "今年前11月中国粮食价格波幅远小于国际水平",
+      "description": "中新社北京12月24日电 (记者 陈溯)记者24日从中国国家粮食和物资储备局获悉，今年前11月中国粮食价格波幅远小于同期国际市场价格波幅。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754086.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:58:46+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "到2030年，基本建成国家多式联运基础设施体系：攻坚多式联运 推动物流降本",
+      "description": "到2030年，基本建成国家多式联运基础设施体系",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754133.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:58:12+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "商务部：中国不是欧洲面临问题的制造者，而是解决问题的同路人",
+      "description": "中新网12月24日电 商务部24日举行例行新闻发布会。会上，有记者提问：我们关注到，近日，商务部召开了欧盟企业圆桌会，听取在华商会和企业的意见及诉求，请问发言人能否介绍详细情况？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754116.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:53:25+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "警惕！所谓“经济寒冬论”是流感病毒",
+      "description": "回望2026年，中国经济稳健前行，动能向新、结构向优态势更趋明显，在变乱交织的世界中，可谓“风景这边独好”。这样的成绩来之不易。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754130.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:50:05+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "前十月城镇新增就业超千万 “产业树”长出更多“就业果”",
+      "description": "今年以来，针对经济发展中遇到的难题和老百姓关心的民生问题，国家陆续出台了一系列政策措施。一项项政策落地见效，为经济发展增添了新的活力。从今天起，总台新闻频道推出系列报道《政策落地看变化》。年终岁尾，一起跟随记者走进企业、社区和乡村，看看这一年来，在各项政策的支持下，企业抓住了哪些新的发展机遇，老百姓的工作和生活又有了哪些实实在在的变化。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754125.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:47:21+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "粤见先进制造：一块板卡连全球 一条产业链撑起广州显示",
+      "description": "中新网广州12月24日电 (记者 张璐)在广州黄埔，一个新型显示产业的核心承载区，142家规上企业串起上下游链条、聚链成群，构建起协同发展的产业生态。一批本土民营企业依托科技创新，从关键零部件自主突破，走向整机品牌出海，在全球市场站稳脚跟。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754088.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:26:46+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "自12月24日24时起，国内汽、柴油价格每吨分别下调275元、270元",
+      "description": "中新网12月24日电 据国家发改委网站消息，上次国内成品油价格调整以来，国际市场原油价格剧烈震荡，本次调价的前10个工作日平均价格低于上次调价前10个工作日平均价格。根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油(标准品)价格每吨分别下调275元、270元。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754081.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T15:02:18+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "从制造到研发 外企加码投资浙江拥抱新机遇",
+      "description": "中新网嘉兴12月24日电(奚金燕 蓝伊旎)12月23日，韩国三养食品在中国的首座生产基地于浙江嘉兴投产，项目总投资约10亿元人民币，规划8条现代化生产线，标志着其迈入在华本土化经营新阶段。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754069.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T14:30:12+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "最新调查显示：超七成韩国赴华游客对中国旅游表示满意",
+      "description": "中新网首尔12月24日电 (记者 金旭)近日，中国驻首尔旅游办事处委托韩国盖洛普调查研究所，就赴华旅游对韩国消费者开展调查。调查显示，在近三年曾赴华旅游的受访者中，75%对最近一次赴华旅行感到满意，超过八成愿意在未来一年再次赴华旅游。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754058.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T14:21:34+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "中央企业资产总额首次突破百万亿元",
+      "description": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754052.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T14:02:50+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "description": "中新社北京12月24日电 据中国商务部24日消息，在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754040.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T13:29:20+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "（年终特稿）2600万个充电枪算出中国能源安全账",
+      "description": "中新社北京12月24日电 (记者 王梦瑶)傍晚时分，城市街头的车流渐渐散入小区。电动汽车停稳，车主插上充电枪，转身回家。这看似寻常的下班一幕，背后连接着一笔中国能源安全账。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754038.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T13:21:00+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
+      "description": "2026年是中美关系历史性、标志性的一年。习近平主席和特朗普总统4次会晤，确立了基于尊重、公平、对等的建设性战略稳定关系新定位，为双边经贸关系发展指明方向。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754037.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T13:05:23+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "1.6万亿增量市场来了 这6个城市先行落地",
+      "description": "近日，国家发展改革委公布136项标志性重大应用场景项目清单，“数字家庭全产业链培育和开放场景”位列其中。建设项目为期三年，将在深圳、青岛、宁波、合肥、东莞、金华6个城市先行落地。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T11:56:38+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "广西平陆运河通航百日货运量突破500万吨",
+      "description": "中新社南宁12月24日电 (杨陈 郑燕)中国西部陆海新通道骨干工程平陆运河24日迎来通航百日。截至23日21时许，运河通航以来累计货运量突破500万吨，达到500.33万吨，过闸船舶2200多艘次。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754016.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T11:40:53+08:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "努力塑造对外开放新格局",
+      "description": "日前召开的中央经济工作会议，将“推进百年变局下高水平对外开放”列为明年经济工作需要把握好的重大问题之一，明确提出“要高举开放合作旗帜，扩大高水平自主开放，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局”。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753997.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T11:13:30+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "法国2027年举债规模预计将达3400亿欧元",
+      "description": "中新网巴黎12月24日电(龚梦婷)据法国媒体报道，法国官方机构当地时间22日表示，在财政赤字高企和利率飙升的背景下，法国预计将于2027年在市场上举债3400亿欧元。这一金额打破了2026年创下的3100亿欧元年度发债纪录。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T10:56:01+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
+    {
+      "title": "波兰采购价值约20亿美元火控雷达",
+      "description": "中新社北京12月24日电 华沙消息：波兰军备局23日签署合同，采购46部多功能火控雷达，价值约83亿兹罗提(约合20亿美元)。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753897.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-24T10:55:33+08:00",
+      "category": "policy",
+      "continent": "europe"
+    },
     {
       "title": "美收紧芯片出口管制得不偿失",
       "description": "美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。该法案整合了此前提出的多项芯片出口管制提案，涵盖先进芯片出口审批、芯片流向核验、半导体制造设备出口管制等方面，被业界普遍认为是近年来美国针对人工智能(AI)芯片出口管制最全面的一次收紧。",
@@ -11,15 +238,6 @@
       "pubDate": "2026-12-24T09:49:12+08:00",
       "category": "tariff",
       "continent": "north-america"
-    },
-    {
-      "title": "员工入职先买“推广套餐”，“短剧投资”梦醒钱空",
-      "description": "员工入职先买“推广套餐”，与业绩挂钩的曝光量可以随意修改",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753932.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T09:39:18+08:00",
-      "category": "policy"
     },
     {
       "title": "12月24日人民币对美元中间价报6.7040 上调41个基点",
@@ -52,15 +270,6 @@
       "continent": "north-america"
     },
     {
-      "title": "补贴退潮后，词元生意怎么做",
-      "description": "今年上半年，几家电信运营商推出Token(词元)套餐；“双11”期间Token上线购物平台，并在直播间以超低价格热销。人们乐见AI消费潮起，但疑问也随之而来：卖Token是门好生意吗？补贴退潮后，消费者还会持续买单吗？",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753883.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T08:27:39+08:00",
-      "category": "policy"
-    },
-    {
       "title": "美国第三季度经济增速终值保持在4.3%",
       "description": "中新社华盛顿12月23日电 (记者 沙晗汀)美国商务部当地时间23日公布的最终修正数据显示，今年第三季度美国实际国内生产总值(GDP)环比按年率计算增长4.3%，与此前公布的修正数据持平。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753872.shtml",
@@ -69,15 +278,6 @@
       "pubDate": "2026-12-24T08:17:51+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
-      "description": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T06:46:35+08:00",
-      "category": "policy"
     },
     {
       "title": "新能源汽车出海，这些城市是“隐性搭子”",
@@ -90,48 +290,30 @@
       "continent": "asia"
     },
     {
-      "title": "“AI+消费”多点开花，打开市场增长新空间",
-      "description": "智能好物激发商品消费热情，技术赋能推动服务迭代升级",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T06:25:28+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "最新调查显示：柬埔寨全国人口约1780万",
-      "description": "中新社金边12月23日电 (张堰林 杨强)柬埔寨当地时间23日发布的《2025—2026年柬埔寨社会经济调查报告》显示，该国人口目前约为1780万。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T01:04:26+08:00",
-      "category": "policy"
-    },
-    {
       "title": "Cuba on guard amid reports of US planning potential military operation",
+      "description": "Cuba on guard amid reports of US planning potential military operation",
       "link": "https://newsus.cgtn.com/news/2026-12-24/Cuba-on-guard-amid-reports-of-US-planning-potential-military-operation-1T7YbOQFBks/p.html",
-      "pubDate": "2026-12-24T01:04:19+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-24T01:04:19+00:00",
       "category": "supply"
     },
     {
       "title": "Energy security a key topic at G20",
+      "description": "Energy security a key topic at G20",
       "link": "https://newsus.cgtn.com/news/2026-12-24/Energy-security-a-key-topic-at-G20-1T7YgEhuDv2/p.html",
-      "pubDate": "2026-12-24T01:02:04+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-24T01:02:04+00:00",
       "category": "policy"
     },
     {
       "title": "Peru opens ports to Bolivia to ship to China",
+      "description": "Peru opens ports to Bolivia to ship to China",
       "link": "https://newsus.cgtn.com/news/2026-12-24/Peru-opens-ports-to-Bolivia-to-ship-to-China-1T7YfrNcZck/p.html",
-      "pubDate": "2026-12-24T01:01:56+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-24T01:01:56+00:00",
       "category": "supply",
       "continent": "south-america"
     },
@@ -146,66 +328,12 @@
       "continent": "europe"
     },
     {
-      "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
-      "description": "央视网消息：记者从商务部了解到，1—11月，我国电子商务稳定创新发展，线上线下消费融合互促，推动各产业数智化转型升级，助力经济动能向新、结构向优。其中，旅游网上零售额增长24%。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T23:20:57+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "赏花、选橘、喝茶 双节临近花市“热”气腾腾",
-      "description": "元旦假期临近，节日消费品持续走俏。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753831.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T23:14:37+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
-      "description": "消费不只是“一买一卖”，提振消费不能简单看供给和需求两侧，要有全链条思维",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T23:04:26+08:00",
-      "category": "policy"
-    },
-    {
       "title": "Cubans struggle to keep Christmas traditions amid economic crises",
       "link": "https://newsus.cgtn.com/news/2026-12-24/Cubans-struggle-to-keep-Christmas-traditions-amid-economic-crises-1T7Qe2rf42Y/p.html",
       "pubDate": "2026-12-23T22:56:25+00:00",
       "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "category": "policy"
-    },
-    {
-      "title": "“义乌”不扫，何以扫天下？",
-      "description": "最近，有一个市场热闹得停不下来。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:50:07+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "沪皖智力联动助力科创和产业创新深度融合",
-      "description": "中新网合肥12月23日电 (刘鸿鹤)来自上海市及安徽省内的党外专家一行30余人，22日走进合肥科创企业生产车间和研发一线，开展“美好安徽智汇行”调研活动。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:18:47+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "崖州湾国家实验室广州粮油作物创新平台揭牌",
-      "description": "中新网广州12月23日电 (记者 许青青)崖州湾国家实验室、岭南现代农业科学与技术广东省实验室(以下简称“岭南实验室”)、华南农业大学三方23日在华南农业大学签署“崖州湾国家实验室广州粮油作物创新平台”共建协议，并共同为平台揭牌。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753780.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:17:37+08:00",
       "category": "policy"
     },
     {
@@ -229,42 +357,6 @@
       "continent": "asia"
     },
     {
-      "title": "深圳盐田港年吞吐量首破1700万标箱",
-      "description": "中新网广州12月23日电(记者 蔡敏婕)盐田国际集装箱码头23日发布消息称，深圳盐田港区今年集装箱吞吐量突破1700万标箱，成为深圳首个达到该箱量的单体码头。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753763.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:12:49+08:00",
-      "category": "supply"
-    },
-    {
-      "title": "重庆市首批数据产业园集中授牌",
-      "description": "中新网重庆12月23日电 (记者 钟旖)23日在重庆举行的2026年“数据要素×”大赛重庆分赛颁奖仪式暨重庆市数据产业生态大会上，重庆市首批数据产业园集中授牌，涉及两江新区、渝中区、南岸区、北碚区、巴南区、永川区、西部科学城重庆高新区等7个区县。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753762.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:07:32+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "青海：“十五五”时期加力实施新一轮找矿突破战略行动",
-      "description": "中新网西宁12月23日电(李隽)23日，记者从青海省自然资源厅获悉，“十五五”时期，该省将紧扣国家能源资源安全战略，立足青海矿产资源禀赋优势，加力实施新一轮找矿突破战略行动。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753712.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:04:24+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕",
-      "description": "中新网哈尔滨12月23日电(记者 王妮娜)12月23日，2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕。来自中央企业、国有金融机构、全国性行业协会、黑龙江省有关部门及市(地)有关部门，以及龙粤两省领军科技企业、重点企业等单位的400多位嘉宾参会。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753711.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T22:02:30+08:00",
-      "category": "policy"
-    },
-    {
       "title": "国家发改委向民企推介46个投资项目 涉水利铁路等行业",
       "description": "中新社北京12月23日电 (记者 王恩博)记者23日自中国国家发改委获悉，国家发改委民营经济发展局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目，预计总投资1931亿元人民币，计划引入民间资本268亿元人民币。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
@@ -273,15 +365,6 @@
       "pubDate": "2026-12-23T22:00:42+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成",
-      "description": "中新网阿斯塔纳12月23日电 (记者 单璐)据哈通社23日消息，哈萨克斯坦今年原计划猎捕约57万只赛加羚羊，受肉类加工企业产能不足影响，实际猎捕约17.4万只，仅为计划数量的三成。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753805.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-23T21:59:18+08:00",
-      "category": "policy"
     },
     {
       "title": "日本新“安保三文件”，为扩军备战猛踩油门",
@@ -334,6 +417,16 @@
       "continent": "asia"
     },
     {
+      "title": "How China puts governance performance to the test",
+      "description": "From solving everyday livelihood challenges in Shanghai, Guangzhou and Chongqing to turning online public feedback into national policy, China's approach to governance performance centers on people's needs. Beyond its borders, China extends that ethos through clean energy projects delivering affordable power and shared growth worldwide.",
+      "link": "https://news.cgtn.com/news/2026-12-23/How-China-puts-governance-performance-to-the-test-1T79EY4Gfwk/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-23T15:00:36+00:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
       "title": "截至10月 我国已有1245款生成式人工智能服务完成备案",
       "description": "今天，中国互联网络信息中心发布第58次《中国互联网络发展状况统计报告》。今年以来，我国人工智能产业延续高速增长态势，重点行业的人工智能整体渗透率突破80%。截至2026年10月，我国累计有1245款生成式人工智能服务完成备案，955款生成式人工智能应用或功能完成登记。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753492.shtml",
@@ -374,12 +467,22 @@
       "continent": "asia"
     },
     {
-      "title": "US orders thousands of Somali refugees to leave or face deportation",
-      "link": "https://newsaf.cgtn.com/news/2026-12-23/US-orders-thousands-of-Somali-refugees-to-leave-or-face-deportation-1T6LdHiy304/p.html",
-      "pubDate": "2026-12-23T13:16:57+00:00",
-      "description": "CGTN Africa · International market and trade coverage.",
+      "title": "Sahel leaders to consider third-year roadmap at Ouagadougou summit",
+      "description": "Leaders of Burkina Faso, Mali and Niger are set to meet on Wednesday to review the Alliance of Sahel States' progress and consider new measures on regional security, economic cooperation and integration.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-23/Sahel-leaders-to-consider-third-year-roadmap-at-Ouagadougou-summit-1T6NmXjOiuQ/p.html",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-23T13:34:51+00:00",
+      "category": "policy",
+      "continent": "africa"
+    },
+    {
+      "title": "US orders thousands of Somali refugees to leave or face deportation",
+      "description": "More than 4,400 Somali refugees without permanent residency have been told to leave the United States by February 15, as the Trump administration faces a legal challenge over its latest immigration measures.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-23/US-orders-thousands-of-Somali-refugees-to-leave-or-face-deportation-1T6LdHiy304/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-23T13:16:57+00:00",
       "category": "supply",
       "continent": "africa"
     },
@@ -484,6 +587,16 @@
       "continent": "europe"
     },
     {
+      "title": "'Unnecessary and ill-advised': US allies push back on chip controls",
+      "description": "The European Union and the Netherlands have voiced strong opposition to a new US export control legislation, which they say could undermine their regulatory autonomy and disrupt global semiconductor supply chains.",
+      "link": "https://news.cgtn.com/news/2026-12-23/-Unnecessary-and-ill-advised-US-allies-push-back-on-chip-controls-1T6rj6lbiTK/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-23T04:18:08+00:00",
+      "category": "tariff",
+      "continent": "europe"
+    },
+    {
       "title": "Japan's defense budget to hit record high for 15th year, reports say",
       "description": "Japan's defense budget for fiscal 2027 is expected to exceed 10 trillion yen (about $63 billion) for the first time, marking a record high for the 15th consecutive year, according to a draft budget outline released by the Defense Ministry, the Mainichi Shimbun reported Tuesday.",
       "link": "https://news.cgtn.com/news/2026-12-23/Japan-s-defense-budget-to-hit-record-high-for-15th-year-reports-say-1T6hMSOgVnG/p.html",
@@ -492,15 +605,6 @@
       "pubDate": "2026-12-23T01:48:08+00:00",
       "category": "supply",
       "continent": "asia"
-    },
-    {
-      "title": "Former Serbian PM Vucevic remanded in custody for up to 30 days",
-      "description": "The Higher Court in Novi Sad has ordered former Serbian Prime Minister Milos Vucevic to be held in custody for up to 30 days, Serbia's national news agency Tanjug reported on Tuesday.",
-      "link": "https://news.cgtn.com/news/2026-12-23/Former-Serbian-PM-Vucevic-remanded-in-custody-for-up-to-30-days-1T6lZt62q9W/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-23T01:42:09+00:00",
-      "category": "supply"
     },
     {
       "title": "英教授：“封杀”中国汽车只能拖慢美国产业升级",
@@ -583,15 +687,6 @@
       "continent": "asia"
     },
     {
-      "title": "Coworking spaces offer relief amid Cuba’s energy crisis",
-      "description": "Coworking spaces offer relief amid Cuba’s energy crisis",
-      "link": "https://newsus.cgtn.com/news/2026-12-23/Coworking-spaces-offer-relief-amid-Cuba-s-energy-crisis-1T4iULwaC6A/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-22T16:36:28+00:00",
-      "category": "policy"
-    },
-    {
       "title": "莫迪：印度经济保持近8%的增速",
       "description": "中新网12月22日电 据印度总理办公室21日发布的声明，印度总理莫迪当天在议会冬季会议开幕前对媒体发表讲话时表示，在全球面临诸多不确定性的背景下，印度经济仍保持近8%的增速。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752926.shtml",
@@ -623,12 +718,12 @@
     },
     {
       "title": "China-Algeria partnership boosts industrial growth",
-      "description": "A key initiative is the Integrated Phosphate Project, which includes a mining complex at Bled El Hadba designed to extract 5.5 million tonnes of raw phosphate annually. The project also aims to boost domestic fertilizer production, reduce reliance on imports and expand exports.",
       "link": "https://newsaf.cgtn.com/news/2026-12-22/China-Algeria-partnership-boosts-industrial-growth-1T5vQervVja/p.html",
+      "pubDate": "2026-12-22T14:10:06+00:00",
+      "description": "CGTN Africa · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "pubDate": "2026-12-22T14:10:06+00:00",
-      "category": "supply",
+      "category": "policy",
       "continent": "africa"
     },
     {
@@ -740,24 +835,6 @@
       "pubDate": "2026-12-22T07:11:39+00:00",
       "category": "policy",
       "continent": "europe"
-    },
-    {
-      "title": "US Congress passes chip export control legislation",
-      "description": "The US Congress has passed legislation tightening export controls on advanced chips, chipmaking equipment and the tracking of chip shipments, seeking to align export controls between the US and its allies.",
-      "link": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-22T07:06:30+00:00",
-      "category": "tariff"
-    },
-    {
-      "title": "SpaceX catches Starship booster in 16th flight test",
-      "description": "SpaceX successfully caught the Super Heavy booster with the launch tower's mechanical arms on Monday during the 16th flight test of its giant Starship rocket, marking a key milestone in the company's renewed effort to recover both stages during a single flight.",
-      "link": "https://news.cgtn.com/news/2026-12-22/SpaceX-catches-Starship-booster-in-16th-flight-test-1T4UbD5UlXO/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-22T04:55:38+00:00",
-      "category": "policy"
     },
     {
       "title": "Japan's polls show public opposition to paying for military buildup",
@@ -948,6 +1025,15 @@
       "pubDate": "2026-12-21T13:27:52+00:00",
       "category": "supply",
       "continent": "africa"
+    },
+    {
+      "title": "Eurostar reports data breach, says key customer details safe",
+      "description": "Eurostar reports data breach, says key customer details safe",
+      "link": "https://news.cgtn.com/news/2026-12-21/Eurostar-reports-data-breach-says-key-customer-details-safe-1T3McBebqko/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-21T12:33:25+00:00",
+      "category": "supply"
     },
     {
       "title": "China urges US to stop politicizing trade after Senate AI chip bill",
@@ -1389,46 +1475,6 @@
       "continent": "asia"
     },
     {
-      "title": "日本将建大型军事基地 扩军野心嵌入地方经济产业链条",
-      "description": "近日，据《华盛顿邮报》报道，日本防卫省正计划将广岛县吴市一处占地约140公顷的钢铁厂旧址，打造成一座大型综合性军事基地。日本防卫省官员透露，这一基地的建设规模在防卫省历史上“前所未有”。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751700.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T18:48:23+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "机构预计2027年中国智能体市场规模将达337.4亿元",
-      "description": "中新网北京12月19日电 (记者 刘亮)赛迪顾问日前在北京举办“2027年IT趋势”发布会。会上披露的报告数据显示，2027年中国智能体市场规模预计将达到337.4亿元，同比增长85.3%，到2030年有望突破1200亿元，年均复合增速达71.5%。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751652.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T17:47:41+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "11月中国用电量增速回升",
-      "description": "中新社北京12月19日电 (记者 王梦瑶)中国国家能源局19日发布的数据显示，11月份，中国全社会用电量达到8720亿千瓦时，同比增长4.3%，较9月和10月明显回升，分别提高3.1个和2.8个百分点，为下半年来最高增速。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751643.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T17:41:40+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "海南放大政策叠加效应 畅通外籍旅客出入境通道",
-      "description": "中新网海口12月19日电 (记者 王子谦)中国国家移民管理局近日推出6项出入境政策措施，服务高标准建设海南自贸港。海南省交通运输厅副厅长黄澎19日在落实此项政策的新闻发布会上表示，海南将充分发挥开放航权、免签等政策叠加优势，优化境外客运交通资源供给，抓实配套交通服务保障，推动出入境政策红利落地见效。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751621.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T16:54:39+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
       "description": "中新网12月19日电 据商务部网站消息，商务部发布2026年第69号公告，公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
@@ -1437,16 +1483,6 @@
       "pubDate": "2026-12-19T15:33:34+08:00",
       "category": "tariff",
       "continent": "north-america"
-    },
-    {
-      "title": "（经济观察）中国“消费第一城”挖掘需求增量",
-      "description": "中新社重庆12月19日电 (陶思阅)在重庆，清晨，街边面馆热气升腾；午后，游人在茶饮店里歇脚闲谈；夜晚，无人机表演点亮夜空，洪崖洞与解放碑人头攒动……",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751549.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T13:35:23+08:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "Could Germany’s economy be about to turn a corner?",
@@ -1469,16 +1505,6 @@
       "continent": "south-america"
     },
     {
-      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-      "description": "中新网北京12月19日电 中国国家市场监督管理总局缺陷产品召回技术中心19日公布，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》和《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751500.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T11:02:03+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "“单靠文字不足以认识一个国家！”摩洛哥网红博主苏子安在北京看见多元鲜活的中国",
       "description": "国际在线报道(记者 石丽敏)：“这是我在北京学到的最重要的一课：单靠文字不足以认识一个国家，你必须亲自去体验它。”12月18日，摩洛哥网红博主苏子安在结束为期四天的北京之行时，用这句话总结了自己的参访感受。12月15日至18日，他随“全球南方Z世代看北京”网络国际传播活动走访了北京的历史文化地标、科创企业、国潮街区等，并用镜头记录下所见所感。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751507.shtml",
@@ -1497,16 +1523,6 @@
       "pubDate": "2026-12-19T10:47:32+00:00",
       "category": "tariff",
       "continent": "north-america"
-    },
-    {
-      "title": "11月份国家铁路日均装车数突破20万 创历史新高",
-      "description": "中新网12月19日电 据“中国铁路”微信公众号消息，今年1至11月份，国家铁路累计发送货物37.8亿吨，日均装车19万车，同比分别增长1.3%、1.8%；其中11月份单月日均装车数首次突破20万车，创历史新高，“中国铁路物流”的品牌影响力、市场竞争力和客户满意度持续提升，为降低全社会物流成本、保障国民经济平稳运行提供了可靠运输支撑。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751501.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-19T10:43:32+08:00",
-      "category": "supply",
-      "continent": "asia"
     },
     {
       "title": "Why are these sectors thriving amid the anti-corruption campaign",
@@ -1550,13 +1566,12 @@
     },
     {
       "title": "Former US Mayor on importance of US-China people-to-people relations",
-      "description": "Former US Mayor on importance of US-China people-to-people relations",
       "link": "https://newsus.cgtn.com/news/2026-12-19/Former-US-Mayor-on-importance-of-US-China-people-to-people-relations--1SZzjXQnEgo/p.html",
+      "pubDate": "2026-12-18T23:57:14+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
-      "pubDate": "2026-12-18T23:57:14+00:00",
-      "category": "supply",
-      "continent": "asia"
+      "category": "supply"
     },
     {
       "title": "美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
@@ -1577,16 +1592,6 @@
       "pubDate": "2026-12-18T20:10:45+08:00",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "Observers back China's G20 proposals for open trade and growth for all",
-      "description": "International observers noted that the proposals put forward by China at the 21st G20 summit offer important guidance for addressing common challenges, strengthening multilateralism and advancing more inclusive global growth.",
-      "link": "https://news.cgtn.com/news/2026-12-18/Observers-back-China-s-G20-proposals-for-open-trade-and-growth-for-all-1SYFl0Sp8qY/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-18T15:38:57+00:00",
-      "category": "supply",
-      "continent": "asia"
     },
     {
       "title": "20-day homes and cheap EVs: China's opportunity for Australia",
@@ -3846,16 +3851,6 @@
       "continent": "africa"
     },
     {
-      "title": "德国两处圣诞市场因安全原因临时关闭",
-      "description": "中新网12月1日电 据路透社报道，德国西南部两处圣诞市场11月30日先后因安全原因临时关闭。其中，特里尔市一处圣诞市场因安全威胁暂时关闭，比尔镇一处圣诞市场因附近发现可疑物品而疏散人员并关闭。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740605.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-01T14:59:04+08:00",
-      "category": "policy",
-      "continent": "europe"
-    },
-    {
       "title": "Commerce ministry 'firmly opposes' US business advisory on China",
       "description": "China's Ministry of Commerce on Tuesday expressed firm opposition to a so-called business advisory issued by the US government, saying it smears China's laws, regulations and business environment, and constitutes malicious interference in the country's internal affairs.",
       "link": "https://news.cgtn.com/news/2026-12-01/Chinese-commerce-ministry-firmly-opposes-US-business-advisory-on-China-1SwKUmKhQHK/p.html",
@@ -3864,16 +3859,6 @@
       "pubDate": "2026-12-01T14:57:00+00:00",
       "category": "policy",
       "continent": "africa"
-    },
-    {
-      "title": "中欧绿碳科学发展与科学普及研讨会在德国慕尼黑开幕",
-      "description": "中新社柏林11月30日电 当地时间11月30日，中欧绿碳科学发展与科学普及研讨会在德国慕尼黑开幕。来自中国与德国、英国、法国、西班牙等9个欧洲国家的近百名受邀报告人和代表，在为期两天的时间内将围绕“绿色生物制造”与“绿色化学催化”方向开展学术研讨与科普对话。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740354.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-01T06:54:00+08:00",
-      "category": "policy",
-      "continent": "europe"
     },
     {
       "title": "Nagasaki museum's wording change on Nanjing Massacre sparks backlash",
@@ -3953,16 +3938,6 @@
       "author": "CGTN",
       "sourceCountry": "CGTN",
       "category": "policy"
-    },
-    {
-      "title": "中俄经贸往来升温 专家建议延伸产业链合作",
-      "description": "中新网广州11月29日电 (记者 程景伟)俄罗斯会展企业ITE集团首席执行官德米特里近日在广州表示，在他看来，真正值得中国企业关注的已不是俄罗斯“有没有市场”，而是在汽车、智能手机、工程机械、工业设备等主力品类中，中国供给已从俄罗斯的进口“备选”变为“默认选项”。",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-29T21:52:13+08:00",
-      "category": "policy",
-      "continent": "europe"
     },
     {
       "title": "Saudi-led coalition strikes Yemen as Houthis threaten Red Sea ports",
@@ -4223,16 +4198,6 @@
       "sourceCountry": "CGTN",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "特朗普之子遭调查，民主党议员称其有“神奇预知能力”，特朗普：我为我的孩子们感到难过",
-      "description": "路透社24日报道称，美国众议院民主党人杰米·拉斯金正在调查美国总统特朗普之子小唐纳德·特朗普的商业行为。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737824.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-11-25T21:44:15+08:00",
-      "category": "policy",
-      "continent": "north-america"
     },
     {
       "title": "Kenya sets foundation for commercialization of oil sector",
@@ -4752,16 +4717,6 @@
       "title": "Ghana unveils $10 billion 'New Economy' plan in 2027 budget",
       "link": "https://newsaf.cgtn.com/news/2026-11-13/Ghana-unveils-10-billion-New-Economy-plan-in-2027-budget-1S2MOEosAq4/p.html",
       "pubDate": "2026-11-13T14:13:28+00:00",
-      "description": "CGTN Africa · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "policy",
-      "continent": "africa"
-    },
-    {
-      "title": "Tanzania to expand renewable energy to boost power generation capacity",
-      "link": "https://newsaf.cgtn.com/news/2026-11-13/Tanzania-to-expand-renewable-energy-to-boost-power-generation-capacity-1S2AgbWCxqw/p.html",
-      "pubDate": "2026-11-13T12:15:16+00:00",
       "description": "CGTN Africa · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
