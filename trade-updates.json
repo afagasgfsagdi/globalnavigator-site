@@ -1,7 +1,16 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-26T15:17:59.975705+00:00",
+  "updatedAt": "2026-12-26T23:03:15.150224+00:00",
   "items": [
+    {
+      "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+      "description": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动SUV，提前订好沿途营地，把充电站和维修点逐一标进路书。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T06:09:59+08:00",
+      "category": "policy"
+    },
     {
       "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
       "description": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
@@ -95,6 +104,15 @@
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-26T20:02:37+08:00",
       "category": "policy"
+    },
+    {
+      "title": "US almond farmers under strain, look for tariff relief",
+      "link": "https://newsus.cgtn.com/news/2026-12-27/US-almond-farmers-under-strain-look-for-tariff-relief-1TcyVrPY400/p.html",
+      "pubDate": "2026-12-26T19:48:39+00:00",
+      "description": "CGTN Americas · International market and trade coverage.",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "category": "tariff"
     },
     {
       "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
@@ -4751,15 +4769,6 @@
       "pubDate": "2026-11-14T22:35:00+08:00",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "US Senate advances major bill aimed at boosting energy infrastructure",
-      "link": "https://newsus.cgtn.com/news/2026-11-15/US-Senate-advances-major-bill-aimed-at-boosting-energy-infrastructure-1S52IhrAUI8/p.html",
-      "pubDate": "2026-11-14T21:56:24+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "category": "policy"
     },
     {
       "title": "WWF气候负责人：气候行动走向落实 中国发挥关键桥梁作用",
