@@ -1,7 +1,99 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-26T23:03:15.150224+00:00",
+  "updatedAt": "2026-12-27T02:35:09.078657+00:00",
   "items": [
+    {
+      "title": "今年以来全国省际贸易持续向好",
+      "description": "央视网消息(新闻联播)：国家税务总局发布的最新发票数据显示，今年以来，全国省际贸易持续向好，国内区域间商品要素流动更加顺畅，全国统一大市场建设稳步推进。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755479.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T10:28:29+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+      "description": "中新网12月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据：",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T09:52:59+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+      "description": "中新网12月27日电 据国家统计局网站消息，1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%(按可比口径计算)。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T09:33:34+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "武宜高铁开通一周年 宜昌北站客流超200万",
+      "description": "中新网武汉12月27电(苏文睿 余哲)2025年12月26日，武宜高铁开通运营，宜昌北站同步投用。一年来，这条高铁不仅改变宜昌出行版图，也为沿线城市承接产业、汇聚人才、拓展文旅市场打开新空间。对宜昌车务段而言，武宜高铁既是运输线，更是服务地方发展的责任线。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T09:15:19+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
+      "description": "中新网广州12月27日电 (记者 郭军)第二届全球变革与中国企业高质量出海论坛26日在暨南大学举行。论坛聚焦华商经济发展与中国企业高质量出海，围绕全球变革下的产业结构演进、产业政策、企业竞争力、品牌全球化和国际化路径等议题展开研讨。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T09:08:12+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "南防铁路钦防段增建二线全线开通",
+      "description": "中新网南宁12月27日电(黄有贤 罗婕 陈宙)12月26日5时32分，一列货运列车平稳驶过防城港北站普速场新铺设的股道。以此为标志，防城港北站改造工程圆满完成，南宁至防城港铁路钦州至防城港段增建二线(以下简称“钦防增建二线”)全线贯通，西部陆海新通道运输能力进一步提升。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T09:06:28+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "打造产业新生态 南昌智能穿戴研发制造服务平台发布",
+      "description": "中新网南昌12月27日电 (卢梦梦)2026中国(南昌)智能穿戴产业协同与高端智造专场对接活动26日在江西南昌举行，南昌智能穿戴研发制造服务平台在活动上发布。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755442.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T08:57:53+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "街头“一元购”背后牵出大病筹款灰色链条 谁在利用公众的同情心牟利？",
+      "description": "最近，在广东、福建等地的菜市场门口和学校周边，有人穿着红色马甲，摆出塑料凳和收纳箱，招牌上写着“一元购”“免费领”。不少人把手机递过去，对方滑开微信，很快利用群发助手给通讯录好友群发了一条大病筹款链接。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755449.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T08:55:31+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "武荆宜高速通过交工验收",
+      "description": "中新网武汉12月27日电 (王欣宇 李晓倩 周鑫)由湖北交投集团投资建设、中交一公局集团承建的武荆宜高速26日通过交工验收。待通车后，湖北荆门市沙洋县城区10分钟即可上高速，至武汉车程缩短至1小时50分钟，钟祥市、沙洋县等地往来武汉新增一条快速通道。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755436.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T08:52:27+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "从“搬得动”到“运得精” 我国快递年业务量首次突破2000亿件",
+      "description": "今年，我国快递年业务量首次突破2000亿件，这第2000亿件快件是一台从浙江杭州发往内蒙古乌兰察布的算力服务器。近日，记者前往杭州和乌兰察布，实地探访一件快递如何跨越近1700公里，一次签收如何连接起东部制造与西部算力。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755441.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-27T08:48:29+08:00",
+      "category": "policy"
+    },
     {
       "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
       "description": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动SUV，提前订好沿途营地，把充电站和维修点逐一标进路书。",
@@ -211,33 +303,6 @@
       "continent": "asia"
     },
     {
-      "title": "把政策语言译成企业语言 ——甬商总会“2027大展望”助企看清大势、赢得主动",
-      "description": "12月25日，由甬商总会与宁波市工商联联合主办、宁波银行协办的“预见未来探见机会2027大展望——宏观经济与大类资产策略会”，在宁波国际会议中心隆重举行。甬商总会会长班子、监事长、理事及会员代表，以及特邀新企联会员等200余位商界精英齐聚一堂，共同洞悉2027年宏观大势，探寻发展先机。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755261.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T16:45:30+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "财政金融协同 政策落地助力中小民企扩产增资",
-      "description": "中小民营企业订单旺、想扩产，却常常卡在缺抵押物、大额融资难这道关口。今年，民间投资专项担保计划落地，财政金融协力为有潜力的中小微企业疏通投资融资堵点。政策效果如何？总台记者在浙江宁波进行了调研。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755260.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T16:23:49+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
-      "description": "就业，一头连着千家万户的基本民生，一头连着宏观经济的健康运行，是微观与宏观联系的“接口”。2026年前三季度，全国城镇调查失业率平均值为5.2%，城镇新增就业1052万人，已完成全年目标的87.7%。就业与经济增长同向而行。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755257.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T16:20:29+08:00",
-      "category": "policy"
-    },
-    {
       "title": "浙江民企打“创新牌”圈粉海外",
       "description": "中新社杭州12月26日电 (王逸飞 鲍梦妮)“我们生产长期植入人体的产品，能明显感受到海外消费者对中国产品更加信赖。”浙江诺尔康神经电子科技股份有限公司(下称诺尔康)总经理李楚近日接受中新社采访时说。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755250.shtml",
@@ -246,24 +311,6 @@
       "pubDate": "2026-12-26T16:17:40+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "把节庆人气转化为消费增量 上海各区打出文商旅体展融合“组合拳”",
-      "description": "中新网上海12月26日电 (高志苗)EVAPARTY首届娃展·上海站26日在普陀大洋晶典·天安千树启动。区别于传统娃展以售卖为主的单一模式，本次展会立足原创可动人偶艺术作品，融合IP联动、收藏文化、线下互动体验，打造一场兼具观赏性、收藏价值与社交属性的复合型潮流盛会。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755240.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T16:15:24+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "新华述评｜坚持统筹近中远 一体贯通谋发展",
-      "description": "新华社北京12月25日电#8195;题：坚持统筹近中远 一体贯通谋发展——学习领会中央经济工作会议精神述评之六",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755252.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T16:07:56+08:00",
-      "category": "policy"
     },
     {
       "title": "广西横钦高速通车 打造零碳货运廊道",
@@ -903,6 +950,15 @@
       "continent": "south-america"
     },
     {
+      "title": "关于公示2027年食糖进口关税配额拟分配企业名单的通知",
+      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
+      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_f2a7e283c1144a25987f034c3056c36b.html",
+      "author": "商务部",
+      "sourceCountry": "China",
+      "pubDate": "2026-12-24T00:00:00+08:00",
+      "category": "tariff"
+    },
+    {
       "title": "一“码”一“单”见证金融高水平开放步伐加快",
       "description": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
@@ -1522,26 +1578,6 @@
       "continent": "asia"
     },
     {
-      "title": "圣诞订单旺 今年前11个月河源巧克力出口逾5亿元",
-      "description": "中新网河源12月21日电 (张璐 邓俏俏)圣诞节、元旦临近，节日消费市场升温，河源巧克力迎来出口高峰。近日，河源一家包装制品有限公司(简称“公司”)的包装车间里，一盒盒巧克力成品码放整齐，质检人员逐箱核对标签标识和批次信息。车间外的装货区，工人们正将一批巧克力打包装车，经广州海关所属河源海关(简称“河源海关”)检验合格后发往马来西亚。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752468.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-21T19:40:15+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "韩国12月前20天出口额创历史同期新高",
-      "description": "中新网首尔12月21日电 (金旭 陈艺玲)韩国关税厅当地时间21日发布相关数据显示，12月1日至20日，韩国出口额达789亿美元(约合人民币5291亿元)，同比增长83.5%，刷新历年同期最高纪录。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-21T17:51:17+08:00",
-      "category": "tariff",
-      "continent": "asia"
-    },
-    {
       "title": "Chinese vice premier meets Kansai economic delegation from Japan",
       "description": "Chinese Vice Premier He Lifeng met with members of the business community in Japan's Kansai region on Monday in Beijing.",
       "link": "https://news.cgtn.com/news/2026-12-21/Chinese-vice-premier-meets-Kansai-economic-delegation-from-Japan-1T3TlIekfpS/p.html",
@@ -1956,6 +1992,24 @@
       "pubDate": "2026-12-18T00:03:34+08:00",
       "category": "policy",
       "continent": "europe"
+    },
+    {
+      "title": "商务部关于下达2027年农产品出口配额第一次分配数量的通知",
+      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
+      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_27014adfe45a4f52b860fd6449185c64.html",
+      "author": "商务部",
+      "sourceCountry": "China",
+      "pubDate": "2026-12-18T00:00:00+08:00",
+      "category": "tariff"
+    },
+    {
+      "title": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
+      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_6c1001d7ffc14ddb85324f1653874baf.html",
+      "author": "商务部",
+      "sourceCountry": "China",
+      "pubDate": "2026-12-18T00:00:00+08:00",
+      "category": "tariff"
     },
     {
       "title": "跨越中欧二十余年携手 专家：把国际科研合作优势转化为海南自贸港创新动能",
@@ -2531,6 +2585,15 @@
       "pubDate": "2026-12-14T03:29:04+00:00",
       "category": "supply",
       "continent": "north-america"
+    },
+    {
+      "title": "关于发布获得2027年蔺草及蔺草制品出口配额招标投标资格企业名单和第一次招标系数的通知",
+      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
+      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_280adaaba7ed46728246d07d765dcf1f.html",
+      "author": "商务部",
+      "sourceCountry": "China",
+      "pubDate": "2026-12-14T00:00:00+08:00",
+      "category": "tariff"
     },
     {
       "title": "（经济观察）美企加码投资中国 深耕意愿增强",
@@ -3877,6 +3940,15 @@
       "category": "policy"
     },
     {
+      "title": "公布2027年成品油（燃料油）非国营贸易进口允许量申领条件、分配原则及相关程序",
+      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
+      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_17dc25f391394a03acbcc8ddf7a5a092.html",
+      "author": "商务部",
+      "sourceCountry": "China",
+      "pubDate": "2026-12-04T00:00:00+08:00",
+      "category": "policy"
+    },
+    {
       "title": "“暖”出圈！又一国产“神器”海外爆单",
       "description": "随着冬季来临，西班牙部分地区近期出现降温和霜冻天气，马德里周边山区也出现降雪。在刚刚结束的“黑色星期五”促销季，中国制造的保暖和取暖用品受到西班牙消费者的青睐。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742047.shtml",
@@ -4087,6 +4159,15 @@
       "continent": "north-america"
     },
     {
+      "title": "2027年甘草及甘草制品出口配额招标公告",
+      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
+      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_a69dd9d2545b4ec18f8b41cb4342ac40.html",
+      "author": "商务部",
+      "sourceCountry": "China",
+      "pubDate": "2026-12-01T00:00:00+08:00",
+      "category": "tariff"
+    },
+    {
       "title": "24小时发90条动态，马斯克集中发文批美国国际开发署：“洗钱”、搞政权更迭",
       "description": "中新网11月30日电 综合外媒报道，美国企业家马斯克当地时间11月28日至29日再次将矛头指向美国国际开发署(USAID)，连续在社交媒体X上转发、评论十余条涉及该机构的帖文。",
       "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740106.shtml",
@@ -4144,6 +4225,15 @@
       "author": "CGTN",
       "sourceCountry": "CGTN",
       "category": "policy"
+    },
+    {
+      "title": "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告",
+      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
+      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_5c10405420bb4e55baf363b381b10a4a.html",
+      "author": "商务部",
+      "sourceCountry": "China",
+      "pubDate": "2026-11-30T00:00:00+08:00",
+      "category": "tariff"
     },
     {
       "title": "Saudi-led coalition strikes Yemen as Houthis threaten Red Sea ports",
@@ -4692,15 +4782,6 @@
       "continent": "africa"
     },
     {
-      "title": "关于2027年度符合申领汽车、摩托车、非公路用两轮摩托车和全地形车出口许可证条件企业名单的公示",
-      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
-      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_9823a241bff442cea855b026dafbe04d.html",
-      "author": "商务部",
-      "sourceCountry": "China",
-      "pubDate": "2026-11-17T00:00:00+08:00",
-      "category": "policy"
-    },
-    {
       "title": "Papua New Guinea PM arrives in Shenzhen for 33rd APEC Economic Leaders' Meeting",
       "description": "Papua New Guinea PM arrives in Shenzhen for 33rd APEC Economic Leaders' Meeting",
       "link": "https://news.cgtn.com/news/2026-11-16/Papua-New-Guinea-PM-arrives-in-Shenzhen-for-33rd-APEC-Economic-Leaders-Meeting-1S7Lbi0U73G/p.html",
@@ -5070,15 +5151,6 @@
       "category": "supply"
     },
     {
-      "title": "商务部公告2026年第53号 公布2027年货物出口配额总量",
-      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
-      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_058f730367af4fbfaf7f20ad43e9f75d.html",
-      "author": "商务部",
-      "sourceCountry": "China",
-      "pubDate": "2026-10-29T00:00:00+08:00",
-      "category": "tariff"
-    },
-    {
       "title": "BizDataDive: Panama Canal drought: What's the cost to global trade?",
       "description": "A drought-stricken Panama Canal is tightening the squeeze on global shipping. With fewer daily transit slots, ships face longer waits, higher costs and potential rerouting—disruptions that can ripple through global supply chains, from energy to consumer goods.",
       "link": "https://news.cgtn.com/news/2026-10-28/BizDataDive-Panama-Canal-drought-What-s-the-cost-to-global-trade--1RBPJaVQHVm/p.html",
@@ -5109,42 +5181,6 @@
       "continent": "south-america"
     },
     {
-      "title": "关于公示2026年羊毛、毛条进口关税配额再分配拟分配企业名单的通知",
-      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
-      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_f06f80f1c140431c9a3bd46548297d06.html",
-      "author": "商务部",
-      "sourceCountry": "China",
-      "pubDate": "2026-10-20T00:00:00+08:00",
-      "category": "tariff"
-    },
-    {
-      "title": "公布2027年化肥进口关税配额总量、分配原则及相关程序",
-      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
-      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_32520db599034245875c491fb490f171.html",
-      "author": "商务部",
-      "sourceCountry": "China",
-      "pubDate": "2026-10-14T00:00:00+08:00",
-      "category": "tariff"
-    },
-    {
-      "title": "商务部公告2026年第46号 2027年食糖、羊毛、毛条进口关税配额实施细则",
-      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
-      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_e18d94af8ded48f09384a4093dbac4d7.html",
-      "author": "商务部",
-      "sourceCountry": "China",
-      "pubDate": "2026-10-09T00:00:00+08:00",
-      "category": "tariff"
-    },
-    {
-      "title": "公布2027年原油非国营贸易进口允许量总量、申请条件和申请程序",
-      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
-      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_b1028276ff794a31af55eeb2aa49b6cc.html",
-      "author": "商务部",
-      "sourceCountry": "China",
-      "pubDate": "2026-10-08T00:00:00+08:00",
-      "category": "policy"
-    },
-    {
       "title": "海关总署 2026年10月进出口统计",
       "description": "进出口总值 7,193.83 亿美元（同比 +37.9%）；出口 4,123.30 亿美元（+35.2%），进口 3,070.53 亿美元（+41.6%）。统计月份：2026年10月。",
       "link": "https://data.mofcom.gov.cn/hwmy/imexmonth.shtml",
@@ -5162,15 +5198,6 @@
       "sourceCountry": "CGTN",
       "category": "policy",
       "continent": "south-america"
-    },
-    {
-      "title": "商务部办公厅关于做好2027年度汽车和摩托车出口许可申报工作的通知",
-      "description": "商务部外贸政策公告。请查看官方文件原文，核对适用范围与实施时间。",
-      "link": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_204e22be0cfb4f8d8e30ec7898ca14a7.html",
-      "author": "商务部",
-      "sourceCountry": "China",
-      "pubDate": "2026-09-30T00:00:00+08:00",
-      "category": "policy"
     },
     {
       "title": "Venezuelan fishermen hope US oil deal will fund oil pollution cleanup",
