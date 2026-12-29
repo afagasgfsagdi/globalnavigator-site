@@ -1,7 +1,269 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-29T10:03:06.682146+00:00",
+  "updatedAt": "2026-12-29T18:02:07.405284+00:00",
   "items": [
+    {
+      "title": "企业利润增长14.8%，电子行业利润翻番",
+      "description": "1至11月，规模以上工业企业利润同比增长14.8%；营业收入利润率为5.68%，同比提高0.41个百分点……国家统计局最新数据显示，前11月，我国工业生产平稳，新动能加快成长壮大。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-30T00:26:22+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
+      "description": "中新网郑州12月29日电 (陈贵洋)郑州航空港经济综合实验区(以下简称郑州航空港区)近日在全国首发“丝路通达”“丝路通途”两款物流金融产品，尝试将仓单、运单等真实数据转化为银行授信依据。业内认为，此举瞄准的是通道流量持续走高背后的老问题：不少郑州外贸企业长期“有单不敢接”。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T23:31:35+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "2026中国跨境电商行业蓝皮书在深首发",
+      "description": "中新网深圳12月29日电 (记者 索有为)由深圳市跨境电子商务协会(简称“深跨协”)主办的2027跨境电商行业数据报告大会29日在深圳举行，《2026年中国跨境电商行业蓝皮书》在会上正式首发，同时深跨协发布2027年度战略规划。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T23:30:12+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "宁夏电网统调装机突破1亿千瓦 新能源装机占比超65%",
+      "description": "中新网银川12月29日电 (记者 于晶)12月29日，随着中衡直流配套龙轩第一风电场第三批35.75万千瓦风电机组并入电网，宁夏电网统调装机达到10002万千瓦，历史性突破1亿千瓦。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756938.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T23:24:26+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "浙江力争2030年专利密集型产业增加值占GDP比重达25%",
+      "description": "中新网杭州12月29日电(蓝伊旎)12月29日，浙江省“十五五”市场监管现代化规划新闻发布会在杭州召开。浙江省市场监管局党委书记、局长谢小云在会上表示，浙江将做强质量、标准、品牌、知识产权等支撑，赋能全球先进制造业基地建设。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T23:18:48+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "未来五年海南自贸港“样板间”怎么建？儋州锚定五大方向",
+      "description": "中新网儋州12月29日电 (陈英清)儋州洋浦是海南自贸港建设的“样板间”。儋州市委宣传部29日举行奋力打造海南自贸港“样板间”新闻发布会介绍，未来五年，儋州将聚焦提升开放能级、建设国际枢纽海港、构建现代化产业体系、厚植绿色低碳发展优势、拓展区域协同发展格局五大重点方向攻坚发力， 以重点领域突破带动自贸港“样板间”全局整体跃升。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756930.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T23:17:10+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "活力更足支撑更实 浙江聚力打造营商环境“六景”",
+      "description": "中新网杭州12月29日电(蓝伊旎)12月29日，浙江省“十五五”市场监管现代化规划新闻发布会在杭州召开，会上介绍了浙江省市场监管“十四五”时期的工作成效和“十五五”时期的目标、路径。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756929.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T23:16:00+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "消费品以旧换新政策突出精准化精细化",
+      "description": "2027年，“国补”迎来新变化。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756917.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T22:44:42+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "一“卖”一“买”，读懂中国外贸的两个超级角色",
+      "description": "2026年，中国外贸交出一份亮眼的成绩单：前11个月，货物贸易进出口总值49.8万亿元，同比增长20.8%，规模已超过2025年全年；月度进出口连续9个月站上4万亿元。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756903.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T21:49:56+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "2026年广东游戏营收首破3000亿元",
+      "description": "中新社广州12月29日电 (记者 郭军)《2026广东游戏产业发展报告》(以下简称《报告》)29日在广州发布。《报告》显示，2026年，广东游戏营收规模首次突破3000亿元(人民币，下同)大关，达到3007.75亿元，同比增长6.05%，规模占全国的80.98%。其中，广东游戏出海营收达525.79亿元，同比增长13.25%。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756894.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T21:43:54+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "科创板做市指南修订 助力市场高质量发展",
+      "description": "中新社上海12月29日电 上海证券交易所29日发布消息称，上交所结合科创板市场运行实际和市场主体诉求，近日修订完善了《上海证券交易所证券交易业务指南第8号——科创板股票做市》，进一步优化做市商管理，引导做市商更加规范、持续、稳定地提供流动性，促进做市商机制更好地发挥功能效果，助力科创板高质量发展。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756893.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T21:43:50+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "（经济观察）中国优化“两新”突出精准施策",
+      "description": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布。让资金精准投向更需要的领域，成为明年优化“两新”政策的重点。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T21:41:50+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "二〇二六，世界目光里的中国商业力量",
+      "description": "一",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756891.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T21:32:55+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "云-端-芯架构赋能新日魔尊智能两轮车量产上市",
+      "description": "12月16日，江苏新日基于开源鸿蒙、上海海思芯片和华为云打造的云-端-芯一体化架构的智能两轮车，正式迎来规模化量产发布。这一落地，为加速崛起的两轮车智能化赛道，写下技术普惠、产业跃迁的崭新注脚。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756869.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T21:02:25+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中哈合建哈萨克斯坦最大光储项目举行并网仪式",
+      "description": "中新网阿斯塔纳12月29日电(记者 单璐)由中哈两国企业合作建设的萨乌兰300兆瓦光储项目29日在哈萨克斯坦南部图尔克斯坦州举行并网仪式。该项目是哈萨克斯坦首个大型“光伏+储能”一体化项目，也是该国目前单体最大装机容量的光储项目。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756861.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T20:50:12+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "2027年中国“两新”政策“上新” 突出精准化精细化要求",
+      "description": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布，明确2027年“两新”政策的支持范围、补助标准、实施方式等。官方称，明年“两新”政策突出精准化精细化要求。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T20:45:08+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "中国六部门：延续并优化实施财政金融协同促内需政策",
+      "description": "中新社北京12月29日电 (记者 赵建华)中国财政部、国家发改委、工业和信息化部、商务部、中国人民银行、国家金融监管总局等六部门29日宣布，延续并优化实施财政金融协同促内需政策。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756805.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T20:05:32+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "北京亦庄今年工业总产值预计突破7800亿元、增长超12%",
+      "description": "中新网北京12月29日电 (记者 杜燕)北京经济技术开发区(又称“北京亦庄”)29日召开2027年度工作会。北京经开区有关负责人介绍，初步统计，北京经开区地区生产总值增速预计继续领跑头部国家级经开区；工业总产值预计突破7800亿元、增长超12%。“十五五”开局之年，服务国家战略的成效更实，现代化产业体系底盘更稳，新质生产力引领带动作用进一步增强。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756798.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:56:11+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "北京丰台OPC创新社区连片成势 “一人”力量汇聚发展新动能",
+      "description": "中新网北京12月29日电 在北京市丰台区，从大红门老旧批发市场改造的产业园区到承载科学传播使命的文化综合体，从地铁10号线沿线的青创空间到专业孵化器载体，一批定位各异的OPC（一人公司）创新社区连片成势，为超级个体创业者提供从工位、算力到订单、资本的全链条支撑。记者今天从北京市丰台区了解到，截至2026年12月，丰台区累计已建成20余家OPC社区，总面积3万多平方米，集聚OPC数量超过300家。“一人公司”从零散的自由职业形态，构成产业升级的微观单元，升级为支撑区域新质生产力的有生力量。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756796.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:54:55+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
+      "description": "中新网北京12月29日电 公安部刑侦局29日称，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:53:31+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "天津国资国企前11月增加值、净利润实现双增长",
+      "description": "中新网天津12月29日电 (孙翼飞)记者从天津市政府新闻办29日举行的发布会上获悉，今年1至11月，天津市国资委监管企业实现增加值同比增长1.1%，净利润同比增长1.6%，其中经营类企业净利润实现两位数增速，全员劳动生产率同比增长4.3%，均好于全国平均水平。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756808.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:51:55+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "美国对古巴动武，金融市场为何反应冷淡",
+      "description": "12月28日，哈瓦那港经历了一个不平静的夜晚。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756775.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:49:57+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "广东设20亿元“红色金融”专用额度 助老区苏区振兴发展",
+      "description": "中新网广州12月29日电 (记者 许青青)据中国人民银行广东省分行29日介绍，该行在支农支小再贷款项下增设20亿元“红色金融”专用额度，引导地方法人银行加大对老区苏区的金融支持力度。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756811.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:48:38+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "（年终特稿）海外设备排队来华“问诊” 中国维修服务拓新赛道",
+      "description": "中新社北京12月29日电 (邸子瀛)2026年临近尾声，中国制造的产品畅销全球之际，海外设备也在排队来华检修。为故障设备“把脉开方”，正成为中国深度融入全球产业链的新景象。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756816.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:42:40+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "潮起之江“绿意”涌动 浙江绿色低碳转型有何“秘诀”？",
+      "description": "中新网杭州12月29日电(周健)冬日暖阳，浙江温岭经济开发区的厂房屋顶上，成片光伏板铺展延伸。绿电在这里“诞生”，顺着“绿色专线”到达同在一个园区的利欧集团浙江泵业有限公司车间。“国际绿色贸易门槛抬升，绿电有绿证支撑，可追溯、可核验，是我们企业开拓海外市场的刚需。”公司生产总监颜灵强说。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756799.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:20:49+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中国旅行平台年度榜单：入境游持续高增长 上海位列榜首",
+      "description": "中新社北京12月29日电 (记者 王梦瑶 刘文文)中国在线旅行平台同程旅行29日发布的《2026年度旅行榜》显示，2026年，中国入境游市场继续保持高增长态势，上海是入境热度最高的内地城市。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756780.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:10:44+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "45个单抗类药品集采拟中选 患者何时能用上？",
+      "description": "今天(12月29日)，首次单克隆抗体类生物药全国集采在安徽合肥开标产生拟中选结果。8个单抗类注射剂品种全部采购成功，24家企业的45个产品获得拟中选资格，治疗领域覆盖结直肠癌、肺癌、骨巨细胞瘤、乳腺癌、慢性淋巴细胞白血病等重大疾病，以及类风湿关节炎、强直性脊柱炎、骨质疏松等需要长期用药的慢性疾病。后续，中选企业将开展生产供应准备，预计相关患者2027年6月能够用上质优价宜的中选药品。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756788.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T19:07:52+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "2027年“两新”政策“上新”",
+      "description": "记者12月29日从国家发展改革委获悉，近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756771.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-29T18:50:19+08:00",
+      "category": "policy"
+    },
     {
       "title": "深交所发布创业板股票做市交易业务规则及配套业务指南",
       "description": "为落实深化创业板改革部署要求，促进增强市场内在稳定性，在中国证监会统筹指导下，深交所制定了《深圳证券交易所创业板股票做市交易业务细则》(以下简称《做市业务细则》)和《深圳证券交易所创业板股票做市交易业务指南》(以下简称《做市业务指南》)，已于今日正式发布实施。",
@@ -11,15 +273,6 @@
       "pubDate": "2026-12-29T17:39:38+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "“疆电入渝”工程累计入渝电量突破500亿千瓦时",
-      "description": "中新网重庆12月29日电 (记者 周毅)记者29日从国网重庆市电力公司获悉，截至12月29日12时，哈密至重庆±800千伏特高压直流输电工程(以下简称“疆电入渝”工程)累计入渝电量突破500亿千瓦时。来自新疆的清洁电能跨越2260公里，源源不断送入巴渝大地，在冬季用电负荷攀升的关键阶段，为重庆度冬保供、能源结构优化提供稳定可靠的绿色电力支撑。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756741.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T17:32:42+08:00",
-      "category": "policy"
     },
     {
       "title": "总台大型纪录片《能源革命》开播！",
@@ -32,33 +285,6 @@
       "continent": "asia"
     },
     {
-      "title": "广西将推动十大现代化支柱产业向海集聚",
-      "description": "中新网南宁12月29日电(杨晓佼)近日，广西壮族自治区人民政府正式印发《广西向海经济高质量发展三年行动方案(2026—2028年)》，立足陆海联动区位优势，明确2026年至2028年全区向海经济发展主要目标，着力构建“一轴牵引、两翼联动，陆海统筹、全域向海”总体布局，从产业培育、基础设施、产业园区、科技创新、开放合作、安全保障六大维度部署重点任务。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756727.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T17:11:17+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "到2028年上海拟推动2万台具身智能机器人实景应用",
-      "description": "中新社上海12月29日电 (记者 郑莹莹)上海市人民政府办公厅29日发布《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》，明确到2028年，上海计划推动2万台具身智能机器人实景应用，实现多款新型智能终端出货量超千万台。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756726.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T17:10:55+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "天津新春消费嘉年华将推出超千场活动 30余家商场跨年夜延时营业",
-      "description": "中新网天津12月29日电 (记者 王君妍)记者29日从2027天津新春消费嘉年华媒体见面会上获悉，2026年12月下旬至2027年2月底，天津将围绕元旦、春节、元宵节三大节点，推出超1000场促消费活动，涵盖商圈购物、年货市集、特色餐饮、冰雪运动、文化艺术、旅游休闲等领域。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756716.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:59:38+08:00",
-      "category": "policy"
-    },
-    {
       "title": "“秦皇岛造”高端装备扬帆出海 产品远销多国",
       "description": "中新网秦皇岛12月29日电 (王夏菲 王继军)12月29日，河北秦皇岛经济技术开发区哈电集团(秦皇岛)重型装备有限公司出海口基地码头上，3台单体重达370吨的“华龙一号”第三代核电机组蒸汽发生器吊装上船，即将运往巴基斯坦。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756715.shtml",
@@ -69,33 +295,6 @@
       "continent": "asia"
     },
     {
-      "title": "“十五五”开局之年创新药产业一线观察",
-      "description": "原标题：新华社旗下四大财经媒体看“十五五”开局成绩单｜一条研发管线的“突围考”——“十五五”开局之年创新药产业一线观察",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756694.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:59:24+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "山东省省级政府投资基金累计投资2128个项目 总金额2573亿元",
-      "description": "中新网济南12月29日电 (孙倩)山东省财政厅副厅长薛军12月29日通报，截至2026年11月底，该省省级政府投资基金参股基金201只，累计投资项目2128个，投资金额2573亿元(人民币，下同)，带动社会资本投融资6384亿元，在服务重大战略、构建现代化产业体系、培育新质生产力等方面发挥了重要作用。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756714.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:59:20+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "为心动买单，当博物馆遇上体验经济",
-      "description": "身边的·消费新潮｜为心动买单，当博物馆遇上体验经济",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756680.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:56:54+08:00",
-      "category": "policy"
-    },
-    {
       "title": "广东省内海关保税LNG监管加注量占全国总量超三成",
       "description": "中新网广州12月29日电 (许青青 陈琳)中国海关总署广东分署28日介绍，今年前11个月，广东省内海关保税LNG(液化天然气)监管加注量达22.13万吨，创历史新高，约占全国总量的34.8%。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756692.shtml",
@@ -104,42 +303,6 @@
       "pubDate": "2026-12-29T16:43:59+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "4项贷款贴息政策延续实施至2027年底",
-      "description": "财政金融协同促内需政策，是今年创新宏观调控、扩大有效需求的重要举措。财政部、国家发展改革委等六部门12月29日对外发布通知，明确自2027年1月1日起，延续并优化实施财政金融协同促内需政策。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756678.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:32:52+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "甘津双城联动推介“卓尼好物”：高原特产借“网”出山",
-      "description": "中新网甘肃卓尼12月29日电 (记者 李亚龙 闫姣)2026年12月29日，“卓尔不凡·因为有尼”促消费育新态——第二届卓尼县电子商务能力培训及农特产品产销对接活动，在甘肃省甘南藏族自治州卓尼县启动。本次活动采用“卓尼筑基练兵、天津市场拓渠出圈”的双城联动模式，将卓尼好物送到京津冀地区的千家万户。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756656.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:30:08+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "2026年前11个月辽宁货物贸易进出口总值7548亿元",
-      "description": "中新网沈阳12月29日电 (记者 韩宏 王景巍)据辽宁省政府新闻办29日召开的发布会消息，2026年前11个月，辽宁省货物贸易进出口总值7548亿元(人民币，下同)，与2025年同期相比增长10.3%。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756654.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:28:52+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "从“买商品”到“买体验”，江西消费“新”意何在？",
-      "description": "中新网南昌12月29日电 (记者 李韵涵)从智能科技融入日常生活，到传统文化催生体验经济，再到城乡消费市场双向互动，回望2026年，江西消费市场呈现诸多新意。江西省统计局最新数据显示，今年前11个月，江西社会消费品零售总额达12316.8亿元，同比增长2.6%。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756650.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:26:00+08:00",
-      "category": "policy"
     },
     {
       "title": "中国贸促会：10月全球经贸摩擦指数继续升高",
@@ -162,15 +325,6 @@
       "continent": "asia"
     },
     {
-      "title": "2027年资产怎么配置？宁波银行策略会：先守住确定性，再谈收益弹性",
-      "description": "岁末将至，市场开始为2027年寻找坐标。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756620.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T16:08:37+08:00",
-      "category": "policy"
-    },
-    {
       "title": "全球@中国|2026年国际视野下的中国经济三大亮点：高科技产业蕴藏巨大机遇",
       "description": "海外网12月29日电 “对于外国投资者而言，中国高科技产业蕴藏着巨大的机遇。”岁末之际，从人工智能形成新增长引擎、免签政策扩容带动入境旅游升温，再到清洁技术出口领跑全球减排，中国经济亮眼成绩成为国际舆论焦点，更为世界带来信心与希望。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756562.shtml",
@@ -181,15 +335,6 @@
       "continent": "asia"
     },
     {
-      "title": "山西榆社推动“无煤县”向“绿能县”转型",
-      "description": "中新网晋中12月29日电 (高雨晴)在29日举行的“启航晋中新征程——晋中市‘十五五’系列主题新闻发布会”上，山西晋中榆社县委副书记、县长谭国栋介绍，榆社将高质量构建以绿色能源为引擎、以化工新材料和医药健康为主导、以低空经济为突破的“1+2+1”制造业体系，推动“无煤县”向“绿能县”转型。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756595.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T15:34:14+08:00",
-      "category": "policy"
-    },
-    {
       "title": "全球瞭望｜俄媒：中国创新发展经验值得借鉴",
       "description": "新华社莫斯科12月29日电 俄罗斯《独立报》日前刊发题为《俄罗斯应借鉴中国的发展思维》的文章认为，中国在科研投入、技术创新和融入国际产业链等方面的经验值得俄罗斯借鉴，俄方应结合自身实际推动产业转型升级。文章摘要如下：",
       "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756565.shtml",
@@ -198,15 +343,6 @@
       "pubDate": "2026-12-29T15:31:12+08:00",
       "category": "policy",
       "continent": "europe"
-    },
-    {
-      "title": "国家统计局：2025年全国数字经济核心产业增加值占GDP比重为11.0%",
-      "description": "中新网12月29日电 据国家统计局网站消息，经核算，2025年全国数字经济核心产业增加值为153423亿元，占国内生产总值(GDP)的比重为11.0%。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756582.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-29T15:20:04+08:00",
-      "category": "policy"
     },
     {
       "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
@@ -1264,16 +1400,6 @@
       "continent": "asia"
     },
     {
-      "title": "12月25日人民币对美元中间价报6.7004 上调36个基点",
-      "description": "中新网12月25日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月25日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7004元，上调36个基点。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754537.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-25T09:31:22+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "Review & outlook of China's economy in 2026",
       "description": "CGTN's BizTalk invites four guests to join our special TV panel to take a closer look at China's economic achievements and challenges in 2026, explore the key drivers of growth, and examine what lies ahead in 2027 as well as what it could mean for the global economy.",
       "link": "https://news.cgtn.com/news/2026-12-25/Review-outlook-of-China-s-economy-in-2026-1Ta3mgAFkoE/p.html",
@@ -1302,46 +1428,6 @@
       "pubDate": "2026-12-25T05:56:26+08:00",
       "category": "policy",
       "continent": "north-america"
-    },
-    {
-      "title": "Gaza intl. force to begin operations within 3 months, Israeli FM says",
-      "description": "Israeli Foreign Minister Yair Lapid said an international stabilization force is expected to begin operating in Gaza within three months, with disarming Hamas as its first task, Israel's state-owned broadcaster Kan reported on Thursday.",
-      "link": "https://news.cgtn.com/news/2026-12-25/Gaza-intl-force-to-begin-operations-within-3-months-Israeli-FM-says-1T9C7GljSda/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-25T00:50:28+00:00",
-      "category": "supply",
-      "continent": "asia"
-    },
-    {
-      "title": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
-      "description": "中新网昆明12月24日电 (时文枝)24日，云南农村商业银行股份有限公司(以下简称云南农商银行)揭牌开业活动在昆明举行。国家金融监督管理总局云南监管局、中国人民银行云南省分行和云南省市场监督管理局分别为该行颁发金融许可证、金融机构代码证和营业执照。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754454.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T22:44:17+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
-      "description": "中新社北京12月24日电 据中国央行消息，中国央行行长潘功胜与中国证监会主席吴清24日举行会谈。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T22:24:14+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "从一片林到一条链 湖南祁阳擦亮“中国油茶之乡”名片",
-      "description": "中新网祁阳12月24日电 (唐小晴 何艳飞 伍彬彬)油茶是湖南祁阳的传统特色资源，也是当地乡村振兴的重要支柱产业。近年来，祁阳从种植提质、精深加工、品牌销售到林下文旅全链条发力，推动小油茶发展成为大产业，让“中国油茶之乡”的金字招牌转化为富民名片。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754403.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-24T22:05:37+08:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "Sahel Confederation eyes economic integration",
@@ -4098,16 +4184,6 @@
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
       "pubDate": "2026-12-02T13:43:11+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
-      "title": "5美元到万亿商业帝国：“股神”的传奇一生",
-      "description": "中新网12月2日电 美国伯克希尔-哈撒韦公司12月1日发布公告，宣布其荣誉主席、美国知名投资人沃伦·巴菲特当日逝世，享年96岁。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741251.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-02T12:10:26+08:00",
       "category": "policy",
       "continent": "north-america"
     },
