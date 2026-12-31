@@ -1,14 +1,213 @@
 {
   "source": "中国新闻网 · CGTN（世界、财经及六大洲区域资讯）· 商务部 · 海关总署",
-  "updatedAt": "2026-12-31T00:05:33.167209+00:00",
+  "updatedAt": "2026-12-31T06:23:41.991518+00:00",
   "items": [
     {
-      "title": "金饰克价一天降20元 这类产品销量大增",
-      "description": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+      "title": "小蘑菇拓展大市场 湖南安仁山村做活特色产业",
+      "description": "中新网郴州12月31日电 (鲁毅 徐志雄 唐志卓)隆冬时节，湖南省郴州市安仁县坪上村，连片菌棚内，一朵朵虎掌菌从菌垄间探出。采摘后的鲜菇经过分拣、包装，装入冷链运输车辆，发往全国各地。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757866.shtml",
       "author": "中国新闻网",
       "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-31T07:30:45+08:00",
+      "pubDate": "2026-12-31T14:09:56+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "湖北首条零碳公路运输通道建成",
+      "description": "中新网武汉12月31日电 (卢家国 王翔 余骁逸)G4京港澳高速湖北段零碳公路运输通道31日正式建成。这是湖北省首条投运的零碳公路运输通道，标志着湖北在完善新能源重卡补能网络、推动干线物流绿色转型方面迈出重要一步。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757864.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T14:08:18+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "总投资6.2亿元 湖北嘉鱼簰洲湾堤整险加固提速",
+      "description": "中新网咸宁12月31日电 (胡传林 敖琼 龙钰)隆冬时节，咸宁市嘉鱼县合镇垸簰洲湾堤整险加固工程建设现场，混凝土泵车往来作业，400余名工人、200余台套机械分布在全堤30个作业面同时施工。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757861.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T14:05:20+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中国调整对原产于加拿大的部分进口商品加征关税措施",
+      "description": "中新社北京12月31日电 (记者 赵建华)中国国务院关税税则委员会2026年12月31日发布公告，调整对原产于加拿大的部分进口商品加征关税措施。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757853.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T14:04:08+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "中国调整对加拿大反歧视措施",
+      "description": "中新社北京12月31日电 (记者 尹倩芸)中国商务部2026年12月31日发布公告，宣布相应调整对加拿大反歧视措施，对原产于加拿大的部分进口商品不加征反歧视措施相关关税。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757852.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T14:03:22+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "到2030年 我国智能化煤矿产能比例将达到75%以上",
+      "description": "国家能源局、国家矿山安监局近日联合修订印发《煤矿智能化建设指南(2026年)》，提出到2030年，井工煤矿、露天煤矿、选煤厂核心生产环节实现少人无人常态化作业，智能化煤矿产能比例提升至75%以上。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757812.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T13:59:34+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "国务院批准推广自贸试验区第八批改革试点经验",
+      "description": "中新网12月31日电 据商务部网站消息，近日，国务院印发《关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知》(国函〔2026〕130号)(以下简称《通知》)，在全国范围和特定区域推广第八批共23项自由贸易试验区改革试点经验，进一步释放改革开放政策红利。其中，在全国推广的改革试点经验共19项，主要涉及贸易便利化、政府管理、交通物流、要素资源配置等4个领域，在沿海地区、全国综合保税区、沿边地区及交通运输部直属海事管理机构辖区推广的改革试点经验共4项。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T13:40:28+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "2026年四季度中国非制造业景气平稳趋升",
+      "description": "中新社北京12月31日电 (记者 阮煜琳)中国物流与采购联合会2026年12月31日发布的12月份中国非制造业商务活动指数为50%，环比上升0.3个百分点。四季度，中国非制造业商务活动指数均值49.8%，较三季度上升0.4个百分点，意味着四季度中国非制造业整体景气水平要好于三季度。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757848.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T13:28:50+08:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
+      "title": "【大使共话“十五五”】马尔代夫驻华大使：中国的经济体量和增速给全球经济带来积极影响",
+      "description": "国际在线报道：2026年是中国“十五五”开局之年。在全球格局深刻变化的背景下，中国高质量发展巨轮正驶入新的航程。《国际微访谈》特别策划推出“大使共话‘十五五’”系列节目，专访多国驻华大使，以全球视野洞察“十五五”发展新机遇，探寻国际合作多元潜力与广阔前景。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757729.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T13:27:00+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "2026年12月中国制造业PMI升至49.5%",
+      "description": "中新社北京12月31日电 (记者 王恩博)中国国家统计局2026年12月31日公布，12月份，中国制造业采购经理指数(PMI)为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757828.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T12:46:29+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "2027年手机国补正式退出，华为Mate 90系列率先推出新年补贴",
+      "description": "12月29日，国家发展改革委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。根据通知，2027年手机品类不再享有全国统一实施的中央财政补贴。补贴几年来，手机等产品的消费潜力已得到较好释放，相关政策已经取得阶段性成效，截至2025年末，家庭平均持有的手机数量达到2.5部，绝大多数家庭的基础手机需求缺口已填补。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757814.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T11:44:27+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施",
+      "description": "中新网12月31日电 据财务部网站消息，为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，国务院关税税则委员会发布公告，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》(税委会公告2025年第3号)规定的加征关税措施，继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757787.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T11:24:32+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "沐曦股份CTO杨建：国产算力的下一场竞争，在开发者生态",
+      "description": "当人工智能成为新一轮科技竞争的战略高地，算力自主早已不只是“造得出芯片”。真正的考验在于：国产芯片能否与国产模型彼此适配、共同成长，让国产算力转化为源源不断的智能生产力。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757804.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T11:22:58+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "海南多措并举吸引航运保险资源集聚",
+      "description": "中新网海口12月31日电 (张月和)推进航运服务业高质量发展，航运保险是重要支撑。海南省委金融办协调服务处处长付伟华30日在海口表示，海南省委金融办将会同省交通运输厅、省财政厅等相关单位，完善航运保险保障体系，以吸引航运保险资源集聚。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757792.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T11:14:09+08:00",
+      "category": "supply"
+    },
+    {
+      "title": "2026中国经济回眸｜激活“大”的潜能",
+      "description": "“我国是有14亿多人口的超大规模市场，多层次差异化的需求潜力巨大。随着经济的持续发展和人民生活水平的提高，商品和服务供给的不断优化，新业态新场景持续涌现，我国消费市场的潜力有望逐步释放。”国家统计局新闻发言人王冠华在国新办10月19日举行的新闻发布会上回答记者提问时这样说。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T11:10:09+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问",
+      "description": "问：我们注意到，近日加拿大延长和扩大了对华部分钢铝产品加征关税豁免措施，随后商务部也发布了调整对加拿大反歧视措施的公告。能否介绍相关情况？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757786.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T11:00:56+08:00",
+      "category": "tariff",
+      "continent": "north-america"
+    },
+    {
+      "title": "商务部公布调整对加拿大反歧视措施",
+      "description": "中新网12月31日电 据商务部网站消息，商务部31日发布公告，公布调整对加拿大反歧视措施。2025年3月8日，商务部(以下称调查机关)发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。现将有关事项公告如下：",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757784.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T10:57:10+08:00",
+      "category": "policy",
+      "continent": "north-america"
+    },
+    {
+      "title": "高速电子收费车道配套新标准发布 2027年6月1日起实施",
+      "description": "中新网12月31日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布《电子收费 车道配套设施技术要求》国家标准(GB/T 28968—2026)，将自2027年6月1日起实施。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757763.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T10:56:20+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "从一代人的尝鲜到几代人的日常，肯德基餐厅里的消费变迁",
+      "description": "2026年，“情绪价值”成为餐饮消费领域备受关注的话题。随着餐饮供给日益丰富，竞争日趋激烈，消费者对一顿饭的期待，正从口味、价格延伸至用餐环境、服务体验和情感需求。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757771.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T10:43:59+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "中国银行再获权威认可！个人客户全球账户、来华通APP两项服务 助力跨境双向奔赴",
+      "description": "近日，中国银行荣获国际知名财经媒体《银行家》(The Banker)杂志2026中国年度银行(Bank of the Year China2026)大奖。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757766.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T10:42:19+08:00",
+      "category": "policy",
+      "continent": "asia"
+    },
+    {
+      "title": "百年变局中，塑造对外开放新格局",
+      "description": "百年变局中，塑造对外开放新格局(稳中求进，做好2027年经济工作)",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757752.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T10:40:27+08:00",
+      "category": "policy"
+    },
+    {
+      "title": "国家发改委等五部门印发《节水型社会建设行动方案》",
+      "description": "中新网12月31日电 据国家发改委网站消息，近日，国家发展改革委、水利部、住房城乡建设部、工业和信息化部、农业农村部等部门近日联合印发《节水型社会建设行动方案》(以下简称《方案》)。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757739.shtml",
+      "author": "中国新闻网",
+      "sourceCountry": "中国新闻网",
+      "pubDate": "2026-12-31T10:32:23+08:00",
       "category": "policy"
     },
     {
@@ -22,12 +221,12 @@
       "continent": "europe"
     },
     {
-      "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
-      "description": "此刻已是年终岁末，文旅市场也将迎来一波新年热潮。记者从国家移民管理局获悉，据预测，元旦假期日均出入境旅客将达236万人次，较去年同期增长7%；出入境客流高峰主要集中在2026年12月31日晚间和2027年1月1日。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-31T01:02:27+08:00",
+      "title": "Houthis urge evacuation of Riyadh commercial tower, say it is a target",
+      "description": "Houthis urge evacuation of Riyadh commercial tower, say it is a target",
+      "link": "https://news.cgtn.com/news/2026-12-31/Houthis-urge-evacuation-of-Riyadh-commercial-tower-say-it-is-a-target-1TjzZMFnAgU/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-31T01:09:53+00:00",
       "category": "policy"
     },
     {
@@ -41,15 +240,6 @@
       "continent": "asia"
     },
     {
-      "title": "新年将至 多地年宵花热销 监管护航安心购",
-      "description": "新年临近，山东菏泽郓城县年宵花消费持续升温。花卉市场、门店和种植基地迎来销售旺季，当地市场监管部门同步展开专项监管，规范经营秩序。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T23:21:56+08:00",
-      "category": "policy"
-    },
-    {
       "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
       "description": "央视网消息：国家统计局29日发布2025年全国数字经济核心产业增加值、文化及相关产业增加值等多项数据占GDP比重情况。数据显示，多项产业增加值占GDP比重有所提升。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
@@ -60,39 +250,21 @@
       "continent": "asia"
     },
     {
-      "title": "电往东送，厂往西来：内蒙古想把绿电变成产业",
-      "description": "中新网呼和浩特12月30日电 题：电往东送，厂往西来：内蒙古想把绿电变成产业",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T23:08:53+08:00",
-      "category": "policy"
-    },
-    {
-      "title": "舟岱大桥通车五年：飞虹贯浙东 山海共富启新程",
-      "description": "中新网舟山12月30日电(蓝伊旎 姚弘 张玲玥)12月29日，浙江舟山岱山岛连接大陆的唯一陆路通道——舟岱大桥迎来通车5周年。2021年，舟岱大桥建成通车，结束了岱山岛不通高速的历史。五年来，这条跨海通道串联山海、服务民生、赋能产业，成为浙东沿海交通格局重塑与海岛共同富裕纵深推进的重要支撑。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757604.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T23:05:25+08:00",
-      "category": "policy"
-    },
-    {
       "title": "Cubans recall the predawn US airstrike on the port area in Havana",
+      "description": "Cubans recall the predawn US airstrike on the port area in Havana",
       "link": "https://newsus.cgtn.com/news/2026-12-31/Cubans-recall-the-predawn-US-airstrike-on-the-port-area-in-Havana-1Tjmho6r5pm/p.html",
-      "pubDate": "2026-12-30T22:51:01+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T22:51:01+00:00",
       "category": "supply"
     },
     {
       "title": "US deadline looms ahead of proposed steep tariff hikes on Canada",
+      "description": "US deadline looms ahead of proposed steep tariff hikes on Canada",
       "link": "https://newsus.cgtn.com/news/2026-12-31/US-deadline-looms-ahead-of-proposed-steep-tariff-hikes-on-Canada-1Tjmj6pdiAo/p.html",
-      "pubDate": "2026-12-30T22:50:40+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T22:50:40+00:00",
       "category": "tariff",
       "continent": "north-america"
     },
@@ -107,21 +279,12 @@
     },
     {
       "title": "A year of dazzling sporting achievements",
+      "description": "A year of dazzling sporting achievements",
       "link": "https://newsus.cgtn.com/news/2026-12-31/A-year-of-dazzling-sporting-achievements-1TjmkUlpIQM/p.html",
-      "pubDate": "2026-12-30T22:49:45+00:00",
-      "description": "CGTN Americas · International market and trade coverage.",
       "author": "CGTN",
       "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T22:49:45+00:00",
       "category": "supply"
-    },
-    {
-      "title": "6N氦气破垄断 山西兴县加快资源型经济转型",
-      "description": "中新网吕梁12月30日电 (记者 范丽芳)12月30日，山西省吕梁市“开局起步‘十五五’”系列主题新闻发布会上，兴县亮出转型家底：全省唯一“铝土矿—氧化铝—电解铝—铝基新材料”全产业链落地成型，99.85%高纯铝液就地消纳；6N级超纯氦气打破国外数十年技术垄断。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757594.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T22:34:27+08:00",
-      "category": "policy"
     },
     {
       "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
@@ -134,15 +297,6 @@
       "continent": "asia"
     },
     {
-      "title": "以榜样力量汇聚发展动能 2026“十大重庆经济年度人物”揭晓",
-      "description": "中新网重庆12月30日电(记者 肖江川)30日下午，2026“十大重庆经济年度人物”评选颁奖典礼在重庆市两江新区举行。一批扎根实业、勇于创新的企业家登台领奖，展现重庆企业向新、向优、向好的奋进力量。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757582.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T22:24:35+08:00",
-      "category": "policy"
-    },
-    {
       "title": "两家国有资本运营公司：坚定看好中国资本市场发展前景",
       "description": "中新社北京12月30日电 (记者 陈康亮)两家中国国有资本运营公司中国诚通控股集团有限公司(下称“中国诚通”)、中国国新控股有限责任公司(下称“中国国新”)12月30日表示，坚定看好中国资本市场发展前景。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757572.shtml",
@@ -151,24 +305,6 @@
       "pubDate": "2026-12-30T22:01:25+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "电网“超级充电宝”从江苏太仓港启航地中海",
-      "description": "中新网南京12月30日电 (刘洋 徐珊珊)12月30日，中远海运特运5万吨级半潜船“祥瑞口”轮在太仓港国际集装箱码头完成储能柜、箱变柜等新能源设备装船，正式启航奔赴地中海。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757566.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T21:58:51+08:00",
-      "category": "supply"
-    },
-    {
-      "title": "市场监管总局：外卖平台不得强制平台内经营者参加平台开展的补贴活动",
-      "description": "中新网北京12月30日电 市场监管总局30日发布外卖平台补贴行为规范十条的公告，以规范外卖平台补贴行为(指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为)，促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757565.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T21:57:17+08:00",
-      "category": "policy"
     },
     {
       "title": "中国经济圆桌会｜专家：形成各方合力落实就业优先战略",
@@ -258,15 +394,6 @@
       "pubDate": "2026-12-30T20:03:58+08:00",
       "category": "supply",
       "continent": "asia"
-    },
-    {
-      "title": "海南自贸港航运制度型开放再提速",
-      "description": "中新网海口12月30日电 (记者 王子谦)航运是海南自贸港高水平开放的基础性支撑。 交通运输部近期印发《关于支持海南自由贸易港建立更加自由开放航运制度的若干措施》(简称《若干措施》)，为海南自贸港航运开放注入新动能。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757494.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-30T20:03:54+08:00",
-      "category": "supply"
     },
     {
       "title": "中国首批百万千瓦级海上风电集群人工短路试验实现 “零脱网”",
@@ -359,6 +486,36 @@
       "continent": "north-america"
     },
     {
+      "title": "UN experts denounce US 'act of aggression' against Cuba, demand halt",
+      "description": "Independent UN human rights experts on Wednesday strongly condemned US military strikes against Cuba, describing them as an act of aggression in flagrant violation of the UN Charter and urging Washington to immediately cease the use of force against the country, after US forces struck the port of Havana on Monday, targeting a military facility and a naval shipyard.",
+      "link": "https://news.cgtn.com/news/2026-12-30/UN-experts-denounce-US-act-of-aggression-against-Cuba-demand-halt-1TiJ9bUGv0Q/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T14:32:23+00:00",
+      "category": "supply",
+      "continent": "north-america"
+    },
+    {
+      "title": "Report says Belgium-Chile bid conflicts with BBNJ framework",
+      "description": "Report says Belgium-Chile bid conflicts with BBNJ framework",
+      "link": "https://news.cgtn.com/news/2026-12-30/Report-says-Belgium-Chile-bid-conflicts-with-BBNJ-framework-1TiKvMoA7x6/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T14:21:01+00:00",
+      "category": "supply",
+      "continent": "south-america"
+    },
+    {
+      "title": "Within The Turning Tide EP3: Reshaping Chinese Manufacturing",
+      "description": "China's manufacturing sector is using motorsport to drive R&D through racing. Mass-produced cars can serve as a foundation for gathering extensive data in order to refine the latest product designs. In core processes such as the making of carbon-fiber bodies, teams start from scratch and after repeated setbacks gradually master the manual layup, vacuum pre-compaction and autoclave curing.",
+      "link": "https://news.cgtn.com/news/2026-12-30/Within-The-Turning-Tide-EP3-Reshaping-Chinese-Manufacturing-1TgW3cD3d96/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T13:44:51+00:00",
+      "category": "supply",
+      "continent": "asia"
+    },
+    {
       "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
       "description": "中新网北京12月30日电 综合消息：也门胡塞武装卫生部门发言人阿尼斯·阿斯巴希(Anis al-Asbahi)当地时间29日称，沙特阿拉伯此前一天空袭也门西南部塔伊兹省的红海港口城市穆哈，造成的死亡人数已升至37人。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
@@ -397,6 +554,15 @@
       "pubDate": "2026-12-30T11:09:04+08:00",
       "category": "policy",
       "continent": "asia"
+    },
+    {
+      "title": "Trump ends 2026 with low approval as voter dissatisfaction grows",
+      "description": "US President Donald Trump is ending 2026 with weak approval ratings, as several recent polls show widespread dissatisfaction with his performance and growing concerns over the economy and cost of living.",
+      "link": "https://news.cgtn.com/news/2026-12-30/Trump-ends-2026-with-low-approval-as-voter-dissatisfaction-grows-1Tivt1otc3u/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T10:49:37+00:00",
+      "category": "policy"
     },
     {
       "title": "“世界动荡，中国不慌”，凭什么",
@@ -447,6 +613,15 @@
       "pubDate": "2026-12-30T09:42:11+08:00",
       "category": "policy",
       "continent": "asia"
+    },
+    {
+      "title": "Report: Global warming and super El Niño heighten climate risks",
+      "description": "Report: Global warming and super El Niño heighten climate risks",
+      "link": "https://news.cgtn.com/news/2026-12-30/Report-Global-warming-and-super-El-Ni-o-heighten-climate-risks-1Tih30p8wWA/p.html",
+      "author": "CGTN",
+      "sourceCountry": "CGTN",
+      "pubDate": "2026-12-30T07:07:57+00:00",
+      "category": "supply"
     },
     {
       "title": "Houthis say 35 dead in Saudi airstrikes on Yemen's Red Sea port city",
@@ -649,15 +824,6 @@
       "continent": "europe"
     },
     {
-      "title": "Wei Jianjun: After a huge wave hits you, be able to get back up",
-      "description": "Wei Jianjun, also known internationally as Jack Wey, is the chairman of Great Wall Motor (GWM). Building cars from scratch and spending six years persistently developing a supercar, what is he really after? He says it's all about your attitude. Facing intense competition and the electrification trend in the auto industry, he still chooses a multi-powertrain development strategy and emphasizes the importance of long-term thinking.",
-      "link": "https://news.cgtn.com/news/2026-12-29/Wei-Jianjun-After-a-huge-wave-hits-you-be-able-to-get-back-up-1TgMfRVkfE4/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-29T14:36:27+00:00",
-      "category": "supply"
-    },
-    {
       "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
       "description": "中新社北京12月29日电 哈瓦那消息：据古巴媒体当地时间12月28日报道，古巴国家主席迪亚斯-卡内尔当天表示，美国对古巴发动军事打击，其真正目的是控制古巴，攫取其资源，控制其经济。他强调，古巴人民不会被军事突袭吓倒，反而会因此更加团结。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml",
@@ -676,15 +842,6 @@
       "pubDate": "2026-12-29T12:05:57+08:00",
       "category": "tariff",
       "continent": "north-america"
-    },
-    {
-      "title": "CGTN poll: Over 90% say US bullying fuels global geopolitical turmoil",
-      "description": "A global online poll conducted by CGTN shows that 92.2% of respondents believe \"US bullying\" blatantly tramples on international law and the purposes and principles of the UN Charter, dealing a severe blow to the current international order.",
-      "link": "https://news.cgtn.com/news/2026-12-29/CGTN-poll-Over-90-say-US-bullying-fuels-global-geopolitical-turmoil-1TgZl09urSw/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-29T11:52:35+00:00",
-      "category": "policy"
     },
     {
       "title": "Plane crash in Nigeria kills 4",
@@ -725,24 +882,6 @@
       "pubDate": "2026-12-29T09:36:14+08:00",
       "category": "policy",
       "continent": "asia"
-    },
-    {
-      "title": "UK watchdog tells consumers not to share bank details with AI agents",
-      "description": "UK watchdog tells consumers not to share bank details with AI agents",
-      "link": "https://news.cgtn.com/news/2026-12-29/UK-watchdog-tells-consumers-not-to-share-bank-details-with-AI-agents-1TgNtXINCxi/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-29T09:06:37+00:00",
-      "category": "policy"
-    },
-    {
-      "title": "UK foreign secretary says UK cannot support US strike on Cuba",
-      "description": "UK foreign secretary says UK cannot support US strike on Cuba",
-      "link": "https://news.cgtn.com/news/2026-12-29/news-1TgNxpnVnXi/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-29T08:26:09+00:00",
-      "category": "supply"
     },
     {
       "title": "Mexicans take to the streets to support Cuba",
@@ -1055,15 +1194,6 @@
       "continent": "asia"
     },
     {
-      "title": "Trump claims Cuba has missiles, drones, avoids military action talk",
-      "description": "US President Donald Trump on Sunday voiced displeasure over Cuba's alleged weapons production, while declining to elaborate on the possibility of US military action against the country.",
-      "link": "https://news.cgtn.com/news/2026-12-28/Trump-claims-Cuba-has-missiles-drones-avoids-military-action-talk-1TeDRVp0neg/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-28T02:28:39+00:00",
-      "category": "policy"
-    },
-    {
       "title": "今冬中国北方首船智利进口车厘子抵达天津港",
       "description": "12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。",
       "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
@@ -1264,26 +1394,6 @@
       "continent": "asia"
     },
     {
-      "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
-      "description": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T22:35:58+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
-      "description": "日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T21:51:32+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
       "title": "英媒：全球舆论朝对中国有利方向转变",
       "description": "英国《经济学人》周刊网站11月18日刊登题为《全球舆论朝对中国有利的方向转变》的文章，作者是弗雷德·陈。主要内容如下：",
       "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
@@ -1294,16 +1404,6 @@
       "continent": "europe"
     },
     {
-      "title": "全球储能竞速，中国企业优势何在？",
-      "description": "中新网上海12月26日电(记者 缪璐)“储能正在从能源体系的‘配套选项’变为全球主要经济体竞相布局的‘战略必选项’。中国已形成制造与供应链的显著优势，但下一步的关键是要在技术研发、良性竞争和全球合作中把优势转化为长期领先。”近日，在上海举办的“智汇金桥”储能产业对话会上，上海第二工业大学能源与材料学院副院长许剑光接受中新网记者采访时说。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T20:35:47+08:00",
-      "category": "supply",
-      "continent": "asia"
-    },
-    {
       "title": "US almond farmers under strain, look for tariff relief",
       "link": "https://newsus.cgtn.com/news/2026-12-27/US-almond-farmers-under-strain-look-for-tariff-relief-1TcyVrPY400/p.html",
       "pubDate": "2026-12-26T19:48:39+00:00",
@@ -1311,36 +1411,6 @@
       "author": "CGTN",
       "sourceCountry": "CGTN",
       "category": "tariff"
-    },
-    {
-      "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
-      "description": "中新网南昌12月26日电 (卢梦梦)2026中国(南昌)智能穿戴产业对接活动26日在江西省南昌市红谷滩区举办。为促进智能穿戴产业链上下游交流合作，活动现场，主办方围绕智能穿戴产业协同、科技创新与消费应用三大方向组织专场对接，助力南昌智能穿戴产业高质量发展。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T19:33:49+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "2026第三届电力建设可持续发展会议在北京召开",
-      "description": "中新网北京12月26日电 (记者 王梦瑶)由中国电力建设企业协会组织召开的第三届电力建设可持续发展会议25日在北京召开。会议聚焦电力工程可持续发展实务，交流有关管理实践经验，探讨行业高质量发展与社会责任履行路径。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755286.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T17:24:09+08:00",
-      "category": "policy",
-      "continent": "asia"
-    },
-    {
-      "title": "海外台胞参访吉林 感慨大陆汽车产业蝶变",
-      "description": "中新网长春12月26日电 (李彦国 高龙安)“大陆的新能源汽车产业已经走在世界前沿。”长期在越南生活的台胞陈俊良26日在吉林长春参观后说。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755292.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-26T17:23:23+08:00",
-      "category": "policy",
-      "continent": "asia"
     },
     {
       "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
@@ -3963,16 +4033,6 @@
       "continent": "europe"
     },
     {
-      "title": "Iran, US trade accusations over mine threats in Strait of Hormuz",
-      "description": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said on Friday that three \"violating\" oil tankers had exploded and caught fire after hitting mines in the Strait of Hormuz since Thursday night, as tensions over the strategic waterway continued to escalate.",
-      "link": "https://news.cgtn.com/news/2026-12-05/Iran-US-trade-accusations-over-mine-threats-in-Strait-of-Hormuz-1SCAt86CMQU/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-05T03:58:40+00:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
       "title": "经合组织上调英国经济增长预期",
       "description": "中新社伦敦12月4日电 (记者 欧阳开宇)经济合作与发展组织(OECD)4日发布最新经济展望报告，上调英国未来数年经济增长预期，指出英国经济韧性超预期，今明两年增速均将跑赢欧元区整体水平。",
       "link": "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml",
@@ -3991,26 +4051,6 @@
       "pubDate": "2026-12-04T19:12:48+08:00",
       "category": "policy",
       "continent": "europe"
-    },
-    {
-      "title": "特朗普对比中美基建速度：中国在过去4年里建成了11座核电站，而美国在过去40年里才建成了一座",
-      "description": "中新网12月4日电 综合外媒报道，美国总统特朗普当地时间3签署了一项法案，旨在加快能源和基础设施项目的联邦审批流程，并确保新建的人工智能数据中心不会增加消费者的电费账单。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742942.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-04T18:54:53+08:00",
-      "category": "policy",
-      "continent": "north-america"
-    },
-    {
-      "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
-      "description": "中新网12月4日电 综合外媒3日报道，美国企业家马斯克旗下太空探索技术公司(SpaceX)宣布，计划通过指令，让其1.1万多颗“星链”互联网卫星中的约1000颗受控坠落。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-04T18:41:10+08:00",
-      "category": "policy",
-      "continent": "north-america"
     },
     {
       "title": "中国工商银行牵头主承销法国外贸银行2026年第二期熊猫债",
@@ -4103,26 +4143,6 @@
       "continent": "europe"
     },
     {
-      "title": "黄仁勋身着西装出席美参院听证会：谈及英伟达、特朗普、妻子家人",
-      "description": "中新网12月4日电 综合美媒报道，当地时间3日，美国芯片巨头英伟达公司首席执行官黄仁勋出席国会参议院银行委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742532.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-04T10:24:23+08:00",
-      "category": "tariff",
-      "continent": "north-america"
-    },
-    {
-      "title": "黄仁勋出席美国参议院听证会",
-      "description": "中新社华盛顿12月3日电 (记者 陈孟统)美国英伟达公司首席执行官黄仁勋3日在华盛顿出席国会参议院银行、住房和城市事务委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742418.shtml",
-      "author": "中国新闻网",
-      "sourceCountry": "中国新闻网",
-      "pubDate": "2026-12-04T07:04:06+08:00",
-      "category": "tariff",
-      "continent": "north-america"
-    },
-    {
       "title": "African products find growing appeal among Chinese consumers",
       "description": "African products find growing appeal among Chinese consumers",
       "link": "https://news.cgtn.com/news/2026-12-04/African-products-find-growing-appeal-among-Chinese-consumers-1SzLpyW4YX6/p.html",
@@ -4131,16 +4151,6 @@
       "pubDate": "2026-12-04T04:32:16+00:00",
       "category": "policy",
       "continent": "africa"
-    },
-    {
-      "title": "Canada launches net-zero action agenda",
-      "description": "The agenda sets three major targets for 2050: doubling electricity supply, increasing electricity's share of energy consumption from about 20% to 40%, and doubling energy productivity, according to the Canadian government.",
-      "link": "https://news.cgtn.com/news/2026-12-04/Canada-launches-net-zero-action-agenda-1SAP5Hnmnao/p.html",
-      "author": "CGTN",
-      "sourceCountry": "CGTN",
-      "pubDate": "2026-12-04T02:10:12+00:00",
-      "category": "policy",
-      "continent": "north-america"
     },
     {
       "title": "Fewer immigrants could reshape US population and labor market",
